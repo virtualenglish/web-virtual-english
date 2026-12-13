@@ -123,7 +123,7 @@ td.r,th.r{text-align:right}
 .vlink{background:none;border:0;font:600 16px 'League Spartan',sans-serif;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 0;min-height:44px}
 dialog.vid{border:0;border-radius:24px;padding:0;background:#000;max-width:min(92vw,960px);width:100%}
 dialog.vid::backdrop{background:rgba(18,26,41,.85)}
-dialog.vid video{width:100%;max-height:80vh}
+dialog.vid{width:auto}dialog.vid video{display:block;width:auto;max-width:92vw;max-height:86vh;margin:auto}
 dialog.vid button{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:24px;cursor:pointer;z-index:2}
 .steps3{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .steps3>div{counter-increment:s;position:relative;padding-top:56px}

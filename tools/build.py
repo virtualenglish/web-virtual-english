@@ -191,11 +191,16 @@ def trick_card(t):
     return (f'<div class="tc" data-l="{lv}" data-c="{e(cat)}"><span class="lv">{lv}</span><b>{e(title)}</b>'
             f'<span class="hook">{e(hook)}</span><span class="small muted">Próximamente · {e(cat)}</span></div>')
 
+def course_video(lv, v):
+    # Vídeo nuevo alojado en la web si existe; si no, el del campus
+    f = f'assets/video/curso-{lv.lower()}.mp4'
+    return '@/' + f if os.path.exists(os.path.join(ROOT, f)) else VID + v
+
 def course_cards():
     out = []
     for lv, d, buy, v in GEN:
         out.append(f'''<article class="card course" id="nivel-{lv.lower()}"><div class="top"><span class="lv">{lv}</span><span class="pr">89 €</span></div>
-<p>{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar {lv} · 89 €</a><button class="vlink" data-video="{VID}{v}">Ver vídeo del curso</button></div></article>''')
+<p>{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar {lv} · 89 €</a><button class="vlink" data-video="{course_video(lv, v)}">Ver vídeo del curso</button></div></article>''')
     return ''.join(out)
 
 def exam_cards():
