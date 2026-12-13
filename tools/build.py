@@ -11,6 +11,7 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://virtual-english.com'
+TESTP = '@/test-de-nivel/'  # página del test en la web
 TEST = 'https://script.google.com/macros/s/AKfycbx6wIXg9Kn5MAYnQFKQyAkIQJFXkGGD7IVM2X7pNHP-R6uJ8oNNfqtDilpnNiNocdol/exec'
 CAMPUS = 'https://virtual-english-aulavirtual.com/'
 WA = 'https://wa.me/34650356286'
@@ -179,7 +180,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
         PAGES.append(path)
 
 def btn_test(cls='m', label='Hacer el test de nivel gratis'):
-    return f'<a class="btn {cls}" href="{TEST}" target="_blank" rel="noopener">{label}</a>'
+    return f'<a class="btn {cls}" href="{TESTP}">{label}</a>'
 
 def seal():
     return '''<div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs><text font-size="11.5" font-weight="700" fill="#B5D4BA" letter-spacing="2.2"><textPath href="#c">APROBADOS · CAMBRIDGE · APTIS · IELTS · PAU ·</textPath></text></svg><b>100%<small>APROBADOS</small></b></div>'''
@@ -259,7 +260,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <div class="row"><a class="btn m" href="@/cursos-online/">Cursos desde 89 €</a><a class="btn o" href="@/clases/">Clases desde 49,95 €/mes</a></div>
 <div class="hero-proof">{seal()}<p style="margin:0">Todos nuestros alumnos que se han presentado a un examen oficial <b>lo han aprobado</b>.<br><a href="@/opiniones/" style="color:var(--mint)">Lee sus {NREV} opiniones →</a></p></div>
 </div>
-<div class="quiz" id="quiz" data-test="{TEST}" aria-live="polite"></div>
+<div class="quiz" id="quiz" data-test="{TESTP}" aria-live="polite"></div>
 </div></section>
 
 <section class="mintbg band"><div class="wrap">
@@ -334,7 +335,7 @@ FAQ_C = [
     ('¿Los cursos incluyen clases con profesor?', 'No: son cursos para estudiar a tu ritmo. Si quieres clases en directo, mira nuestras <a href="@/clases/">clases individuales y en grupo</a>.'),
     ('¿Cómo uso el código PROPOSITO2027?', 'En la página de pago, pulsa «Añadir código promocional», escribe PROPOSITO2027 y se descontarán 20 €.'),
     ('¿Puedo regalar un curso?', 'Sí. En la página de pago rellena «Regalo: nombre de quien lo recibe» y «Regalo: email de quien lo recibe», y elige si enviamos las claves a esa persona o a ti. Creamos su usuario automáticamente y enviamos un email con forma de vale regalo, con el usuario, la contraseña y el acceso al campus. Si el curso es para ti, deja esos campos en blanco.'),
-    ('No sé qué nivel tengo', f'Haz nuestro <a href="{TEST}" target="_blank" rel="noopener">test de nivel gratis</a>: en 15 minutos sabrás tu nivel y qué curso te conviene.'),
+    ('No sé qué nivel tengo', f'Haz nuestro <a href="{TESTP}">test de nivel gratis</a>: en 15 minutos sabrás tu nivel y qué curso te conviene.'),
 ]
 course_ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListElement': [
     {'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'Course', 'name': n, 'description': d,
@@ -348,7 +349,7 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 <section class="band page-head"><div class="wrap">{crumbs(('', 'Cursos online'))}<span class="tag">A tu ritmo</span><h1>Cursos online de inglés</h1>
 <p class="muted">Unidades interactivas con la explicación en español de cada error, repasos y examen final. Pago único, sin suscripción, 12 meses de acceso y, de regalo, el curso de Tiempos verbales.</p>
 <div class="card mintbg" style="border:0;margin-top:12px"><b>🎯 Propósito 2027:</b> 20 € de descuento con el código <b>PROPOSITO2027</b> al pagar.</div>
-<p class="small muted" style="margin-top:14px">¿No sabes tu nivel? <a href="{TEST}" target="_blank" rel="noopener">Haz el test gratis</a>.</p></div></section>
+<p class="small muted" style="margin-top:14px">¿No sabes tu nivel? <a href="{TESTP}">Haz el test gratis</a>.</p></div></section>
 <section class="band"><div class="wrap"><h2>General English, de A1 a C2</h2><p class="muted">89 € por nivel · IVA incluido · 12 unidades, 4 repasos y examen final · corrector de writing con IA, speaking grabado, listening con voces naturales, 12 vídeos de gramática y certificado</p>
 <div class="grid3">{course_cards()}</div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><h2>Preparación de exámenes oficiales</h2><p class="muted">129 € por curso · IVA incluido · simulacro cronometrado, corrector de writing con IA, speaking grabado, listening con voces naturales y certificado</p>
@@ -426,24 +427,6 @@ page('apoyo-escolar/', 'Apoyo escolar de inglés online: Primaria, ESO, Bachille
 <section class="dark band"><div class="wrap"><h2>Lo que dicen las familias</h2><div class="revs" style="margin-top:20px">{screv}</div></div></section>
 ''', nav='apoyo-escolar/')
 
-# ---------------------------------------------------------------- TEST DE NIVEL
-page('test-de-nivel/', 'Test de nivel de inglés gratis (A1–C2) en 15 minutos | Virtual English',
-     'Descubre gratis tu nivel de inglés (A1–C2) en 15 minutos con el test de Virtual English, basado en el formato de los exámenes de Cambridge. Resultado al instante en pantalla y en tu email.',
-     f'''
-<section class="hero dark band"><div class="wrap">
-<div>{crumbs(('', 'Test de nivel'))}<h1>Test de nivel de inglés <span class="hl">gratis</span></h1>
-<p class="lead">Descubre tu nivel (A1–C2) en 15 minutos con un test basado en el formato de los exámenes de Cambridge: gramática, vocabulario, comprensión lectora y comprensión auditiva.</p>
-<ul class="check"><li>40 preguntas de más fácil a más difícil, del A1 al C2</li><li>Resultado al instante en pantalla y en tu email</li><li>Te recomendamos el curso perfecto para tu nivel</li></ul>
-<div class="row">{btn_test('m', 'Empezar el test de nivel')}</div>
-<p class="note" style="margin-top:20px"><b>📱 ¿Vienes de Instagram o TikTok?</b> Su navegador interno no carga el test. Toca los tres puntos (⋯) de arriba a la derecha y elige «Abrir en el navegador» (Safari o Chrome). Así funciona perfecto.</p>
-<p class="small muted" style="margin-top:14px">Necesitarás auriculares o altavoces para la parte de listening. Resultado orientativo; no es un certificado oficial de Cambridge English.</p>
-</div>
-<div><p class="muted" style="margin:0 0 10px">¿Solo tienes un minuto? Prueba antes el diagnóstico rápido:</p>
-<div class="quiz" id="quiz" data-test="{TEST}" aria-live="polite"></div></div>
-</div></section>
-''', nav=None)
-
-
 # ---------------------------------------------------------------- TEST DE NIVEL (versión web)
 SOURCES = ['TikTok', 'Instagram', 'YouTube', 'Facebook', 'Google', 'Me lo recomendó alguien', 'Ya soy alumno/a', 'Otro']
 TEST_BODY = f'''
@@ -475,8 +458,11 @@ TEST_BODY = f'''
 <div id="vt-result" hidden aria-live="polite"></div>
 </div></section>
 '''
-page('test-de-nivel/nuevo/', 'Test de nivel de inglés gratis (A1–C2) | Virtual English',
-     'Descubre gratis tu nivel de inglés (A1–C2) en 15 minutos.', TEST_BODY, scripts=['assets/test.js'], noindex=True)
+page('test-de-nivel/', 'Test de nivel de inglés gratis (A1–C2) en 15 minutos | Virtual English',
+     'Descubre gratis tu nivel de inglés (A1–C2) en 15 minutos con el test de Virtual English, basado en el formato de los exámenes de Cambridge. Resultado al instante en pantalla y en tu email.', TEST_BODY, scripts=['assets/test.js'])
+# la antigua página de prueba redirige a la oficial
+page('test-de-nivel/nuevo/', 'Test de nivel | Virtual English', 'Test de nivel de inglés gratis.',
+     '<meta http-equiv="refresh" content="0; url=../"><p style="padding:40px"><a href="../">Ir al test de nivel</a></p>', bare=True, noindex=True)
 
 # ---------------------------------------------------------------- TRUCOS
 lv_btn = ''.join(f'<button data-l="{x}" class="{"on" if x == "all" else ""}">{"Todos los niveles" if x == "all" else x}</button>' for x in ['all', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
@@ -573,7 +559,7 @@ page('enlaces/', 'Enlaces · Virtual English', 'Test de nivel gratis, cursos onl
 <section class="band dark" style="min-height:100vh"><div class="links">
 <img src="@/assets/img/logo.png" alt="Virtual English" width="110" height="110">
 <h1 style="font-size:34px">Aprende inglés a tu ritmo</h1><p class="muted">Cursos online del A1 al C2 · Cambridge · Aptis</p>
-<a class="btn m" href="{TEST}" target="_blank" rel="noopener">🎯 Test de nivel GRATIS</a>
+<a class="btn m" href="{TESTP}">🎯 Test de nivel GRATIS</a>
 <a class="btn m" href="@/cursos-online/">📚 Ver los cursos online</a>
 <a class="btn o" href="@/trucos/">💡 Trucos de inglés con ejercicio</a>
 <a class="btn o" href="@/clases/">👩‍🏫 Clases con profesor</a>
