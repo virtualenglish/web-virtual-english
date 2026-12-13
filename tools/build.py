@@ -25,6 +25,13 @@ def wa(msg):
     return WA + '?text=' + quote(msg)
 
 # ---------------------------------------------------------------- datos
+def sep_total():
+    # Precio de todos los cursos comprados por separado (General English 89 €, exámenes 129 €)
+    return 89 * len(GEN) + 129 * len(EXC)
+
+def eur(n):
+    return f'{n:,}'.replace(',', '.')
+
 GEN = [
     ('A1', 'Empieza desde cero: presentarte, tu rutina, compras, viajes y tus primeras frases en pasado.', 'https://buy.stripe.com/00w8wP0XKfemeMz2TI1VK2m', 'Curso_A1.mp4'),
     ('A2', 'Habla de tu vida, tus planes y tus experiencias: pasado, comparativos, futuro y presente perfecto.', 'https://buy.stripe.com/4gMbJ1bCo2rAgUH2TI1VK2n', 'Curso_A2.mp4'),
@@ -42,6 +49,7 @@ EXC = [
 ]
 PACK2 = 'https://buy.stripe.com/5kQfZheOA2rA9sf79Y1VK2A'
 TOTAL = 'https://buy.stripe.com/6oU00jeOA8PY7k71PE1VK2B'
+TOTAL_PRICE = 499
 PACKS = [('Light', 1, '69,95', '49,95'), ('Standard', 2, '139,95', '89,95'), ('Plus', 3, '199,95', '129,95'), ('Intensive', 4, '249,95', '169,95')]
 BONOS = [(5, 110, '22,00', 'Para empezar', '', 'https://buy.stripe.com/14A8wP6i4fem47Vcui1VK2w'),
          (10, 200, '20,00', 'Ahorras 20 €', 'El más elegido', 'https://buy.stripe.com/4gM8wPdKweai8obgKy1VK2x'),
@@ -253,7 +261,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <ul class="check"><li>Plan a tu medida y profesor especializado</li><li>Exámenes oficiales con simulacros</li><li>Plataforma 24/7 con cientos de ejercicios</li></ul>
 <a class="btn m" href="@/clases/">Calcular mi precio</a></article>
 <article class="card"><span class="tag">A tu ritmo</span><h3>Cursos online de A1 a C2, Aptis y Cambridge</h3>
-<div class="price">89 € <small>pago único</small></div><div class="small muted">12 meses de acceso · exámenes 129 € · acceso total 249 €</div>
+<div class="price">89 € <small>pago único</small></div><div class="small muted">12 meses de acceso · exámenes 129 € · acceso total {TOTAL_PRICE} €</div>
 <ul class="check"><li>Corrector de writing con IA y speaking grabado</li><li>Listening con voces naturales y vídeos de gramática</li><li>Certificado y curso de Tiempos verbales de regalo</li></ul>
 <a class="btn n" href="@/cursos-online/">Ver los cursos</a></article>
 </div></div></section>
@@ -331,7 +339,7 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 <section class="dark band"><div class="wrap"><h2>Packs: más cursos, mejor precio</h2><p class="muted">Pago único · IVA incluido · 12 meses de acceso · curso de Tiempos verbales de regalo</p>
 <div class="grid2" style="margin-top:20px">
 <article class="card"><span class="tag">Ahorra 29 €</span><h3>Pack 2 niveles General English</h3><div class="price">149 €</div><p class="muted">Elige 2 niveles (A1, A2, B1, B2, C1 o C2) al pagar y estudia los dos durante 12 meses.</p><a class="btn m" href="{PACK2}">Comprar pack · 149 €</a></article>
-<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Todo incluido</span><h3>Acceso total</h3><div class="price">249 €</div><p>Los 11 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First, C1 Advanced y C2 Proficiency, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · 249 €</a></article>
+<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Ahorra {eur(sep_total() - TOTAL_PRICE)} €</span><h3>Acceso total</h3><div class="small" style="font-weight:600">Por separado: <s>{eur(sep_total())} €</s></div><div class="price">{TOTAL_PRICE} €</div><p>Los 11 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First, C1 Advanced y C2 Proficiency, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · {TOTAL_PRICE} €</a></article>
 </div></div></section>
 <section class="band"><div class="wrap"><h2>Cómo funciona</h2>
 <div class="steps3" style="margin-top:20px">
@@ -466,7 +474,7 @@ page('opiniones/', f'Opiniones de alumnos de Virtual English ({NREV} reseñas re
 # ---------------------------------------------------------------- REGALA INGLÉS
 gopts = ''.join(f'<option value="{buy}" data-n="General English {lv}" data-p="89"{" selected" if lv == "B1" else ""}>General English {lv} · 89 €</option>' for lv, _, buy, _ in GEN)
 gopts += ''.join(f'<option value="{buy}" data-n="{e(n)}" data-p="129">{e(n)} · 129 €</option>' for n, _, buy, _ in EXC)
-gopts += f'<option value="{PACK2}" data-n="Pack 2 niveles" data-p="149">Pack 2 niveles · 149 €</option><option value="{TOTAL}" data-n="Acceso total" data-p="249">Acceso total · 249 €</option>'
+gopts += f'<option value="{PACK2}" data-n="Pack 2 niveles" data-p="149">Pack 2 niveles · 149 €</option><option value="{TOTAL}" data-n="Acceso total" data-p="{TOTAL_PRICE}">Acceso total · {TOTAL_PRICE} €</option>'
 page('regala-ingles/', 'Regala un curso de inglés online: vale regalo de 12 meses | Virtual English',
      'Regala un curso de inglés online con 12 meses de acceso. Al pagar, indica el nombre y el email de quien lo recibe y le enviamos un vale regalo con sus claves del campus.',
      f'''
