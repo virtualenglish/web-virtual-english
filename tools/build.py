@@ -38,6 +38,7 @@ EXC = [
     ('Aptis Advanced', 'Lo mismo para el nivel B1-C2: gramática, 10 tests de vocabulario y 10 de reading, writing y speaking.', 'https://buy.stripe.com/eVq8wPdKwc2a0VJ8e21VK2t', 'Curso_Aptis_Advanced.mp4'),
     ('Cambridge B2 First', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/eVqbJ121OaY67k7dym1VK2u', 'Curso_Cambridge_B2_First.mp4'),
     ('Cambridge C1 Advanced', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/3cI6oH5e0giqcErbqe1VK2v', 'Curso_Cambridge_C1_Advanced.mp4'),
+    ('Cambridge C2 Proficiency', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/8x27sL0XKeai5bZ9i61VK2C', None),
 ]
 PACK2 = 'https://buy.stripe.com/5kQfZheOA2rA9sf79Y1VK2A'
 TOTAL = 'https://buy.stripe.com/6oU00jeOA8PY7k71PE1VK2B'
@@ -205,7 +206,7 @@ def course_cards():
 
 def exam_cards():
     return ''.join(f'''<article class="card course"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">129 €</span></div>
-<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · 129 €</a><button class="vlink" data-video="{VID}{v}">Ver vídeo del curso</button></div></article>''' for n, d, buy, v in EXC)
+<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · 129 €</a>{f'<button class="vlink" data-video="{VID}{v}">Ver vídeo del curso</button>' if v else ''}</div></article>''' for n, d, buy, v in EXC)
 
 VDLG = '<dialog class="vid" id="vdlg" aria-label="Vídeo del curso"><button aria-label="Cerrar vídeo">×</button><video controls playsinline preload="none"></video></dialog>'
 
@@ -317,7 +318,7 @@ course_ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListEle
      'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online', 'courseWorkload': 'P12M'}}}
     for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], '129') for x in EXC])]}
 page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis y Cambridge | Virtual English',
-     'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First y C1 Advanced. Corrector de writing con IA, 12 meses de acceso y certificado.',
+     'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First, C1 Advanced y C2 Proficiency. Corrector de writing con IA, 12 meses de acceso y certificado.',
      f'''
 <section class="band page-head"><div class="wrap">{crumbs(('', 'Cursos online'))}<span class="tag">A tu ritmo</span><h1>Cursos online de inglés</h1>
 <p class="muted">Unidades interactivas con la explicación en español de cada error, repasos y examen final. Pago único, sin suscripción, 12 meses de acceso y, de regalo, el curso de Tiempos verbales.</p>
@@ -330,7 +331,7 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 <section class="dark band"><div class="wrap"><h2>Packs: más cursos, mejor precio</h2><p class="muted">Pago único · IVA incluido · 12 meses de acceso · curso de Tiempos verbales de regalo</p>
 <div class="grid2" style="margin-top:20px">
 <article class="card"><span class="tag">Ahorra 29 €</span><h3>Pack 2 niveles General English</h3><div class="price">149 €</div><p class="muted">Elige 2 niveles (A1, A2, B1, B2, C1 o C2) al pagar y estudia los dos durante 12 meses.</p><a class="btn m" href="{PACK2}">Comprar pack · 149 €</a></article>
-<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Todo incluido</span><h3>Acceso total</h3><div class="price">249 €</div><p>Los 10 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First y C1 Advanced, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · 249 €</a></article>
+<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Todo incluido</span><h3>Acceso total</h3><div class="price">249 €</div><p>Los 11 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First, C1 Advanced y C2 Proficiency, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · 249 €</a></article>
 </div></div></section>
 <section class="band"><div class="wrap"><h2>Cómo funciona</h2>
 <div class="steps3" style="margin-top:20px">
