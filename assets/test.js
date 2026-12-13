@@ -73,7 +73,7 @@ $('vt-next').onclick=function(){
  if(blank&&!this.dataset.warned){this.dataset.warned='1';this.textContent='Terminar igualmente';this.insertAdjacentHTML('beforebegin',`<p class="vt-err" id="vt-warn">Tienes ${blank} pregunta(s) sin responder. Puedes revisarlas o pulsar «Terminar igualmente».</p>`);return;}
  finish();
 };
-function exHtml(lv){const l=EXR[lv];if(!l)return '';return `<h3 style="margin-top:22px">¿Necesitas certificar tu nivel?</h3><p>Con tu resultado te recomendamos preparar <b>${l[0][0]}</b> o <b>${l[1][0]}</b>: 129 € · pago único · 12 meses (109 € con <b class="promo">PROPOSITO2027</b>).</p><div class="row">`+l.map(x=>`<a class="btn o sm" href="${SHOP}#${x[1]}">${x[0]} →</a>`).join('')+'</div>';}
+function exHtml(lv){const l=EXR[lv];if(!l)return '';return `<h3 style="margin-top:22px">¿Necesitas certificar tu nivel?</h3><p>Con tu resultado te recomendamos preparar <b>${l[0][0]}</b> (${l[0][0].includes('C2')?159:149} €) o <b>${l[1][0]}</b> (${l[1][0].includes('C2')?159:149} €): pago único · 12 meses · 20 € menos con <b class="promo">PROPOSITO2027</b>.</p><div class="row">`+l.map(x=>`<a class="btn o sm" href="${SHOP}#${x[1]}">${x[0]} →</a>`).join('')+'</div>';}
 function finish(){
  if(done)return;done=true;clearInterval(timer);
  let score=0;const byLv={},resp=[];

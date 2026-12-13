@@ -26,9 +26,13 @@ def wa(msg):
     return WA + '?text=' + quote(msg)
 
 # ---------------------------------------------------------------- datos
+def exprice(n):
+    # Precio de los cursos de examen (13/12/2026): C2 Proficiency 159 €, resto 149 €
+    return 159 if 'C2' in n else 149
+
 def sep_total():
-    # Precio de todos los cursos comprados por separado (General English 89 €, exámenes 129 €)
-    return 89 * len(GEN) + 129 * len(EXC)
+    # Precio de todos los cursos comprados por separado (General English 89 €, exámenes 149/159 €)
+    return 89 * len(GEN) + sum(exprice(x[0]) for x in EXC)
 
 def eur(n):
     return f'{n:,}'.replace(',', '.')
@@ -230,8 +234,8 @@ def exam_cards():
     for n, d, buy, v in EXC:
         vid = exam_video(n, v)
         btn = f'<button class="vlink" data-video="{vid}">Ver vídeo del curso</button>' if vid else ''
-        out.append(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">129 €</span></div>
-<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · 129 €</a>{btn}</div></article>''')
+        out.append(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">{exprice(n)} €</span></div>
+<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · {exprice(n)} €</a>{btn}</div></article>''')
     return ''.join(out)
 
 VDLG = '<dialog class="vid" id="vdlg" aria-label="Vídeo del curso"><button aria-label="Cerrar vídeo">×</button><video controls playsinline preload="none"></video></dialog>'
@@ -279,7 +283,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <ul class="check"><li>Plan a tu medida y profesor especializado</li><li>Exámenes oficiales con simulacros</li><li>Plataforma 24/7 con cientos de ejercicios</li></ul>
 <a class="btn m" href="@/clases/">Calcular mi precio</a></article>
 <article class="card"><span class="tag">A tu ritmo</span><h3>Cursos online de A1 a C2, Aptis y Cambridge</h3>
-<div class="price">89 € <small>pago único</small></div><div class="small muted">12 meses de acceso · exámenes 129 € · acceso total {TOTAL_PRICE} €</div>
+<div class="price">89 € <small>pago único</small></div><div class="small muted">12 meses de acceso · exámenes desde 149 € · acceso total {TOTAL_PRICE} €</div>
 <ul class="check"><li>Corrector de writing con IA y speaking grabado</li><li>Listening con voces naturales y vídeos de gramática</li><li>Certificado y curso de Tiempos verbales de regalo</li></ul>
 <a class="btn n" href="@/cursos-online/">Ver los cursos</a></article>
 </div></div></section>
@@ -342,7 +346,7 @@ course_ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListEle
      'provider': {'@type': 'Organization', 'name': 'Virtual English', 'sameAs': SITE + '/'},
      'offers': {'@type': 'Offer', 'price': p, 'priceCurrency': 'EUR', 'category': 'Paid'},
      'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online', 'courseWorkload': 'P12M'}}}
-    for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], '129') for x in EXC])]}
+    for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], str(exprice(x[0]))) for x in EXC])]}
 page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis y Cambridge | Virtual English',
      'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First, C1 Advanced y C2 Proficiency. Corrector de writing con IA, 12 meses de acceso y certificado.',
      f'''
@@ -352,7 +356,7 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 <p class="small muted" style="margin-top:14px">¿No sabes tu nivel? <a href="{TESTP}">Haz el test gratis</a>.</p></div></section>
 <section class="band"><div class="wrap"><h2>General English, de A1 a C2</h2><p class="muted">89 € por nivel · IVA incluido · 12 unidades, 4 repasos y examen final · corrector de writing con IA, speaking grabado, listening con voces naturales, 12 vídeos de gramática y certificado</p>
 <div class="grid3">{course_cards()}</div></div></section>
-<section class="band" style="padding-top:0"><div class="wrap"><h2>Preparación de exámenes oficiales</h2><p class="muted">129 € por curso · IVA incluido · simulacro cronometrado, corrector de writing con IA, speaking grabado, listening con voces naturales y certificado</p>
+<section class="band" style="padding-top:0"><div class="wrap"><h2>Preparación de exámenes oficiales</h2><p class="muted">149 € por curso (C2 Proficiency 159 €) · IVA incluido · simulacro cronometrado, corrector de writing con IA, speaking grabado, listening con voces naturales y certificado</p>
 <div class="grid2">{exam_cards()}</div></div></section>
 <section class="dark band"><div class="wrap"><h2>Packs: más cursos, mejor precio</h2><p class="muted">Pago único · IVA incluido · 12 meses de acceso · curso de Tiempos verbales de regalo</p>
 <div class="grid2" style="margin-top:20px">
@@ -511,7 +515,7 @@ page('opiniones/', f'Opiniones de alumnos de Virtual English ({NREV} reseñas re
 
 # ---------------------------------------------------------------- REGALA INGLÉS
 gopts = ''.join(f'<option value="{buy}" data-n="General English {lv}" data-p="89"{" selected" if lv == "B1" else ""}>General English {lv} · 89 €</option>' for lv, _, buy, _ in GEN)
-gopts += ''.join(f'<option value="{buy}" data-n="{e(n)}" data-p="129">{e(n)} · 129 €</option>' for n, _, buy, _ in EXC)
+gopts += ''.join(f'<option value="{buy}" data-n="{e(n)}" data-p="{exprice(n)}">{e(n)} · {exprice(n)} €</option>' for n, _, buy, _ in EXC)
 gopts += f'<option value="{PACK2}" data-n="Pack 2 niveles" data-p="149">Pack 2 niveles · 149 €</option><option value="{TOTAL}" data-n="Acceso total" data-p="{TOTAL_PRICE}">Acceso total · {TOTAL_PRICE} €</option>'
 page('regala-ingles/', 'Regala un curso de inglés online: vale regalo de 12 meses | Virtual English',
      'Regala un curso de inglés online con 12 meses de acceso. Al pagar, indica el nombre y el email de quien lo recibe y le enviamos un vale regalo con sus claves del campus.',
