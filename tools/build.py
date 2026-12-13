@@ -217,9 +217,21 @@ def course_cards():
 EXAM_IDS = {'Aptis General': 'aptis-general', 'Aptis Advanced': 'aptis-advanced', 'Cambridge B2 First': 'cambridge-b2',
             'Cambridge C1 Advanced': 'cambridge-c1', 'Cambridge C2 Proficiency': 'cambridge-c2'}
 
+def exam_video(n, v):
+    # Vídeo nuevo alojado en la web si existe; si no, el del campus (o ninguno)
+    f = f'assets/video/curso-{EXAM_IDS.get(n, "x")}.mp4'
+    if os.path.exists(os.path.join(ROOT, f)):
+        return '@/' + f
+    return VID + v if v else ''
+
 def exam_cards():
-    return ''.join(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">129 €</span></div>
-<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · 129 €</a>{f'<button class="vlink" data-video="{VID}{v}">Ver vídeo del curso</button>' if v else ''}</div></article>''' for n, d, buy, v in EXC)
+    out = []
+    for n, d, buy, v in EXC:
+        vid = exam_video(n, v)
+        btn = f'<button class="vlink" data-video="{vid}">Ver vídeo del curso</button>' if vid else ''
+        out.append(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">129 €</span></div>
+<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · 129 €</a>{btn}</div></article>''')
+    return ''.join(out)
 
 VDLG = '<dialog class="vid" id="vdlg" aria-label="Vídeo del curso"><button aria-label="Cerrar vídeo">×</button><video controls playsinline preload="none"></video></dialog>'
 
