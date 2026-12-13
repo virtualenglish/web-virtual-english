@@ -120,7 +120,7 @@ ORG = {
 
 PAGES = []
 
-def page(path, title, desc, body, nav=None, ld=None, bare=False):
+def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noindex=False):
     depth = path.count('/')
     r = '/' if path == '404.html' else ('../' * depth or './')
     body = body.replace('@/', r)
@@ -147,12 +147,14 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False):
 <div class="legalrow"><span>© {date.today().year} Virtual English · Óscar Besoy</span><a href="{r}aviso-legal/">Aviso legal</a><a href="{r}politica-de-privacidad/">Política de privacidad</a><a href="{r}politica-de-privacidad/#cookies">Cookies</a></div>
 </div></footer>
 <a class="wa" href="{WA}" aria-label="Escríbenos por WhatsApp">{WA_SVG}</a>'''
+    extra_js = ''.join(f'<script src="{r}{x}" defer></script>' for x in scripts)
+    robots = '<meta name="robots" content="noindex">' if noindex else ''
     doc = f'''<!DOCTYPE html>
 <html lang="es" data-root="{r}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{robots}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Virtual English">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/img/og.jpg">
@@ -167,13 +169,13 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False):
 {body}
 </main>
 {footer}
-<script src="{r}assets/site.js" defer></script>
+<script src="{r}assets/site.js" defer></script>{extra_js}
 </body></html>
 '''
     out = os.path.join(ROOT, path, 'index.html') if path.endswith('/') or path == '' else os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(doc)
-    if path != '404.html':
+    if path != '404.html' and not noindex:
         PAGES.append(path)
 
 def btn_test(cls='m', label='Hacer el test de nivel gratis'):
@@ -208,12 +210,15 @@ def course_video(lv, v):
 def course_cards():
     out = []
     for lv, d, buy, v in GEN:
-        out.append(f'''<article class="card course" id="nivel-{lv.lower()}"><div class="top"><span class="lv">{lv}</span><span class="pr">89 €</span></div>
+        out.append(f'''<article class="card course" id="{lv.lower()}"><div class="top"><span class="lv">{lv}</span><span class="pr">89 €</span></div>
 <p>{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar {lv} · 89 €</a><button class="vlink" data-video="{course_video(lv, v)}">Ver vídeo del curso</button></div></article>''')
     return ''.join(out)
 
+EXAM_IDS = {'Aptis General': 'aptis-general', 'Aptis Advanced': 'aptis-advanced', 'Cambridge B2 First': 'cambridge-b2',
+            'Cambridge C1 Advanced': 'cambridge-c1', 'Cambridge C2 Proficiency': 'cambridge-c2'}
+
 def exam_cards():
-    return ''.join(f'''<article class="card course"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">129 €</span></div>
+    return ''.join(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">129 €</span></div>
 <p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · 129 €</a>{f'<button class="vlink" data-video="{VID}{v}">Ver vídeo del curso</button>' if v else ''}</div></article>''' for n, d, buy, v in EXC)
 
 VDLG = '<dialog class="vid" id="vdlg" aria-label="Vídeo del curso"><button aria-label="Cerrar vídeo">×</button><video controls playsinline preload="none"></video></dialog>'
@@ -426,6 +431,41 @@ page('test-de-nivel/', 'Test de nivel de inglés gratis (A1–C2) en 15 minutos 
 </div></section>
 ''', nav=None)
 
+
+# ---------------------------------------------------------------- TEST DE NIVEL (versión web)
+SOURCES = ['TikTok', 'Instagram', 'YouTube', 'Facebook', 'Google', 'Me lo recomendó alguien', 'Ya soy alumno/a', 'Otro']
+TEST_BODY = f'''
+<section class="dark band" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">{crumbs(('', 'Test de nivel'))}<h1>Test de nivel de inglés <span class="hl">gratis</span></h1>
+<p class="lead">Descubre tu nivel según el Marco Común Europeo (A1, A2, B1, B2, C1 o C2) con preguntas basadas en los formatos de los exámenes de Cambridge English.</p></div></section>
+<section class="band" style="padding-top:28px"><div class="wrap vt" id="vt" data-endpoint="{TEST}">
+<div class="card" id="vt-start">
+<div class="grid2">
+<div><h2 style="font-size:30px">Antes de empezar</h2>
+<ul class="check"><li><b>40 preguntas</b>: gramática y vocabulario, open cloze, lectura y listening</li><li><b>Unos 15 minutos</b> (máximo 20)</li><li>Necesitas <b>auriculares o altavoz</b> para el listening</li><li>Hazlo <b>sin diccionario ni traductor</b> para que el resultado sea fiable. Es normal no saber las últimas preguntas</li><li>Resultado al instante en pantalla y en tu email, con el curso que te recomendamos</li></ul></div>
+<div>
+<label for="vt-nombre">Nombre *</label><input type="text" id="vt-nombre" autocomplete="given-name">
+<label for="vt-apellidos">Apellidos *</label><input type="text" id="vt-apellidos" autocomplete="family-name">
+<label for="vt-email">Email *</label><input type="email" id="vt-email" autocomplete="email">
+<label for="vt-wa">WhatsApp (opcional)</label><input type="tel" id="vt-wa" autocomplete="tel" placeholder="+34 600 000 000">
+<label for="vt-src">¿Cómo nos has conocido? *</label><select id="vt-src"><option value="">Elige una opción</option>{''.join(f'<option>{e(x)}</option>' for x in SOURCES)}</select>
+<div class="vt-hp" aria-hidden="true"><label for="vt-hp">No rellenar</label><input type="text" id="vt-hp" tabindex="-1" autocomplete="off"></div>
+<label class="vt-consent"><input type="checkbox" id="vt-ok"> <span>Acepto recibir mi resultado y, por email o WhatsApp, consejos e información sobre los cursos de Virtual English. Puedo darme de baja cuando quiera.</span></label>
+<details class="vt-rgpd"><summary>Información sobre protección de datos</summary><p><b>Responsable:</b> Virtual English (virtual-english.com). <b>Finalidad:</b> enviarte el resultado del test y, si lo aceptas, información sobre nuestros cursos. <b>Legitimación:</b> tu consentimiento. <b>Destinatarios:</b> no se ceden datos a terceros; se guardan en Google Workspace (Google). <b>Derechos:</b> puedes acceder, rectificar, suprimir tus datos o darte de baja escribiendo a admin@virtual-english.com o respondiendo a cualquiera de nuestros emails. Más información en la <a href="@/politica-de-privacidad/">política de privacidad</a>.</p></details>
+<p class="vt-err" id="vt-starterr" role="alert"></p>
+<button class="btn n" id="vt-go" style="width:100%;margin-top:6px">Empezar el test</button>
+<p class="small muted" style="margin-top:12px">Resultado orientativo. No es un certificado oficial de Cambridge English.</p>
+</div></div></div>
+<div id="vt-test" hidden>
+<div class="vt-top"><span id="vt-partlbl" class="small muted"></span><div class="bar"><i id="vt-barfill"></i></div><span class="vt-timer" id="vt-timer" aria-label="Tiempo restante">20:00</span></div>
+<div class="card" id="vt-part"></div>
+<button class="btn n" id="vt-next" style="margin-top:18px">Siguiente parte</button>
+</div>
+<div id="vt-result" hidden aria-live="polite"></div>
+</div></section>
+'''
+page('test-de-nivel/nuevo/', 'Test de nivel de inglés gratis (A1–C2) | Virtual English',
+     'Descubre gratis tu nivel de inglés (A1–C2) en 15 minutos.', TEST_BODY, scripts=['assets/test.js'], noindex=True)
+
 # ---------------------------------------------------------------- TRUCOS
 lv_btn = ''.join(f'<button data-l="{x}" class="{"on" if x == "all" else ""}">{"Todos los niveles" if x == "all" else x}</button>' for x in ['all', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
 cats = ['all', 'Gramática', 'Día a día', 'Viajes', 'Errores típicos', 'Vocabulario', 'Pronunciación']
@@ -456,7 +496,7 @@ page('trucos/used-to-be-used-to-get-used-to/', 'Used to, be used to y get used t
 <p class="muted" style="font-size:19px">Parecen lo mismo, pero no lo son. El truco: mira lo que va detrás.</p>
 <div class="rule"><div><b>used to + infinitivo</b>Algo pasado que ya no existe.<br><i>I used to smoke.</i></div><div><b>be / get used to + -ing</b>Costumbre: estar o acostumbrarse.<br><i>I'm used to working late.</i></div></div>
 <div class="card" id="ex" data-q="{e(json.dumps(EXQ, ensure_ascii=False))}"><h2 style="font-size:26px">Pruébate</h2></div>
-<div class="card dark" style="border:0;margin-top:20px"><h2 style="font-size:26px">¿Preparando el B2?</h2><p class="muted">Curso General English B2 a tu ritmo, o clases con profesor para el B2 First.</p><div class="row"><a class="btn m" href="@/cursos-online/#nivel-b2">Curso B2 · 89 €</a><a class="btn o" href="@/examenes/">Preparar el examen</a></div></div>
+<div class="card dark" style="border:0;margin-top:20px"><h2 style="font-size:26px">¿Preparando el B2?</h2><p class="muted">Curso General English B2 a tu ritmo, o clases con profesor para el B2 First.</p><div class="row"><a class="btn m" href="@/cursos-online/#b2">Curso B2 · 89 €</a><a class="btn o" href="@/examenes/">Preparar el examen</a></div></div>
 </div></div></div></section>
 ''', nav='trucos/', ld=[video_ld])
 

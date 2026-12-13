@@ -26,7 +26,7 @@ const LV=[['A1','Presentarte, pedir en un bar, hablar de tu rutina.','Empiezas d
 climb.innerHTML=LV.map((l,i)=>`<button class="step" data-i="${i}" style="height:${30+i*14}%" aria-label="Nivel ${l[0]}">${l[0]}</button>`).join('')+'<svg class="flag" id="flag" viewBox="0 0 34 40" aria-hidden="true"><path d="M4 2v38" stroke="#B5D4BA" stroke-width="3"/><path d="M5 3h24l-6 7 6 7H5z" fill="#E8836F"/></svg>';
 let cur=3;
 const lv=i=>{cur=i;climb.querySelectorAll('.step').forEach((s,k)=>s.classList.toggle('on',k===i));const s=climb.children[i],f=$('#flag');f.style.left=(s.offsetLeft+s.offsetWidth/2-6)+'px';f.style.bottom=(s.offsetHeight+4)+'px';
-$('#lvbox').innerHTML=`<div><div class="muted small">Con el ${LV[i][0]} sabrás</div><h3 style="margin-top:6px">${LV[i][1]}</h3></div><div><div class="muted small">Lo que estudias</div><p style="margin:6px 0 14px">${LV[i][2]}</p><a class="btn m" href="${R}cursos-online/#nivel-${LV[i][0].toLowerCase()}">Curso ${LV[i][0]} · 89 €</a></div>`;};
+$('#lvbox').innerHTML=`<div><div class="muted small">Con el ${LV[i][0]} sabrás</div><h3 style="margin-top:6px">${LV[i][1]}</h3></div><div><div class="muted small">Lo que estudias</div><p style="margin:6px 0 14px">${LV[i][2]}</p><a class="btn m" href="${R}cursos-online/#${LV[i][0].toLowerCase()}">Curso ${LV[i][0]} · 89 €</a></div>`;};
 climb.addEventListener('click',e=>{const b=e.target.closest('.step');if(b)lv(+b.dataset.i);});
 new ResizeObserver(()=>lv(cur)).observe(climb);}
 
