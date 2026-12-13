@@ -148,7 +148,7 @@ dialog.vid button{position:absolute;top:10px;right:10px;width:44px;height:44px;b
 .phrase .en{font-size:clamp(28px,3.4vw,42px);font-weight:800;line-height:1.1}
 .speak{width:72px;height:72px;border-radius:50%;border:0;background:var(--navy);color:var(--mint);cursor:pointer;display:flex;align-items:center;justify-content:center}
 /* forms */
-input[type=text],input[type=email],select,textarea{width:100%;border-radius:14px;border:2px solid var(--line);padding:12px 14px;font:16px/1.5 'League Spartan',sans-serif;background:var(--card);color:var(--ink)}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;border-radius:14px;border:2px solid var(--line);padding:12px 14px;font:16px/1.5 'League Spartan',sans-serif;background:var(--card);color:var(--ink)}
 label{display:block;font-weight:600;margin:12px 0 6px}
 /* gift */
 .gift{aspect-ratio:1.6;max-width:520px;width:100%;border-radius:26px;background:var(--navy);color:#fff;padding:28px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;box-shadow:14px 14px 0 var(--mint)}
