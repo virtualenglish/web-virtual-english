@@ -17,6 +17,7 @@ WA = 'https://wa.me/34650356286'
 VID = 'https://virtual-english-aulavirtual.com/pluginfile.php/5892/mod_label/intro/'
 TIKTOK = 'https://www.tiktok.com/@virtual_english_'
 INSTA = 'https://www.instagram.com/virtual_english_/'
+TCP = 'https://www.tusclasesparticulares.com/academia/virtual-english.aspx#reviews'
 e = html.escape
 
 def wa(msg):
@@ -260,7 +261,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <section class="band"><div class="wrap">
 <div class="row" style="justify-content:space-between;align-items:end"><div><span class="tag">{NREV} opiniones reales</span><h2>Lo que dicen nuestros alumnos</h2></div><a class="btn o" href="@/opiniones/">Ver las {NREV} opiniones</a></div>
 <div class="revs" style="margin-top:24px">{''.join(rev_card(r) for r in featured)}</div>
-<p class="small muted">Opiniones publicadas por nuestros alumnos en tusclasesparticulares.com.</p>
+<p class="small muted">Opiniones publicadas por nuestros alumnos en <a href="{TCP}" target="_blank" rel="noopener">tusclasesparticulares.com</a>.</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
@@ -451,7 +452,7 @@ rf = f'<button data-k="all" class="on">Todas ({NREV})</button>' + ''.join(f'<but
 page('opiniones/', f'Opiniones de alumnos de Virtual English ({NREV} reseñas reales)',
      f'{NREV} opiniones reales de alumnos y familias de Virtual English: exámenes oficiales aprobados (Aptis, Cambridge, oposiciones), apoyo escolar e inglés para el trabajo.',
      f'''
-<section class="band page-head"><div class="wrap">{crumbs(('', 'Opiniones'))}<span class="tag">{NREV} opiniones reales</span><h1>Lo que dicen nuestros alumnos</h1><p class="muted">Todas las opiniones que nos han dejado alumnos y familias en tusclasesparticulares.com, sin filtrar y tal como las escribieron.</p></div></section>
+<section class="band page-head"><div class="wrap">{crumbs(('', 'Opiniones'))}<span class="tag">{NREV} opiniones reales</span><h1>Lo que dicen nuestros alumnos</h1><p class="muted">Todas las opiniones que nos han dejado alumnos y familias en tusclasesparticulares.com, sin filtrar y tal como las escribieron.</p><a class="btn o" href="{TCP}" target="_blank" rel="noopener">Verlas en tusclasesparticulares.com</a></div></section>
 <section class="band" style="padding-top:8px"><div class="wrap"><div class="filters" id="rfilter">{rf}</div><div class="revs" id="revs">{''.join(rev_card(r) for r in REVIEWS)}</div></div></section>
 <section class="mintbg band"><div class="wrap center"><h2>¿Empiezas tú?</h2><div class="row" style="justify-content:center">{btn_test('n')}<a class="btn o" href="{WA}">Escribir por WhatsApp</a></div></div></section>
 ''', nav='opiniones/')
