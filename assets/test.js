@@ -89,6 +89,7 @@ function finish(){
 <div class="vt-scale">${['A1','A2','B1','B2','C1','C2'].map(l=>`<span class="${l===lv?'on':''}">${l}</span>`).join('')}</div>
 <p><b>Puntuación:</b> ${score} / 40</p><p>${b.txt}</p><p><b>Tu siguiente paso:</b> ${b.next}</p>
 <p class="small muted">Te hemos enviado tu resultado a <b>${esc(user.email)}</b>. Si no lo ves, mira en la carpeta de spam o promociones.</p>
+<div class="card" style="border:2px dashed #7AA884;background:#EAF4EC;margin-top:14px"><h3 style="margin-top:0">🎁 Prueba gratis 7 días la Unit 1 de General English ${lv}</h3><p style="margin-bottom:0">En el email de tu resultado tienes el botón <b>«Activar mi semana gratis»</b>. Al pulsarlo te creamos una cuenta en nuestro campus y te llegan tus claves en unos minutos. Sin tarjeta y sin compromiso.</p></div>
 <div class="card mintbg" style="border:0;margin-top:18px"><h3>Tu curso recomendado: General English ${lv}</h3><p>89 € · pago único · 12 meses de acceso + el curso de Tiempos verbales de regalo. <b>Propósito 2027: 69 €</b> con el código <b class="promo">PROPOSITO2027</b>.</p>
 <div class="row"><a class="btn n" href="${STRIPE[lv]}?prefilled_promo_code=PROPOSITO2027">Comprar mi curso ${lv} por 69 €</a><a class="btn o" href="${SHOP}#${lv.toLowerCase()}">Ver el curso</a></div></div>
 <div class="row" style="margin-top:14px"><a class="btn sm" style="background:#1b7f4b;color:#fff" href="${wa}" target="_blank" rel="noopener">${OFFER[lv]} (WhatsApp)</a><a class="btn o sm" href="${R}clases/">Prefiero clases con profesor</a></div>
