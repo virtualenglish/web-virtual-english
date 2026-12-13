@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://virtual-english.com/sitemap.xml
