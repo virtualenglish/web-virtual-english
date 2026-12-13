@@ -155,7 +155,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Virtual English">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/img/logo.png">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/img/og.jpg">
 <meta property="og:locale" content="es_ES">
 <meta name="theme-color" content="#1B263B">
 <link rel="icon" href="{r}assets/img/favicon.png" type="image/png"><link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png">
