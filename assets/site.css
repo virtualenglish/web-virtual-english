@@ -241,3 +241,12 @@ footer .legalrow a{display:inline;padding:0}
 .rs figcaption b{color:var(--ink);text-transform:capitalize}
 @media(prefers-reduced-motion:reduce){.rslide{overflow-x:auto}.rslide .dup{display:none}}
 @media(max-width:600px){.rs{flex-basis:280px}}
+/* Opinión del hero que va cambiando */
+.hg .q2{overflow:hidden}
+.hg .q2 .qs{margin:0;display:none}.hg .q2 .qs.on{display:block;animation:qin .6s ease both}
+.hg .q2 .qs.out{display:block;animation:qout .45s ease both}
+.hg .q2 .qs q{display:block;quotes:"«" "»"}
+.hg .q2 .qh b{text-transform:capitalize}
+.hg .q2 .stars{margin-left:auto;color:#F5B301;font-size:17px;letter-spacing:1px;align-self:flex-start}
+@keyframes qin{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes qout{to{opacity:0;transform:translateX(-40px)}}

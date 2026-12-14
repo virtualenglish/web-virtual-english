@@ -221,6 +221,16 @@ def rev_slider():
         out += f'<div class="rslide{" rev2" if i else ""}"><div class="track">{cards}<span aria-hidden="true" class="dup">{cards}</span></div></div>'
     return out
 
+def hero_quotes():
+    sel = [r for r in REVIEWS if len(r[2]) <= 150]
+    sel = [r for r in sel if kind(r[2]) == 'exam'] + [r for r in sel if kind(r[2]) != 'exam']
+    out = ''
+    for i, (name, d, t) in enumerate(sel[:16]):
+        st = '<span class="stars" aria-label="5 estrellas">★★★★★</span>' if STARS else ''
+        out += (f'<figure class="qs{" on" if i == 0 else ""}"><div class="qh"><span class="av">{e(name.strip()[0].upper())}</span>'
+                f'<div><b>{e(name)}</b><small>{KINDS[kind(t)]}</small></div>{st}</div><q>{e(t)}</q></figure>')
+    return out
+
 def marquee():
     items = ''.join(f'<span class="pass"><i>{e(a)}</i>{e(b)}</span>' for a, b in PASSES)
     return f'<div class="marquee" aria-hidden="true"><div class="track">{items}{items}</div></div>'
@@ -304,7 +314,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <div class="trust"><span>100 % aprobados en exámenes oficiales</span><span>{NREV} opiniones reales</span><span>Sin matrícula ni permanencia</span><span>Cursos desde 89 €</span></div>
 </div>
 <div class="ph"><figure><img src="@/assets/img/oscar.jpg" alt="Óscar Besoy, fundador y profesor de Virtual English" width="480" height="480" fetchpriority="high"><figcaption><b>Óscar Besoy</b>Fundador y profesor</figcaption></figure><div class="badge"><big>100 %</big>aprobados</div>
-<div class="q2"><div class="qh"><span class="av">X</span><div><b>Xavi</b><small>Alumno · B2 First de Cambridge</small></div></div>«Obtuve en 4 meses mi título FIRST de Cambridge. Clases amenas y al grano.»<a href="@/opiniones/">Ver las {NREV} opiniones →</a></div></div>
+<div class="q2" id="q2">{hero_quotes()}<a href="@/opiniones/">Ver las {NREV} opiniones →</a></div></div>
 </div></section>
 
 <section class="mintbg band"><div class="wrap">

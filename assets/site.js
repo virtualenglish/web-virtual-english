@@ -71,3 +71,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-video]');i
 const close=()=>{v.pause();v.removeAttribute('src');v.load();dlg.close();};
 dlg.querySelector('button').onclick=close;dlg.addEventListener('click',e=>{if(e.target===dlg)close();});dlg.addEventListener('cancel',()=>{v.pause();});}
 })();
+/* Opinión del hero que va cambiando */
+(function(){const q=document.getElementById('q2');if(!q)return;const s=q.querySelectorAll('.qs');if(s.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;let i=0,p=false;
+q.addEventListener('mouseenter',()=>p=true);q.addEventListener('mouseleave',()=>p=false);
+setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;const b=s[i];a.classList.remove('on');a.classList.add('out');setTimeout(()=>{a.classList.remove('out');b.classList.add('on')},430)},5000)})();
