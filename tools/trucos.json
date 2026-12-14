@@ -359,46 +359,1590 @@
   "date": "2026-12-14"
  },
  {
-  "slug": "",
+  "slug": "present-perfect-vs-past-simple",
   "level": "B1",
   "cat": "Gramática",
   "title": "Present perfect vs past simple",
-  "hook": "Si dices CUÁNDO, usa el pasado"
+  "short": "Present perfect",
+  "hook": "Si dices CUÁNDO, usa el pasado",
+  "date": "2026-12-14",
+  "voice": "Charon",
+  "seo_title": "Present perfect o past simple: el truco para no fallar (B1)",
+  "desc": "¿Present perfect o past simple? El truco: si dices cuándo pasó, usa el pasado. Vídeo corto, explicación con ejemplos y ejercicio para el B1.",
+  "intro": "Es la duda número uno del B1. El truco: si dices cuándo pasó, usa el pasado.",
+  "rules": [
+   {
+    "h": "Past simple",
+    "t": "Con un momento terminado: yesterday, last week, in 2020, two days ago.",
+    "ex": "I saw that film yesterday."
+   },
+   {
+    "h": "Present perfect",
+    "t": "Sin decir cuándo: experiencias o resultados que importan ahora.",
+    "ex": "I've seen that film."
+   },
+   {
+    "h": "El truco",
+    "t": "¿Hay un «cuándo» terminado? Past simple. ¿Ever, never, just, already, yet? Present perfect.",
+    "ex": "Have you ever been to London?"
+   }
+  ],
+  "quiz": [
+   {
+    "p": "I ___ to Paris last summer.",
+    "o": [
+     "went",
+     "have gone"
+    ],
+    "a": 0,
+    "w": "Last summer es un momento terminado: past simple."
+   },
+   {
+    "p": "___ sushi? (¿Has comido sushi alguna vez?)",
+    "o": [
+     "Did you ever eat",
+     "Have you ever eaten"
+    ],
+    "a": 1,
+    "w": "Experiencia sin decir cuándo, con ever: present perfect."
+   },
+   {
+    "p": "She ___ her keys, so she can't get in.",
+    "o": [
+     "lost",
+     "has lost"
+    ],
+    "a": 1,
+    "w": "Resultado que importa ahora: present perfect."
+   },
+   {
+    "p": "We ___ a great time at the party on Saturday.",
+    "o": [
+     "had",
+     "have had"
+    ],
+    "a": 0,
+    "w": "On Saturday dice cuándo: past simple."
+   }
+  ],
+  "cta": {
+   "h": "¿Estás en nivel B1?",
+   "t": "Curso General English B1 a tu ritmo: tiempos verbales, pasiva, condicionales y mucha práctica interactiva.",
+   "btn": "Curso B1 · 89 €",
+   "href": "@/cursos-online/#b1",
+   "btn2": "Haz el test de nivel",
+   "href2": "@/test-de-nivel/"
+  },
+  "video": {
+   "cta": "Domina el B1",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "¿*Present perfect* o *past simple*?"
+      },
+      {
+       "k": "sub",
+       "v": "Si dices CUÁNDO, usa el pasado",
+       "at": 1
+      }
+     ],
+     "say": [
+      "¿Present perfect o past simple? Es la duda número uno del B1.",
+      "Con este truco no vuelves a fallar."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*Past simple*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "yesterday · last week · in 2020",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I *saw* that film yesterday.",
+       "at": 2
+      },
+      {
+       "k": "tr",
+       "v": "Vi esa película ayer.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Uno: si dices cuándo pasó, past simple.",
+      "Yesterday, last week, en dos mil veinte, hace dos días...",
+      {
+       "t": "I saw that film yesterday.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*Present perfect*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "sin decir cuándo: experiencias y resultados",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I*'ve seen* that film.",
+       "at": 2
+      },
+      {
+       "k": "tr",
+       "v": "He visto esa película (alguna vez).",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Dos: si no dices cuándo, present perfect.",
+      "Para experiencias o resultados que importan ahora.",
+      {
+       "t": "I've seen that film.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "¿Dices cuándo? Past simple",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "yesterday → *saw*",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "ever · never · just → *have seen*",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: si en la frase hay un cuándo terminado, past simple.",
+      "Con ever, never, just o already, present perfect."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Fui a Londres en 2019",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I *went* to London in 2019.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: fui a Londres en dos mil diecinueve?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "I went to London in 2019.",
+       "en": true
+      },
+      "Went: dices cuándo, así que past simple."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica los tiempos verbales con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 65
  },
  {
-  "slug": "",
+  "slug": "inversion-negativa",
   "level": "C1",
   "cat": "Gramática",
   "title": "Inversión negativa",
-  "hook": "Habla como en una película: 'Never have I…'"
+  "short": "Inversión negativa",
+  "hook": "Habla como en una película: 'Never have I…'",
+  "date": "2026-12-14",
+  "voice": "Sulafat",
+  "seo_title": "Inversión negativa en inglés: Never have I…, Not only did… (C1)",
+  "desc": "Never have I seen… Not only did she… La inversión negativa explicada con un truco: después del adverbio, ordena la frase como una pregunta. Vídeo y ejercicio para el C1.",
+  "intro": "Suena a película y en el C1 suma puntos. El truco: después del adverbio negativo, ordena la frase como una pregunta.",
+  "rules": [
+   {
+    "h": "Adverbio negativo al principio",
+    "t": "Never, rarely, seldom, hardly, not only, under no circumstances…",
+    "ex": "Rarely do I eat meat."
+   },
+   {
+    "h": "Orden de pregunta",
+    "t": "Auxiliar + sujeto. Si no hay auxiliar, do / does / did.",
+    "ex": "Not only did she win, she broke the record."
+   },
+   {
+    "h": "Cuándo usarla",
+    "t": "En writing formal y para dar énfasis. En una charla con amigos suena exagerado.",
+    "ex": "Under no circumstances should you open the door."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "Never ___ such a beautiful place.",
+    "o": [
+     "I have seen",
+     "have I seen"
+    ],
+    "a": 1,
+    "w": "Never al principio: auxiliar + sujeto, have I seen."
+   },
+   {
+    "p": "Not only ___ late, but he also forgot the tickets.",
+    "o": [
+     "he arrived",
+     "did he arrive"
+    ],
+    "a": 1,
+    "w": "Sin auxiliar en la frase original: añades did."
+   },
+   {
+    "p": "Hardly ___ when it started to rain.",
+    "o": [
+     "had we left",
+     "we had left"
+    ],
+    "a": 0,
+    "w": "Hardly… when: had + sujeto + participio."
+   },
+   {
+    "p": "Seldom ___ to the cinema these days.",
+    "o": [
+     "do we go",
+     "we go"
+    ],
+    "a": 0,
+    "w": "Seldom al principio: do + sujeto + verbo."
+   }
+  ],
+  "cta": {
+   "h": "¿Preparando el C1?",
+   "t": "Curso General English C1 a tu ritmo, o el curso Cambridge C1 Advanced con tests tipo examen.",
+   "btn": "Curso C1 · 89 €",
+   "href": "@/cursos-online/#c1",
+   "btn2": "Preparar el examen",
+   "href2": "@/examenes/"
+  },
+  "video": {
+   "cta": "Domina el C1",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "Never *have I* seen…"
+      },
+      {
+       "k": "sub",
+       "v": "La inversión negativa",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Never have I seen... Suena a película, ¿verdad?",
+      "Es la inversión negativa, y en el C1 suma muchos puntos."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Adverbio negativo *al principio*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "never · rarely · seldom · not only",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "*Rarely do I* eat meat.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Uno: pones un adverbio negativo al principio.",
+      "Never, rarely, seldom, not only...",
+      {
+       "t": "Rarely do I eat meat.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Luego, *como una pregunta*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "auxiliar + sujeto · si no hay, do / does / did",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "Not only *did she* win, she broke the record.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Dos: el resto va en orden de pregunta. Auxiliar, y luego sujeto.",
+      "Si no hay auxiliar, usas do, does o did.",
+      {
+       "t": "Not only did she win, she broke the record.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "Ordénalo como una pregunta",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "Never *have I* seen…",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "Hardly *had we* arrived…",
+       "at": 0
+      },
+      {
+       "k": "eq",
+       "v": "= writing formal",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: después del adverbio, ordena la frase como si fuera una pregunta.",
+      "Y úsala en writing formal, no en una charla con amigos."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "Empieza por «Rarely…»",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "I have rarely seen such a mess.",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "Rarely *have I* seen such a mess.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. Empieza por rarely: I have rarely seen such a mess.",
+      {
+       "pause": 3
+      },
+      {
+       "t": "Rarely have I seen such a mess.",
+       "en": true
+      },
+      "Auxiliar delante del sujeto."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica las estructuras avanzadas con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 67
  },
  {
-  "slug": "",
+  "slug": "la-edad-en-ingles",
   "level": "A1",
   "cat": "Errores típicos",
   "title": "La edad: I'm 25",
-  "hook": "En inglés no TIENES años"
+  "short": "La edad",
+  "hook": "En inglés no TIENES años",
+  "date": "2026-12-14",
+  "voice": "Charon",
+  "seo_title": "Cómo decir la edad en inglés: I'm 25, no «I have 25 years» (A1)",
+  "desc": "En inglés no tienes años: los eres. Por qué se dice I'm 25 y no I have 25 years, cómo preguntar la edad y un ejercicio para practicar. Nivel A1.",
+  "intro": "En inglés no tienes años: los eres. Por eso se dice I'm 25 y nunca «I have 25 years».",
+  "rules": [
+   {
+    "h": "Verbo be",
+    "t": "La edad se dice con be (am / is / are).",
+    "ex": "I'm 25. · She's 8."
+   },
+   {
+    "h": "Para preguntar",
+    "t": "How old + be + sujeto.",
+    "ex": "How old are you?"
+   },
+   {
+    "h": "years old: opcional",
+    "t": "Puedes añadir years old o nada. Nunca years solo.",
+    "ex": "I'm 25 years old. · I'm 25."
+   },
+   {
+    "h": "Igual que…",
+    "t": "Hambre, sed, frío o miedo también van con be.",
+    "ex": "I'm hungry. · I'm cold."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "I ___ 30.",
+    "o": [
+     "have",
+     "am"
+    ],
+    "a": 1,
+    "w": "La edad va con be: I am (I'm) 30."
+   },
+   {
+    "p": "How old ___ you?",
+    "o": [
+     "have",
+     "are"
+    ],
+    "a": 1,
+    "w": "How old are you?"
+   },
+   {
+    "p": "My son is 8 ___.",
+    "o": [
+     "years",
+     "years old"
+    ],
+    "a": 1,
+    "w": "Years old, o nada. Nunca years solo."
+   },
+   {
+    "p": "She ___ 18 years old.",
+    "o": [
+     "has",
+     "is"
+    ],
+    "a": 1,
+    "w": "She is 18 years old."
+   }
+  ],
+  "cta": {
+   "h": "¿Empiezas desde cero?",
+   "t": "Curso General English A1 a tu ritmo: presentarte, tu rutina, compras y viajes, con ejercicios interactivos.",
+   "btn": "Curso A1 · 89 €",
+   "href": "@/cursos-online/#a1",
+   "btn2": "Haz el test de nivel",
+   "href2": "@/test-de-nivel/"
+  },
+  "video": {
+   "cta": "Domina el A1",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "En inglés *no tienes* años"
+      },
+      {
+       "k": "wrong",
+       "v": "I have 25 years",
+       "at": 1
+      }
+     ],
+     "say": [
+      "En inglés no tienes años: los eres.",
+      "Nunca digas I have twenty-five years."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Usa el verbo *be*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I*'m* 25.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Tengo 25 años.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Uno: usa el verbo be.",
+      {
+       "t": "I'm twenty-five.",
+       "cap": "I'm 25.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Para preguntar: *How old*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "How old *are* you?",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "¿Cuántos años tienes?",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Dos: para preguntar, how old y el verbo be.",
+      {
+       "t": "How old are you?",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*years old*: opcional",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "I'm 25 *years old*.",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "I'm 25.",
+       "at": 0
+      },
+      {
+       "k": "wrong",
+       "v": "I'm 25 years.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Tres: puedes añadir years old al final, o nada.",
+      "Pero nunca years solo."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "Edad = verbo BE",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "I *am* 25",
+       "at": 0
+      },
+      {
+       "k": "eq",
+       "v": "= tengo 25 años",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "I *am* hungry",
+       "at": 1
+      },
+      {
+       "k": "eq",
+       "v": "= tengo hambre",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: edad, igual a verbo be.",
+      "Como con el hambre o el frío: I'm hungry, I'm cold."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Mi hermana tiene 10 años",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "My sister *is* 10.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: mi hermana tiene diez años?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "My sister is ten.",
+       "cap": "My sister is 10.",
+       "en": true
+      },
+      "Con is, porque hablas de ella."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica las primeras frases con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  }
  },
  {
-  "slug": "",
+  "slug": "subjuntivo-en-ingles",
   "level": "C2",
   "cat": "Gramática",
   "title": "El subjuntivo en inglés",
-  "hook": "Sí, en inglés también hay subjuntivo"
+  "short": "Subjuntivo",
+  "hook": "Sí, en inglés también hay subjuntivo",
+  "date": "2026-12-14",
+  "voice": "Sulafat",
+  "seo_title": "El subjuntivo en inglés: insist that she leave, if I were you (C2)",
+  "desc": "Sí, en inglés también hay subjuntivo: después de suggest, insist o demand, con it's essential that… y en if I were. El truco: forma base, sin -s ni to. Vídeo y ejercicio para el C2.",
+  "intro": "Es poco frecuente, pero en el C2 marca la diferencia. El truco: forma base del verbo, sin -s y sin to.",
+  "rules": [
+   {
+    "h": "suggest, insist, demand, recommend + that",
+    "t": "El verbo va en forma base, para todas las personas.",
+    "ex": "They insisted that she leave early."
+   },
+   {
+    "h": "It's essential / vital / important that",
+    "t": "También forma base. Con be: be, no is.",
+    "ex": "It's vital that he be informed."
+   },
+   {
+    "h": "If I were…",
+    "t": "Were para todas las personas en hipótesis (was es más informal).",
+    "ex": "If I were you, I'd accept."
+   },
+   {
+    "h": "Alternativa británica",
+    "t": "En inglés británico también se usa should + infinitivo.",
+    "ex": "They insisted that she should leave early."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "The manager insisted that every employee ___ the form.",
+    "o": [
+     "signs",
+     "sign"
+    ],
+    "a": 1,
+    "w": "Después de insist that: forma base, sign."
+   },
+   {
+    "p": "It's essential that she ___ present at the meeting.",
+    "o": [
+     "is",
+     "be"
+    ],
+    "a": 1,
+    "w": "It's essential that + forma base: be."
+   },
+   {
+    "p": "If I ___ rich, I'd travel more.",
+    "o": [
+     "was",
+     "were"
+    ],
+    "a": 1,
+    "w": "Were es la forma correcta en registro formal (was se oye en inglés informal)."
+   },
+   {
+    "p": "They demanded that the report ___ rewritten.",
+    "o": [
+     "be",
+     "is"
+    ],
+    "a": 0,
+    "w": "Demand that + forma base: be rewritten."
+   }
+  ],
+  "cta": {
+   "h": "¿Vas a por el C2?",
+   "t": "Curso General English C2 a tu ritmo, o el curso Cambridge C2 Proficiency con tests tipo examen.",
+   "btn": "Curso C2 · 89 €",
+   "href": "@/cursos-online/#c2",
+   "btn2": "Preparar el examen",
+   "href2": "@/examenes/"
+  },
+  "video": {
+   "cta": "Domina el C2",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "Sí: en inglés *hay subjuntivo*"
+      },
+      {
+       "k": "sub",
+       "v": "y en el C2 marca la diferencia",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Sí, en inglés también hay subjuntivo.",
+      "Es poco frecuente, pero en el C2 marca la diferencia."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*suggest · insist · demand*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "+ that + verbo en forma base",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "They insisted that she *leave* early.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Uno: después de verbos como suggest, insist, demand o recommend.",
+      "El verbo va en forma base, sin ese y sin to.",
+      {
+       "t": "They insisted that she leave early.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*It's essential that…*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "también vital, important",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "It's vital that he *be* informed.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Dos: también después de it's essential, vital o important that.",
+      {
+       "t": "It's vital that he be informed.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*If I were…*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "were para todas las personas",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "If I *were* you, I'd accept.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Tres: were para todas las personas en hipótesis.",
+      {
+       "t": "If I were you, I'd accept.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "Ni -s ni to: forma base",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "she leaves → she *leave*",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "he is → he *be*",
+       "at": 0
+      },
+      {
+       "k": "eq",
+       "v": "= también: should leave",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: quita la ese y el to. Forma base, y listo.",
+      "En inglés británico también vale should leave."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿rest o rests?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "The doctor recommended that he ___",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "…that he *rest*.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. The doctor recommended that he... ¿rest, o rests?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "The doctor recommended that he rest.",
+       "en": true
+      },
+      "Rest, en forma base."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica los matices del inglés con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  }
  },
  {
-  "slug": "",
+  "slug": "wish-if-only",
   "level": "B2",
   "cat": "Gramática",
   "title": "Wish / if only",
-  "hook": "Cómo decir 'ojalá' como un nativo"
+  "short": "Wish / if only",
+  "hook": "Cómo decir 'ojalá' como un nativo",
+  "date": "2026-12-14",
+  "voice": "Charon",
+  "seo_title": "Wish e if only: cómo decir «ojalá» en inglés (B2)",
+  "desc": "Cómo decir ojalá en inglés con wish e if only: pasado para el presente, past perfect para lamentar el pasado y would para quejas. Vídeo, explicación y ejercicio para el B2.",
+  "intro": "Ojalá se dice con wish o if only. El truco: el verbo da un paso atrás en el tiempo.",
+  "rules": [
+   {
+    "h": "Deseo sobre el presente",
+    "t": "wish + pasado.",
+    "ex": "I wish I had more time."
+   },
+   {
+    "h": "Lamentar el pasado",
+    "t": "wish / if only + past perfect.",
+    "ex": "If only I had studied more!"
+   },
+   {
+    "h": "Quejas",
+    "t": "wish + would: algo que otro hace y te molesta.",
+    "ex": "I wish you would stop talking."
+   },
+   {
+    "h": "El truco",
+    "t": "Después de wish, el verbo da un paso atrás. If only es igual, con más emoción.",
+    "ex": "have → had · studied → had studied"
+   }
+  ],
+  "quiz": [
+   {
+    "p": "I wish I ___ speak French.",
+    "o": [
+     "can",
+     "could"
+    ],
+    "a": 1,
+    "w": "Presente → un paso atrás: could."
+   },
+   {
+    "p": "If only I ___ that email yesterday!",
+    "o": [
+     "didn't send",
+     "hadn't sent"
+    ],
+    "a": 1,
+    "w": "Lamentas el pasado: past perfect, hadn't sent."
+   },
+   {
+    "p": "I wish it ___ raining. I want to go out.",
+    "o": [
+     "would stop",
+     "stops"
+    ],
+    "a": 0,
+    "w": "Te molesta algo que no depende de ti: would."
+   },
+   {
+    "p": "I wish I ___ taller.",
+    "o": [
+     "am",
+     "were"
+    ],
+    "a": 1,
+    "w": "Presente → pasado: were (was es más informal)."
+   }
+  ],
+  "cta": {
+   "h": "¿Preparando el B2?",
+   "t": "Curso General English B2 a tu ritmo, o el curso Cambridge B2 First con tests tipo examen.",
+   "btn": "Curso B2 · 89 €",
+   "href": "@/cursos-online/#b2",
+   "btn2": "Preparar el examen",
+   "href2": "@/examenes/"
+  },
+  "video": {
+   "cta": "Domina el B2",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "¿Cómo se dice *ojalá*?"
+      },
+      {
+       "k": "sub",
+       "v": "wish · if only",
+       "at": 1
+      }
+     ],
+     "say": [
+      "¿Cómo dices ojalá en inglés?",
+      "Con wish o if only. Pero el verbo da un paso atrás."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Presente → *pasado*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I wish I *had* more time.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Ojalá tuviera más tiempo.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Uno: para desear algo del presente, usas el pasado.",
+      {
+       "t": "I wish I had more time.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Pasado → *past perfect*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "If only I *had studied* more!",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "¡Ojalá hubiera estudiado más!",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Dos: para lamentar algo del pasado, past perfect.",
+      {
+       "t": "If only I had studied more!",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Quejas → *would*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "algo que otro hace y te molesta",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I wish you *would* stop talking.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Tres: para quejarte de lo que hace otro, would.",
+      {
+       "t": "I wish you would stop talking.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "Un paso atrás en el tiempo",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "have → *had*",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "studied → *had studied*",
+       "at": 0
+      },
+      {
+       "k": "eq",
+       "v": "if only = wish, con más emoción",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: después de wish, el verbo da un paso atrás.",
+      "If only funciona igual, pero con más emoción."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Ojalá viviera cerca del mar",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I wish I *lived* near the sea.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: ojalá viviera cerca del mar?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "I wish I lived near the sea.",
+       "en": true
+      },
+      "Lived, en pasado, porque hablas del presente."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica la gramática del B2 con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  }
  },
  {
-  "slug": "",
+  "slug": "i-agree-no-i-am-agree",
   "level": "A2",
   "cat": "Errores típicos",
   "title": "'I am agree' → 'I agree'",
-  "hook": "Nunca digas 'I am agree'"
+  "short": "I agree",
+  "hook": "Nunca digas 'I am agree'",
+  "date": "2026-12-14",
+  "voice": "Sulafat",
+  "seo_title": "«I am agree» es un error: se dice «I agree» (A2)",
+  "desc": "Por qué no se dice I am agree: agree es un verbo, como like o want. Cómo decir estoy de acuerdo, no estoy de acuerdo y ¿estás de acuerdo? en inglés. Vídeo y ejercicio.",
+  "intro": "Es uno de los errores más típicos. El truco: agree ya es un verbo, así que no necesita am.",
+  "rules": [
+   {
+    "h": "Afirmativa",
+    "t": "Agree es un verbo, como like o want.",
+    "ex": "I agree with you."
+   },
+   {
+    "h": "Negativa",
+    "t": "Con don't / doesn't, como cualquier verbo.",
+    "ex": "I don't agree."
+   },
+   {
+    "h": "Pregunta",
+    "t": "Con do / does.",
+    "ex": "Do you agree?"
+   },
+   {
+    "h": "Ojo",
+    "t": "I'm right sí lleva am: right no es un verbo.",
+    "ex": "You're right. = Tienes razón."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "I ___ with you.",
+    "o": [
+     "am agree",
+     "agree"
+    ],
+    "a": 1,
+    "w": "Agree es un verbo: I agree."
+   },
+   {
+    "p": "She ___ with the plan.",
+    "o": [
+     "agrees",
+     "is agree"
+    ],
+    "a": 0,
+    "w": "Tercera persona: agrees."
+   },
+   {
+    "p": "___ you agree?",
+    "o": [
+     "Are",
+     "Do"
+    ],
+    "a": 1,
+    "w": "Pregunta con do: Do you agree?"
+   },
+   {
+    "p": "We ___ agree.",
+    "o": [
+     "aren't",
+     "don't"
+    ],
+    "a": 1,
+    "w": "Negativa con don't: We don't agree."
+   }
+  ],
+  "cta": {
+   "h": "¿Estás en nivel A2?",
+   "t": "Curso General English A2 a tu ritmo: habla de tu vida, tus planes y tus experiencias sin estos errores.",
+   "btn": "Curso A2 · 89 €",
+   "href": "@/cursos-online/#a2",
+   "btn2": "Haz el test de nivel",
+   "href2": "@/test-de-nivel/"
+  },
+  "video": {
+   "cta": "Domina el A2",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "Nunca digas *I am agree*"
+      },
+      {
+       "k": "wrong",
+       "v": "I am agree",
+       "at": 0
+      }
+     ],
+     "say": [
+      "¿Dices I am agree? Es uno de los errores más típicos.",
+      "Y se arregla en un segundo."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*Agree* es un verbo",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "como like o want: no lleva am",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I *agree* with you.",
+       "at": 2
+      },
+      {
+       "k": "tr",
+       "v": "Estoy de acuerdo contigo.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Uno: agree es un verbo, como like o want.",
+      "No necesita am.",
+      {
+       "t": "I agree with you.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Negativa con *don't*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I *don't agree*.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "No estoy de acuerdo.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Dos: para negar, don't, como con cualquier verbo.",
+      {
+       "t": "I don't agree.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Pregunta con *do*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "*Do* you agree?",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "¿Estás de acuerdo?",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Tres: y para preguntar, do.",
+      {
+       "t": "Do you agree?",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "Si ya es un verbo, sin am",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "I *agree*",
+       "at": 0
+      },
+      {
+       "k": "eq",
+       "v": "= estoy de acuerdo",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "I*'m right*",
+       "at": 1
+      },
+      {
+       "k": "eq",
+       "v": "= tengo razón (right no es verbo)",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: si la palabra ya es un verbo, no le pongas am delante.",
+      "Ojo: I'm right sí lleva am, porque right no es un verbo."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "¿Estás de acuerdo conmigo?",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "*Do* you agree with me?",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: estás de acuerdo conmigo?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "Do you agree with me?",
+       "en": true
+      },
+      "Con do, sin are."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica los errores típicos con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  }
  },
  {
   "slug": "",

@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 CHROME = os.environ.get('CHROME', '/opt/pw-browsers/chromium-1243/chrome-linux64/chrome')
 MODEL = os.environ.get('TTS_MODEL', 'gemini-3.1-flash-tts-preview')
+FALLBACK = os.environ.get('TTS_FALLBACK', 'gemini-2.5-flash-preview-tts')
 FPS = 30
 TEMPO = float(os.environ.get('TEMPO', '1.06'))
 WORK = os.environ.get('WORK', '/tmp/truco_work')
@@ -35,16 +36,17 @@ def tts(text, voice, en, out):
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
     r = None
-    for k in range(6):
+    for k in range(8):
+        model = MODEL if k < 4 else FALLBACK  # si se agota la cuota del modelo principal, usa el de reserva
         try:
-            req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent',
+            req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent',
                                          data=json.dumps(body).encode(),
                                          headers={'Content-Type': 'application/json', 'x-goog-api-key': os.environ.get('GEMINI_API_KEY', 'dummy')})
             r = json.load(urllib.request.urlopen(req, timeout=180))
             break
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 503):
-                print('TTS', e.code, 'reintento'); time.sleep(30); continue
+                print('TTS', model, e.code, 'reintento'); time.sleep(20); continue
             raise
     pcm = base64.b64decode(r['candidates'][0]['content']['parts'][0]['inlineData']['data'])
     open(out + '.pcm', 'wb').write(pcm)

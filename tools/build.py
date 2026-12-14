@@ -68,8 +68,9 @@ BONOS = [(5, 110, '22,00', 'Para empezar', '', 'https://buy.stripe.com/14A8wP6i4
 # Trucos: tools/trucos.json (los que tienen slug y fecha <= hoy están publicados; el resto, "próximamente")
 ALL_TRICKS = json.load(open(os.path.join(ROOT, 'tools', 'trucos.json'), encoding='utf-8'))
 _today = date.today().isoformat()
-LIVE = sorted([t for t in ALL_TRICKS if t.get('slug') and t.get('date', '9999') <= _today], key=lambda t: t['date'], reverse=True)
-SOON = [t for t in ALL_TRICKS if t not in LIVE and not t.get('slug')]
+LIVE = sorted([t for t in ALL_TRICKS if t.get('slug') and t.get('date', '9999') <= _today
+               and os.path.exists(os.path.join(ROOT, 'assets', 'video', t.get('file', 'truco-' + t['slug']) + '.mp4'))], key=lambda t: (t['date'], ALL_TRICKS.index(t)), reverse=True)
+SOON = [t for t in ALL_TRICKS if t not in LIVE]
 TRICKS = LIVE + SOON
 
 # Resultados reales sacados de las opiniones de alumnos
