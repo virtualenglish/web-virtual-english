@@ -16,6 +16,8 @@ header.nav{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
 header.nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(3vw,16px);max-width:none}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;white-space:nowrap}
 .brand img{width:46px;height:46px;border-radius:50%}
+.brand img.wm{width:auto;height:52px;border-radius:0;display:block}
+header.nav .wrap{padding-block:14px}
 .menu{display:flex;gap:2px;flex:1;justify-content:center}
 .menu a{text-decoration:none;padding:10px 11px 7px;border-radius:999px;font-weight:600;font-size:16px;opacity:.92;white-space:nowrap}
 .menu a:hover{background:var(--navy2);opacity:1}.menu a[aria-current]{background:var(--mint);color:var(--navy);opacity:1}

@@ -136,7 +136,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     header = '' if bare else f'''<a class="skip" href="#main">Saltar al contenido</a>
 <header class="nav"><div class="wrap">
-<a class="brand" href="{r}"><img src="{r}assets/img/logo.png" alt="" width="46" height="46">Virtual English</a>
+<a class="brand" href="{r}" aria-label="Virtual English, inicio"><img class="wm" src="{r}assets/img/logo-wordmark.png" alt="Virtual English" width="86" height="52"></a>
 <nav class="menu" id="menu" aria-label="Principal">{menu}<a class="mcta" href="{r}test-de-nivel/">Test de nivel gratis</a></nav>
 <a class="btn m cta sm" href="{r}test-de-nivel/">Test de nivel gratis</a>
 <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i></button>
