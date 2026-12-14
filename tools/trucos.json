@@ -1,0 +1,452 @@
+[
+ {
+  "slug": "used-to-be-used-to-get-used-to",
+  "level": "B2",
+  "cat": "Gramática",
+  "title": "Used to, be used to y get used to",
+  "short": "Used to",
+  "hook": "¿Preparando el B2? Este error te quita puntos",
+  "date": "2026-12-13",
+  "duration": 59,
+  "seo_title": "Used to, be used to y get used to: diferencia y truco (B2)",
+  "desc": "Used to, be used to y get used to parecen lo mismo, pero no lo son. El truco: mira lo que va detrás. Vídeo de un minuto, explicación y ejercicio para el B2.",
+  "intro": "Parecen lo mismo, pero no lo son. El truco: mira lo que va detrás.",
+  "rules": [
+   {
+    "h": "used to + infinitivo",
+    "t": "Algo pasado que ya no existe.",
+    "ex": "I used to smoke."
+   },
+   {
+    "h": "be / get used to + -ing",
+    "t": "Costumbre: estar o acostumbrarse.",
+    "ex": "I'm used to working late."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "When I was a child, I ___ play football every day.",
+    "o": [
+     "used to",
+     "was used to"
+    ],
+    "a": 0,
+    "w": "Hábito pasado que ya no existe: used to + infinitivo."
+   },
+   {
+    "p": "Don't worry, I'm used to ___ late.",
+    "o": [
+     "work",
+     "working"
+    ],
+    "a": 1,
+    "w": "Estar acostumbrado: be used to + -ing."
+   },
+   {
+    "p": "I'm getting used to ___ in London.",
+    "o": [
+     "live",
+     "living"
+    ],
+    "a": 1,
+    "w": "Acostumbrarse: get used to + -ing."
+   }
+  ],
+  "cta": {
+   "h": "¿Preparando el B2?",
+   "t": "Curso General English B2 a tu ritmo, o clases con profesor para el B2 First.",
+   "btn": "Curso B2 · 89 €",
+   "href": "@/cursos-online/#b2",
+   "btn2": "Preparar el examen",
+   "href2": "@/examenes/"
+  },
+  "file": "truco-used-to",
+  "vdesc": "La diferencia entre used to, be used to y get used to explicada en menos de un minuto."
+ },
+ {
+  "slug": "pronunciar-ed-pasado",
+  "level": "A2",
+  "cat": "Pronunciación",
+  "title": "Las 3 formas de decir -ed",
+  "short": "-ed",
+  "hook": "'Worked' no se pronuncia 'work-ed'",
+  "voice": "Sulafat",
+  "seo_title": "Cómo se pronuncia -ed en inglés: las 3 formas /t/, /d/ e /ɪd/ (A2)",
+  "desc": "El pasado en -ed se pronuncia de tres formas: /t/, /d/ e /ɪd/. El truco para no decir 'work-ed': solo suma sílaba si el verbo acaba en t o d. Vídeo, explicación y ejercicio.",
+  "intro": "Casi nunca suena la e. El truco: solo añades una sílaba si el verbo acaba en t o d.",
+  "rules": [
+   {
+    "h": "/t/",
+    "t": "Después de p, k, f, s, sh, ch, x.",
+    "ex": "worked · stopped · watched"
+   },
+   {
+    "h": "/d/",
+    "t": "Después de vocales y del resto de sonidos.",
+    "ex": "played · lived · cleaned"
+   },
+   {
+    "h": "/ɪd/ (una sílaba más)",
+    "t": "Solo si el verbo acaba en t o d.",
+    "ex": "wanted · needed · decided"
+   },
+   {
+    "h": "El truco",
+    "t": "¿Acaba en t o d? Suma una sílaba. Si no, el pasado tiene las mismas sílabas que el verbo.",
+    "ex": "work → worked (1 sílaba)"
+   }
+  ],
+  "quiz": [
+   {
+    "p": "¿Cómo suena la -ed de «worked»?",
+    "o": [
+     "/t/",
+     "/d/",
+     "/ɪd/"
+    ],
+    "a": 0,
+    "w": "Work acaba en el sonido k (sordo): /t/. Se dice «workt», una sílaba."
+   },
+   {
+    "p": "¿Cómo suena la -ed de «played»?",
+    "o": [
+     "/t/",
+     "/d/",
+     "/ɪd/"
+    ],
+    "a": 1,
+    "w": "Después de vocal suena /d/: «playd»."
+   },
+   {
+    "p": "¿Cómo suena la -ed de «needed»?",
+    "o": [
+     "/t/",
+     "/d/",
+     "/ɪd/"
+    ],
+    "a": 2,
+    "w": "Need acaba en d, así que añades sílaba: «nee-did»."
+   },
+   {
+    "p": "¿Cuántas sílabas tiene «finished»?",
+    "o": [
+     "2",
+     "3"
+    ],
+    "a": 0,
+    "w": "Finish no acaba en t ni d: no sumas sílaba. «Fi-nisht», 2 sílabas."
+   }
+  ],
+  "cta": {
+   "h": "¿Estás en nivel A2?",
+   "t": "Curso General English A2 a tu ritmo: gramática, vocabulario, listening y pronunciación con ejercicios interactivos.",
+   "btn": "Curso A2 · 89 €",
+   "href": "@/cursos-online/#a2",
+   "btn2": "Haz el test de nivel",
+   "href2": "@/test-de-nivel/"
+  },
+  "video": {
+   "cta": "Domina el A2",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "Las 3 formas de decir *-ed*"
+      },
+      {
+       "k": "wrong",
+       "v": "work-ed",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El pasado en e-de se pronuncia de tres formas distintas.",
+      "Y casi nunca se pronuncia la e: worked tiene una sola sílaba."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Suena */t/*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "después de p, k, f, s, sh, ch",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "worked · stopped · watched",
+       "at": 2
+      }
+     ],
+     "say": [
+      {
+       "t": "Uno: suena como una te.",
+       "cap": "Uno: suena como una T."
+      },
+      "Después de sonidos sordos, como p, k, s o ch.",
+      {
+       "t": "Worked. Stopped. Watched.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Suena */d/*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "después de vocales y el resto de sonidos",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "played · lived · cleaned",
+       "at": 2
+      }
+     ],
+     "say": [
+      {
+       "t": "Dos: suena como una de suave.",
+       "cap": "Dos: suena como una D suave."
+      },
+      "Después de vocales y del resto de sonidos.",
+      {
+       "t": "Played. Lived. Cleaned.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Suena */ɪd/*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "solo si el verbo acaba en t o d",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "wanted · needed · decided",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Tres: aquí sí añades una sílaba.",
+      {
+       "t": "Pero solo si el verbo acaba en te o en de.",
+       "cap": "Pero solo si el verbo acaba en T o en D."
+      },
+      {
+       "t": "Wanted. Needed. Decided.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "¿Acaba en t o d? Suma una sílaba",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "want → *wan-ted*",
+       "at": 0
+      },
+      {
+       "k": "eq",
+       "v": "= 2 sílabas",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "work → *workt*",
+       "at": 1
+      },
+      {
+       "k": "eq",
+       "v": "= 1 sílaba, como work",
+       "at": 1
+      }
+     ],
+     "say": [
+      {
+       "t": "El truco: si el verbo acaba en te o de, sumas una sílaba.",
+       "cap": "El truco: si el verbo acaba en T o D, sumas una sílaba."
+      },
+      "Si no, el pasado tiene las mismas sílabas que el verbo."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cuántas sílabas tiene?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "finished",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "fi-nisht → *2 sílabas*",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cuántas sílabas tiene finished?",
+      {
+       "pause": 3
+      },
+      "Dos. Acaba en sh, así que no sumas sílaba.",
+      {
+       "t": "Finished.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica la pronunciación con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 75,
+  "date": "2026-12-14"
+ },
+ {
+  "slug": "",
+  "level": "B1",
+  "cat": "Gramática",
+  "title": "Present perfect vs past simple",
+  "hook": "Si dices CUÁNDO, usa el pasado"
+ },
+ {
+  "slug": "",
+  "level": "C1",
+  "cat": "Gramática",
+  "title": "Inversión negativa",
+  "hook": "Habla como en una película: 'Never have I…'"
+ },
+ {
+  "slug": "",
+  "level": "A1",
+  "cat": "Errores típicos",
+  "title": "La edad: I'm 25",
+  "hook": "En inglés no TIENES años"
+ },
+ {
+  "slug": "",
+  "level": "C2",
+  "cat": "Gramática",
+  "title": "El subjuntivo en inglés",
+  "hook": "Sí, en inglés también hay subjuntivo"
+ },
+ {
+  "slug": "",
+  "level": "B2",
+  "cat": "Gramática",
+  "title": "Wish / if only",
+  "hook": "Cómo decir 'ojalá' como un nativo"
+ },
+ {
+  "slug": "",
+  "level": "A2",
+  "cat": "Errores típicos",
+  "title": "'I am agree' → 'I agree'",
+  "hook": "Nunca digas 'I am agree'"
+ },
+ {
+  "slug": "",
+  "level": "B1",
+  "cat": "Gramática",
+  "title": "For vs since",
+  "hook": "¿For o since? Mira lo que va detrás"
+ },
+ {
+  "slug": "",
+  "level": "C1",
+  "cat": "Gramática",
+  "title": "Cleft sentences",
+  "hook": "Cómo dar énfasis sin levantar la voz"
+ },
+ {
+  "slug": "",
+  "level": "A1",
+  "cat": "Día a día",
+  "title": "Preséntate en 3 frases",
+  "hook": "Preséntate en inglés en 5 segundos"
+ },
+ {
+  "slug": "",
+  "level": "C2",
+  "cat": "Vocabulario",
+  "title": "Phrasal verbs con muchos significados",
+  "hook": "'Pick up' tiene al menos 5 significados"
+ },
+ {
+  "slug": "",
+  "level": "A2",
+  "cat": "Viajes",
+  "title": "Check-in en el hotel",
+  "hook": "Llegas al hotel: esto es lo que tienes que decir"
+ },
+ {
+  "slug": "",
+  "level": "B1",
+  "cat": "Errores típicos",
+  "title": "Bored vs boring",
+  "hook": "Puedes estar diciendo que eres aburrido"
+ },
+ {
+  "slug": "",
+  "level": "A1",
+  "cat": "Viajes",
+  "title": "Pedir en una cafetería",
+  "hook": "Deja de decir 'I want' en el bar"
+ }
+]

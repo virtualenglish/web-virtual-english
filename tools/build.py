@@ -65,24 +65,12 @@ BONOS = [(5, 110, '22,00', 'Para empezar', '', 'https://buy.stripe.com/14A8wP6i4
          (15, 295, '19,67', 'Ahorras 35 €', '', 'https://buy.stripe.com/28EeVddKw4zI8ob2TI1VK2y'),
          (20, 385, '19,25', 'Ahorras 55 €', '', 'https://buy.stripe.com/9B6dR99uggiqeMz1PE1VK2z')]
 
-# Trucos: (nivel, categoría, título, gancho, slug si ya tiene página)
-TRICKS = [
-    ('B2', 'Gramática', 'Used to, be used to y get used to', '¿Preparando el B2? Este error te quita puntos', 'used-to-be-used-to-get-used-to'),
-    ('A2', 'Pronunciación', 'Las 3 formas de decir -ed', "'Worked' no se pronuncia 'work-ed'", ''),
-    ('B1', 'Gramática', 'Present perfect vs past simple', 'Si dices CUÁNDO, usa el pasado', ''),
-    ('C1', 'Gramática', 'Inversión negativa', "Habla como en una película: 'Never have I…'", ''),
-    ('A1', 'Errores típicos', "La edad: I'm 25", 'En inglés no TIENES años', ''),
-    ('C2', 'Gramática', 'El subjuntivo en inglés', 'Sí, en inglés también hay subjuntivo', ''),
-    ('B2', 'Gramática', 'Wish / if only', "Cómo decir 'ojalá' como un nativo", ''),
-    ('A2', 'Errores típicos', "'I am agree' → 'I agree'", "Nunca digas 'I am agree'", ''),
-    ('B1', 'Gramática', 'For vs since', '¿For o since? Mira lo que va detrás', ''),
-    ('C1', 'Gramática', 'Cleft sentences', 'Cómo dar énfasis sin levantar la voz', ''),
-    ('A1', 'Día a día', 'Preséntate en 3 frases', 'Preséntate en inglés en 5 segundos', ''),
-    ('C2', 'Vocabulario', 'Phrasal verbs con muchos significados', "'Pick up' tiene al menos 5 significados", ''),
-    ('A2', 'Viajes', 'Check-in en el hotel', 'Llegas al hotel: esto es lo que tienes que decir', ''),
-    ('B1', 'Errores típicos', 'Bored vs boring', 'Puedes estar diciendo que eres aburrido', ''),
-    ('A1', 'Viajes', 'Pedir en una cafetería', "Deja de decir 'I want' en el bar", ''),
-]
+# Trucos: tools/trucos.json (los que tienen slug y fecha <= hoy están publicados; el resto, "próximamente")
+ALL_TRICKS = json.load(open(os.path.join(ROOT, 'tools', 'trucos.json'), encoding='utf-8'))
+_today = date.today().isoformat()
+LIVE = sorted([t for t in ALL_TRICKS if t.get('slug') and t.get('date', '9999') <= _today], key=lambda t: t['date'], reverse=True)
+SOON = [t for t in ALL_TRICKS if t not in LIVE and not t.get('slug')]
+TRICKS = LIVE + SOON
 
 # Resultados reales sacados de las opiniones de alumnos
 PASSES = [('Aptis B1', 'Luis, en 3 meses'), ('Cambridge C1', 'Nuria (CAE)'), ('Aptis B2', 'Luisa, para su oposición'),
@@ -204,7 +192,7 @@ def teachers(dark=False):
 </div>'''
 
 def trick_card(t):
-    lv, cat, title, hook, slug = t
+    lv, cat, title, hook, slug = t['level'], t['cat'], t['title'], t['hook'], t.get('slug') if t in LIVE else ''
     if slug:
         return (f'<a class="tc live" href="@/trucos/{slug}/" data-l="{lv}" data-c="{e(cat)}"><span class="lv">{lv}</span>'
                 f'<b>{e(title)}</b><span class="hook">{e(hook)}</span><span class="small" style="font-weight:700">Ver vídeo y ejercicio →</span></a>')
@@ -480,32 +468,36 @@ cat_btn = ''.join(f'<button data-c="{e(x)}" class="{"on" if x == "all" else ""}"
 page('trucos/', 'Trucos de inglés para cada nivel, con vídeo y ejercicio | Virtual English',
      'Trucos de inglés cortos de A1 a C2: gramática, pronunciación, errores típicos, viajes y día a día. Cada truco con su vídeo, la explicación y un ejercicio para practicar. Gratis.',
      f'''
-<section class="band page-head"><div class="wrap">{crumbs(('', 'Trucos'))}<span class="tag">Gratis</span><h1>Trucos de inglés para cada nivel</h1><p class="muted">Un vídeo corto, la explicación y un ejercicio. Cada semana añadimos nuevos trucos de nuestro <a href="{TIKTOK}">TikTok</a> e <a href="{INSTA}">Instagram</a>.</p></div></section>
+<section class="band page-head"><div class="wrap">{crumbs(('', 'Trucos'))}<span class="tag">Gratis</span><h1>Trucos de inglés para cada nivel</h1><p class="muted">Un vídeo corto, la explicación y un ejercicio. Cada día añadimos un truco nuevo de nuestro <a href="{TIKTOK}">TikTok</a> e <a href="{INSTA}">Instagram</a>.</p></div></section>
 <section class="band" style="padding-top:8px"><div class="wrap" id="tfilter"><div class="filters">{lv_btn}</div><div class="filters" style="margin-top:-10px">{cat_btn}</div>
 <div class="tgrid" id="tgrid">{''.join(trick_card(t) for t in TRICKS)}</div><p class="muted" id="tnone" hidden>Aún no hay trucos con este filtro.</p></div></section>
 ''', nav='trucos/')
 
-EXQ = [{'p': 'When I was a child, I ___ play football every day.', 'o': ['used to', 'was used to'], 'a': 0, 'w': 'Hábito pasado que ya no existe: used to + infinitivo.'},
-       {'p': "Don't worry, I'm used to ___ late.", 'o': ['work', 'working'], 'a': 1, 'w': 'Estar acostumbrado: be used to + -ing.'},
-       {'p': "I'm getting used to ___ in London.", 'o': ['live', 'living'], 'a': 1, 'w': 'Acostumbrarse: get used to + -ing.'}]
-video_ld = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': 'Used to, be used to y get used to: truco de inglés B2',
-            'description': 'La diferencia entre used to, be used to y get used to explicada en menos de un minuto.',
-            'thumbnailUrl': SITE + '/assets/img/truco-used-to.jpg', 'contentUrl': SITE + '/assets/video/truco-used-to.mp4',
-            'uploadDate': '2026-12-13', 'duration': 'PT59S', 'inLanguage': 'es'}
-page('trucos/used-to-be-used-to-get-used-to/', 'Used to, be used to y get used to: diferencia y truco (B2) | Virtual English',
-     'Used to, be used to y get used to parecen lo mismo, pero no lo son. El truco: mira lo que va detrás. Vídeo de un minuto, explicación y ejercicio para el B2.',
-     f'''
+def trick_page(t):
+    slug, lv = t['slug'], t['level']
+    f = t.get('file', f'truco-{slug}')
+    vid, img = f'assets/video/{f}.mp4', f'assets/img/{f}.jpg'
+    ld = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': f"{t['title']}: truco de inglés {lv}",
+          'description': t.get('vdesc', t['desc']), 'thumbnailUrl': SITE + '/' + img, 'contentUrl': SITE + '/' + vid,
+          'uploadDate': t['date'], 'duration': f"PT{t.get('duration', 60)}S", 'inLanguage': 'es'}
+    rules = ''.join(f'<div><b>{e(r["h"])}</b>{e(r["t"])}<br><i>{e(r["ex"])}</i></div>' for r in t['rules'])
+    c = t['cta']
+    btn2 = f'<a class="btn o" href="{c["href2"]}">{e(c["btn2"])}</a>' if c.get('btn2') else ''
+    page(f'trucos/{slug}/', f"{t['seo_title']} | Virtual English", t['desc'], f'''
 <section class="band"><div class="wrap">
-{crumbs(('trucos/', 'Trucos'), ('', 'Used to'))}
+{crumbs(('trucos/', 'Trucos'), ('', t.get('short', t['title'])))}
 <div class="trick" style="margin-top:16px">
-<div class="phone"><video controls playsinline preload="metadata" poster="@/assets/img/truco-used-to.jpg" src="@/assets/video/truco-used-to.mp4"></video></div>
-<div><span class="tag">B2 · Gramática</span><h1>Used to, be used to y get used to</h1>
-<p class="muted" style="font-size:19px">Parecen lo mismo, pero no lo son. El truco: mira lo que va detrás.</p>
-<div class="rule"><div><b>used to + infinitivo</b>Algo pasado que ya no existe.<br><i>I used to smoke.</i></div><div><b>be / get used to + -ing</b>Costumbre: estar o acostumbrarse.<br><i>I'm used to working late.</i></div></div>
-<div class="card" id="ex" data-q="{e(json.dumps(EXQ, ensure_ascii=False))}"><h2 style="font-size:26px">Pruébate</h2></div>
-<div class="card dark" style="border:0;margin-top:20px"><h2 style="font-size:26px">¿Preparando el B2?</h2><p class="muted">Curso General English B2 a tu ritmo, o clases con profesor para el B2 First.</p><div class="row"><a class="btn m" href="@/cursos-online/#b2">Curso B2 · 89 €</a><a class="btn o" href="@/examenes/">Preparar el examen</a></div></div>
+<div class="phone"><video controls playsinline preload="metadata" poster="@/{img}" src="@/{vid}"></video></div>
+<div><span class="tag">{lv} · {e(t['cat'])}</span><h1>{e(t['title'])}</h1>
+<p class="muted" style="font-size:19px">{e(t['intro'])}</p>
+<div class="rule">{rules}</div>
+<div class="card" id="ex" data-q="{e(json.dumps(t['quiz'], ensure_ascii=False))}"><h2 style="font-size:26px">Pruébate</h2></div>
+<div class="card dark" style="border:0;margin-top:20px"><h2 style="font-size:26px">{e(c['h'])}</h2><p class="muted">{e(c['t'])}</p><div class="row"><a class="btn m" href="{c['href']}">{e(c['btn'])}</a>{btn2}</div></div>
 </div></div></div></section>
-''', nav='trucos/', ld=[video_ld])
+''', nav='trucos/', ld=[ld])
+
+for t in LIVE:
+    trick_page(t)
 
 # ---------------------------------------------------------------- OPINIONES
 counts = {k: sum(1 for r in REVIEWS if kind(r[2]) == k) for k in KINDS}
