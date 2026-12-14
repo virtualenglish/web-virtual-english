@@ -6,8 +6,11 @@ Escribe un index.html por página en la raíz del repositorio. Todos los enlaces
 internos son relativos, así que la web funciona igual en la dirección de prueba
 de GitHub Pages que en virtual-english.com.
 """
-import html, json, os, re
+import hashlib, html, json, os, re
 from datetime import date
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def _ver(f):
+    return hashlib.md5(open(os.path.join(_ROOT, 'assets', f), 'rb').read()).hexdigest()[:8]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://virtual-english.com'
@@ -168,14 +171,14 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 <meta name="theme-color" content="#1B263B">
 <link rel="icon" href="{r}assets/img/favicon.png" type="image/png"><link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png">
 <link rel="preload" href="{r}assets/fonts/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{r}assets/site.css">
+<link rel="stylesheet" href="{r}assets/site.css?v={_ver('site.css')}">
 {lds}</head><body>
 {header}
 <main id="main">
 {body}
 </main>
 {footer}
-<script src="{r}assets/site.js" defer></script>{extra_js}
+<script src="{r}assets/site.js?v={_ver('site.js')}" defer></script>{extra_js}
 </body></html>
 '''
     out = os.path.join(ROOT, path, 'index.html') if path.endswith('/') or path == '' else os.path.join(ROOT, path)
@@ -263,8 +266,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <h1>Inglés con objetivos claros. <span class="hl">Resultados que se certifican.</span></h1>
 <p class="lead">Clases en directo con profesor o cursos a tu ritmo con corrector de IA. Tú eliges cómo; nosotros te llevamos al nivel que necesitas.</p>
 <div class="chips"><span>Cambridge</span><span>Aptis</span><span>IELTS</span><span>Trinity</span><span>PAU</span><span>A1 – C2</span></div>
-<div class="row"><a class="btn m" href="@/cursos-online/">Cursos desde 89 €</a><a class="btn o" href="@/clases/">Clases desde 49,95 €/mes</a></div>
-<a class="xmas" href="@/regala-ingles/">🎁 <b>Esta Navidad, regala inglés</b><span>Vale regalo con 12 meses de acceso →</span></a>
+<div class="row"><a class="btn m" href="@/cursos-online/">Cursos desde 89 €</a><a class="btn o" href="@/clases/">Clases desde 49,95 €/mes</a><a class="btn o" href="@/regala-ingles/" style="color:var(--mint)">🎁 Regala inglés esta Navidad</a></div>
 <div class="hero-proof">{seal()}<p style="margin:0">Todos nuestros alumnos que se han presentado a un examen oficial <b>lo han aprobado</b>.<br><a href="@/opiniones/" style="color:var(--mint)">Lee sus {NREV} opiniones →</a></p></div>
 </div>
 <div class="quiz" id="quiz" data-test="{TESTP}" aria-live="polite"></div>

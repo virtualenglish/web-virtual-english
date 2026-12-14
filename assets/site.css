@@ -205,5 +205,3 @@ footer .legalrow a{display:inline;padding:0}
 .vt-share{background:#EAF4EC;border-radius:16px;padding:16px 18px;margin-top:22px}
 @media(max-width:1180px){.vt-top{top:64px}}
 
-.xmas{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:16px;padding:12px 20px 10px;border:2px dashed var(--mint);border-radius:18px;color:var(--mint);text-decoration:none;font-size:18px}
-.xmas b{color:#fff}.xmas span{text-decoration:underline;text-underline-offset:3px}.xmas:hover{background:rgba(181,212,186,.1)}
