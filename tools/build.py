@@ -281,7 +281,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <h2>¿Cómo quieres aprender?</h2><p class="muted">Dos formas, un mismo método. Sin matrícula ni permanencia.</p>
 <div class="grid2" style="margin-top:24px">
 <article class="card dark" style="border-color:var(--navy)"><span class="tag">Con profesor</span><h3>Clases en directo, individuales o en grupo reducido</h3>
-<div class="price">49,95 € <small>/mes en grupo</small></div><div class="small muted">Individual desde 69,95 €/mes · bonos desde 19,25 € la sesión</div>
+<div class="price">49,95 € <small>/mes en grupo</small></div><div class="small muted">Individual desde 69,95 €/mes · bonos 1 a 1 desde 19,25 € la clase</div>
 <ul class="check"><li>Plan a tu medida y profesor especializado</li><li>Exámenes oficiales con simulacros</li><li>Plataforma 24/7 con cientos de ejercicios</li></ul>
 <a class="btn m" href="@/clases/">Calcular mi precio</a></article>
 <article class="card"><span class="tag">A tu ritmo</span><h3>Cursos online de A1 a C2, Aptis y Cambridge</h3>
@@ -377,9 +377,9 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 
 # ---------------------------------------------------------------- CLASES
 packs_rows = ''.join(f'<tr><td><b>{n}</b></td><td class="r">{s}</td><td class="r">{i} €</td><td class="r">{g} €</td></tr>' for n, s, i, g in PACKS)
-bonos = ''.join(f'''<div class="card row" style="justify-content:space-between;padding:16px 20px"><div><b style="font-size:20px">{n} sesiones</b>{f' <span class="tag" style="margin:0 0 0 6px">{tag}</span>' if tag else ''}<div class="small muted">{per} € por sesión · {sub}</div></div><div class="row"><b style="font-size:26px">{p} €</b><a class="btn n sm" href="{buy}">Comprar bono</a></div></div>''' for n, p, per, sub, tag, buy in BONOS)
+bonos = ''.join(f'''<div class="card row" style="justify-content:space-between;padding:16px 20px"><div><b style="font-size:20px">{n} clases 1 a 1</b>{f' <span class="tag" style="margin:0 0 0 6px">{tag}</span>' if tag else ''}<div class="small muted">{per} € por clase · {sub}</div></div><div class="row"><b style="font-size:26px">{p} €</b><a class="btn n sm" href="{buy}">Comprar bono</a></div></div>''' for n, p, per, sub, tag, buy in BONOS)
 page('clases/', 'Clases de inglés online con profesor, individuales o en grupo | Virtual English',
-     'Clases de inglés en directo por videollamada, individuales desde 69,95 €/mes o en grupo reducido desde 49,95 €/mes. Bonos sin cuota desde 19,25 € la sesión. Plataforma 24/7 incluida.',
+     'Clases de inglés en directo por videollamada, individuales desde 69,95 €/mes o en grupo reducido desde 49,95 €/mes. Bonos de clases 1 a 1 sin cuota desde 19,25 € la clase. Plataforma 24/7 incluida.',
      f'''
 <section class="band page-head"><div class="wrap">{crumbs(('', 'Clases con profesor'))}<span class="tag">Con profesor</span><h1>Clases de inglés en directo</h1><p class="muted">Individuales o en grupos reducidos, por videollamada, con un plan hecho a tu medida. Todos los packs incluyen la plataforma interactiva 24/7, con cientos de ejercicios autocorregibles y la explicación de cada respuesta.</p></div></section>
 <section class="band"><div class="wrap calc">
@@ -391,7 +391,7 @@ page('clases/', 'Clases de inglés online con profesor, individuales o en grupo 
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap grid2">
 <div><h2>Todos los packs</h2><div class="scroll"><table><thead><tr><th>Pack</th><th class="r">Sesiones/semana</th><th class="r">Individual</th><th class="r">Grupo</th></tr></thead><tbody>{packs_rows}</tbody></table></div><p class="small muted">Precios mensuales. En los packs grupales, el precio es por alumno.</p></div>
-<div><h2>Bonos sin cuota</h2><p class="muted">Compras las sesiones y las usas a tu ritmo.</p><div style="display:grid;gap:10px">{bonos}</div></div>
+<div><h2>Bonos sin cuota · clases 1 a 1</h2><p class="muted">Clases individuales, solo tú y tu profesor. Compras las clases y las usas a tu ritmo.</p><div style="display:grid;gap:10px">{bonos}</div></div>
 </div></section>
 <section class="dark band"><div class="wrap"><h2>Quién te enseña</h2>{teachers()}</div></section>
 <section class="band"><div class="wrap center"><h2>¿No sabes por dónde empezar?</h2><p class="muted">Haz el test de nivel y te proponemos el plan que encaja con tu objetivo.</p><div class="row" style="justify-content:center">{btn_test('n')}<a class="btn o" href="{wa('Hola, quiero información sobre las clases de inglés')}">Preguntar por WhatsApp</a></div></div></section>
