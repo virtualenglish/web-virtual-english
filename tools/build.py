@@ -264,6 +264,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <p class="lead">Clases en directo con profesor o cursos a tu ritmo con corrector de IA. Tú eliges cómo; nosotros te llevamos al nivel que necesitas.</p>
 <div class="chips"><span>Cambridge</span><span>Aptis</span><span>IELTS</span><span>Trinity</span><span>PAU</span><span>A1 – C2</span></div>
 <div class="row"><a class="btn m" href="@/cursos-online/">Cursos desde 89 €</a><a class="btn o" href="@/clases/">Clases desde 49,95 €/mes</a></div>
+<a class="xmas" href="@/regala-ingles/">🎁 <b>Esta Navidad, regala inglés</b><span>Vale regalo con 12 meses de acceso →</span></a>
 <div class="hero-proof">{seal()}<p style="margin:0">Todos nuestros alumnos que se han presentado a un examen oficial <b>lo han aprobado</b>.<br><a href="@/opiniones/" style="color:var(--mint)">Lee sus {NREV} opiniones →</a></p></div>
 </div>
 <div class="quiz" id="quiz" data-test="{TESTP}" aria-live="polite"></div>
@@ -566,6 +567,7 @@ page('enlaces/', 'Enlaces · Virtual English', 'Test de nivel gratis, cursos onl
 <img src="@/assets/img/logo.png" alt="Virtual English" width="110" height="110">
 <h1 style="font-size:34px">Aprende inglés a tu ritmo</h1><p class="muted">Cursos online del A1 al C2 · Cambridge · Aptis</p>
 <a class="btn m" href="{TESTP}">🎯 Test de nivel GRATIS</a>
+<a class="btn m" href="@/regala-ingles/">🎁 Esta Navidad, regala inglés</a>
 <a class="btn m" href="@/cursos-online/">📚 Ver los cursos online</a>
 <a class="btn o" href="@/trucos/">💡 Trucos de inglés con ejercicio</a>
 <a class="btn o" href="@/clases/">👩‍🏫 Clases con profesor</a>
