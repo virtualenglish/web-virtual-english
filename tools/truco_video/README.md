@@ -28,5 +28,7 @@ sin `slug` sale como "Próximamente". Campos de un truco publicado:
 3. `pip install playwright` si falta; `python3 tools/truco_video/make.py <slug> preview` y mirar
    `/tmp/truco_work/<slug>/preview.jpg`; después `python3 tools/truco_video/make.py <slug>`.
    Genera `assets/video/truco-<slug>.mp4`, `assets/img/truco-<slug>.jpg` y una copia en `/mnt/project-files/trucos/videos/`.
-   Voz: Gemini TTS (`gemini-3.1-flash-tts-preview`), una llamada por frase (unas 15 al día).
+   Voz: Gemini TTS (`gemini-2.5-flash-preview-tts`, reserva `gemini-2.5-pro-preview-tts`), una llamada por frase (unas 15 al día).
+   El acento TIENE que ser de España: comprueba el audio final con un modelo Gemini (p. ej. gemini-3-flash-preview: «¿acento de España o latinoamericano?»)
+   y si sale latino, borra /tmp/truco_work/<slug> y repite. (gemini-3.1-flash-tts-preview tendía a sonar latinoamericano.)
 4. `python3 tools/build.py`, revisar `trucos/<slug>/index.html`, commit y push a `main` (la web se actualiza en ~1 min).

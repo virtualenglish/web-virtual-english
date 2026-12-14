@@ -12,15 +12,16 @@ import asyncio, base64, json, os, shutil, subprocess, sys, time, urllib.request,
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 CHROME = os.environ.get('CHROME', '/opt/pw-browsers/chromium-1243/chrome-linux64/chrome')
-MODEL = os.environ.get('TTS_MODEL', 'gemini-3.1-flash-tts-preview')
-FALLBACK = os.environ.get('TTS_FALLBACK', 'gemini-2.5-flash-preview-tts')
+MODEL = os.environ.get('TTS_MODEL', 'gemini-2.5-flash-preview-tts')
+FALLBACK = os.environ.get('TTS_FALLBACK', 'gemini-2.5-pro-preview-tts')
 FPS = 30
 TEMPO = float(os.environ.get('TEMPO', '1.06'))
 WORK = os.environ.get('WORK', '/tmp/truco_work')
 FEM = ('Sulafat', 'Kore', 'Gacrux', 'Vindemiatrix', 'Aoede')
-ES = ('Lee este texto como {w} profesor{a} de inglés de España que graba un vídeo corto para TikTok: acento castellano '
-      'peninsular (nunca latinoamericano), voz cercana, clara y con energía, ritmo ágil. Si aparecen palabras en inglés, '
-      'pronúncialas con buen acento inglés. Lee solo el texto, sin añadir nada.\n\nTexto: ')
+ES = ('Lee este texto con acento de España (castellano de Madrid, con la z y la c pronunciadas como en España, distinción '
+      'entre s y z), nunca latinoamericano. Eres {w} profesor{a} de inglés español{a2} grabando un vídeo corto para TikTok: '
+      'voz cercana, clara y con energía, ritmo ágil. Si aparecen palabras en inglés, pronúncialas con buen acento inglés. '
+      'Lee solo el texto, sin añadir nada.\n\nTexto: ')
 EN = ('Say the following in clear, natural British English, slowly and distinctly, like a teacher modelling '
       'pronunciation for students. Read only the text.\n\nText: ')
 
@@ -31,23 +32,27 @@ def tts(text, voice, en, out):
     if os.path.exists(out):
         return
     fem = voice in FEM
-    st = EN if en else ES.format(w='una' if fem else 'un', a='a' if fem else '')
+    st = EN if en else ES.format(w='una' if fem else 'un', a='a' if fem else '', a2='a' if fem else '')
     body = {'contents': [{'parts': [{'text': st + text}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
     r = None
-    for k in range(8):
+    for k in range(10):
         model = MODEL if k < 4 else FALLBACK  # si se agota la cuota del modelo principal, usa el de reserva
         try:
             req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent',
                                          data=json.dumps(body).encode(),
                                          headers={'Content-Type': 'application/json', 'x-goog-api-key': os.environ.get('GEMINI_API_KEY', 'dummy')})
             r = json.load(urllib.request.urlopen(req, timeout=180))
-            break
+            if 'content' in r['candidates'][0]:
+                break
+            print('TTS sin audio', r['candidates'][0].get('finishReason'), 'reintento'); r = None; continue
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 503):
+            if e.code in (400, 429, 500, 503):
                 print('TTS', model, e.code, 'reintento'); time.sleep(20); continue
             raise
+        except (TimeoutError, urllib.error.URLError, ConnectionError) as e:
+            print('TTS', model, 'error de red', e, 'reintento'); time.sleep(5); continue
     pcm = base64.b64decode(r['candidates'][0]['content']['parts'][0]['inlineData']['data'])
     open(out + '.pcm', 'wb').write(pcm)
     tr = 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse'
