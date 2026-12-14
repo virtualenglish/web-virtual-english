@@ -389,6 +389,16 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 {VDLG}
 ''', nav='cursos-online/', ld=[course_ld, faq_ld(FAQ_C)])
 
+FAQ_CL = [
+    ('¿Cuánto cuestan las clases de inglés online?', 'En grupo reducido, desde 49,95 € al mes por alumno (una sesión a la semana). Individuales, desde 69,95 € al mes. Si prefieres no tener cuota mensual, los bonos de clases 1 a 1 salen desde 19,25 € la clase.'),
+    ('¿Qué diferencia hay entre un pack y un bono?', 'El pack es una cuota mensual con un número fijo de sesiones a la semana (de 1 a 4), en grupo o individual. El bono es un paquete de 5, 10, 15 o 20 clases individuales que compras una vez y usas a tu ritmo, sin cuota.'),
+    ('¿Cómo son las clases?', 'En directo y por videollamada (Zoom o Google Meet), con un profesor de Virtual English. Puedes elegir clases individuales, solo tú y tu profesor, o en grupos reducidos con alumnos de tu nivel.'),
+    ('¿Qué incluyen además de las clases?', 'Todos los packs incluyen la plataforma interactiva disponible 24 horas, con cientos de ejercicios autocorregibles y la explicación de cada respuesta, para que practiques entre clase y clase.'),
+    ('¿Puedo preparar un examen oficial en las clases?', 'Sí. Preparamos Cambridge (B1, B2 First, C1 Advanced y C2 Proficiency), Aptis, IELTS, Trinity y la PAU, con simulacros y corrección de writing y speaking. Más información en <a href="@/examenes/">exámenes oficiales</a>.'),
+    ('¿Se graban las clases?', 'No. Las clases no se graban salvo que se te informe previamente.'),
+    ('¿Cómo empiezo?', 'Haz el <a href="@/test-de-nivel/">test de nivel gratis</a> (unos 15 minutos) y escríbenos por WhatsApp: te proponemos el plan que encaja con tu nivel, tu objetivo y tu horario.'),
+]
+
 # ---------------------------------------------------------------- CLASES
 packs_rows = ''.join(f'<tr><td><b>{n}</b></td><td class="r">{s}</td><td class="r">{i} €</td><td class="r">{g} €</td></tr>' for n, s, i, g in PACKS)
 bonos = ''.join(f'''<div class="card row" style="justify-content:space-between;padding:16px 20px"><div><b style="font-size:20px">{n} clases 1 a 1</b>{f' <span class="tag" style="margin:0 0 0 6px">{tag}</span>' if tag else ''}<div class="small muted">{per} € por clase · {sub}</div></div><div class="row"><b style="font-size:26px">{p} €</b><a class="btn n sm" href="{buy}">Comprar bono</a></div></div>''' for n, p, per, sub, tag, buy in BONOS)
@@ -407,9 +417,28 @@ page('clases/', 'Clases de inglés online con profesor, individuales o en grupo 
 <div><h2>Todos los packs</h2><div class="scroll"><table><thead><tr><th>Pack</th><th class="r">Sesiones/semana</th><th class="r">Individual</th><th class="r">Grupo</th></tr></thead><tbody>{packs_rows}</tbody></table></div><p class="small muted">Precios mensuales. En los packs grupales, el precio es por alumno.</p></div>
 <div><h2>Bonos sin cuota · clases 1 a 1</h2><p class="muted">Clases individuales, solo tú y tu profesor. Compras las clases y las usas a tu ritmo.</p><div style="display:grid;gap:10px">{bonos}</div></div>
 </div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><h2>Cómo funcionan las clases de inglés online</h2>
+<div class="grid4" style="margin-top:18px">
+<article class="card"><h3>1. Test de nivel</h3><p class="muted">Haces el test gratis y sabes tu nivel real, de A1 a C2, en unos 15 minutos.</p></article>
+<article class="card"><h3>2. Tu plan</h3><p class="muted">Te proponemos clases individuales o en grupo, y cuántas sesiones a la semana, según tu objetivo y tu horario.</p></article>
+<article class="card"><h3>3. Clases en directo</h3><p class="muted">Por videollamada con tu profesor: hablas, preguntas y corriges en el momento, desde casa o desde el trabajo.</p></article>
+<article class="card"><h3>4. Práctica 24/7</h3><p class="muted">Entre clase y clase, ejercicios en la plataforma con la explicación de cada respuesta.</p></article>
+</div></div></section>
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+<div><h2>Clases individuales</h2><p>Solo tú y tu profesor. Las clases particulares de inglés online son la forma más rápida de avanzar: todo el tiempo es para ti, vamos a tu ritmo y trabajamos justo lo que necesitas, ya sea soltarte a hablar, preparar una entrevista de trabajo o aprobar un examen oficial.</p><p>Puedes elegir un pack mensual con sesiones fijas cada semana o un bono de clases sin cuota para usarlas cuando te venga bien.</p></div>
+<div><h2>Clases en grupo reducido</h2><p>Grupos pequeños de alumnos con tu mismo nivel. Son la opción más económica para practicar conversación de forma constante: escuchas a otros, participas en cada sesión y mantienes el ritmo con un horario fijo.</p><p>En los packs grupales, el precio es por alumno, desde 49,95 € al mes.</p></div>
+</div></section>
+<section class="mintbg band"><div class="wrap"><h2>¿Para quién son?</h2><ul class="check" style="font-size:19px;margin-top:14px">
+<li><b>Si quieres hablar con fluidez</b> y dejar de bloquearte en las conversaciones.</li>
+<li><b>Si necesitas inglés para tu trabajo</b>: reuniones, emails, presentaciones y entrevistas.</li>
+<li><b>Si preparas un examen oficial</b> (Cambridge, Aptis, IELTS, Trinity) o la PAU.</li>
+<li><b>Si vas a viajar o vivir fuera</b> y quieres desenvolverte con seguridad.</li>
+<li><b>Para estudiantes</b> de Primaria, ESO y Bachillerato que necesitan <a href="@/apoyo-escolar/">apoyo escolar</a>.</li>
+</ul></div></section>
 <section class="dark band"><div class="wrap"><h2>Quién te enseña</h2>{teachers()}</div></section>
-<section class="band"><div class="wrap center"><h2>¿No sabes por dónde empezar?</h2><p class="muted">Haz el test de nivel y te proponemos el plan que encaja con tu objetivo.</p><div class="row" style="justify-content:center">{btn_test('n')}<a class="btn o" href="{wa('Hola, quiero información sobre las clases de inglés')}">Preguntar por WhatsApp</a></div></div></section>
-''', nav='clases/')
+<section class="band"><div class="wrap grid2"><div><h2>Preguntas frecuentes</h2><p class="muted">¿Otra duda sobre las clases?</p><a class="btn o" href="{wa('Hola, tengo una duda sobre las clases de inglés')}">Escríbenos por WhatsApp</a></div><div>{faq(FAQ_CL)}</div></div></section>
+<section class="band" style="padding-top:0"><div class="wrap center"><h2>¿No sabes por dónde empezar?</h2><p class="muted">Haz el test de nivel y te proponemos el plan que encaja con tu objetivo.</p><div class="row" style="justify-content:center">{btn_test('n')}<a class="btn o" href="{wa('Hola, quiero información sobre las clases de inglés')}">Preguntar por WhatsApp</a></div></div></section>
+''', nav='clases/', ld=[faq_ld(FAQ_CL)])
 
 # ---------------------------------------------------------------- EXÁMENES
 EXAMS = [
@@ -502,7 +531,7 @@ def trick_page(t):
     vid, img = f'assets/video/{f}.mp4', f'assets/img/{f}.jpg'
     ld = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': f"{t['title']}: truco de inglés {lv}",
           'description': t.get('vdesc', t['desc']), 'thumbnailUrl': SITE + '/' + img, 'contentUrl': SITE + '/' + vid,
-          'uploadDate': t['date'], 'duration': f"PT{t.get('duration', 60)}S", 'inLanguage': 'es'}
+          'uploadDate': t['date'] + 'T09:00:00+01:00', 'duration': f"PT{t.get('duration', 60)}S", 'inLanguage': 'es'}
     rules = ''.join(f'<div><b>{e(r["h"])}</b>{e(r["t"])}<br><i>{e(r["ex"])}</i></div>' for r in t['rules'])
     c = t['cta']
     btn2 = f'<a class="btn o" href="{c["href2"]}">{e(c["btn2"])}</a>' if c.get('btn2') else ''
@@ -553,6 +582,15 @@ page('regala-ingles/', 'Regala un curso de inglés online: vale regalo de 12 mes
 ''', nav=None)
 
 # ---------------------------------------------------------------- EMPRESAS
+FAQ_EM = [
+    ('¿La formación de inglés para empresas es bonificable?', 'Sí. Es formación bonificable a través de FUNDAE: la empresa puede bonificarse el coste, hasta el límite de su crédito anual de formación, como descuento en las cotizaciones a la Seguridad Social. Virtual English está inscrita en el Registro Estatal de Entidades de Formación con el código 9900034945.'),
+    ('¿Las clases son online?', 'Sí, 100 % online y en directo por videollamada, así que cada persona puede conectarse desde la oficina o desde casa.'),
+    ('¿Cómo sabemos el nivel de cada empleado?', 'Empezamos con un test de nivel para todo el equipo. Con los resultados organizamos grupos por nivel o clases con horarios flexibles.'),
+    ('¿Qué inglés aprende el equipo?', 'Inglés profesional y práctico para su día a día: reuniones, emails, presentaciones, llamadas con clientes y proveedores.'),
+    ('¿Cómo seguimos el progreso?', 'Recursos Humanos recibe informes de progreso del equipo para ver la evolución de cada persona.'),
+    ('¿Facturáis a la empresa?', 'Sí, emitimos la factura a nombre de la empresa.'),
+]
+
 page('empresas/', 'Formación de inglés para empresas, bonificable por FUNDAE | Virtual English',
      'Cursos de inglés a medida para equipos: test de nivel para la plantilla, grupos por nivel, inglés profesional e informes de progreso. Entidad inscrita en el Registro Estatal de Entidades de Formación.',
      f'''
@@ -563,7 +601,20 @@ page('empresas/', 'Formación de inglés para empresas, bonificable por FUNDAE |
 <div class="card dark" style="border:0"><h2 style="font-size:30px">Pide una propuesta</h2><p class="muted">Cuéntanos cuántas personas sois y qué necesitáis. Te respondemos en el día.</p>
 <div class="row"><a class="btn m" href="{wa('Hola, quiero información sobre formación de inglés para mi empresa')}">Por WhatsApp</a><a class="btn o" href="mailto:admin@virtual-english.com?subject=Formaci%C3%B3n%20de%20ingl%C3%A9s%20para%20empresa">Por email</a></div></div>
 </div></section>
-''', nav=None)
+<section class="band" style="padding-top:0"><div class="wrap"><h2>Cómo trabajamos con tu empresa</h2>
+<div class="grid4" style="margin-top:18px">
+<article class="card"><h3>1. Test de nivel</h3><p class="muted">Cada persona del equipo hace el test y sabemos su nivel real, de A1 a C2.</p></article>
+<article class="card"><h3>2. Propuesta a medida</h3><p class="muted">Grupos por nivel o clases individuales, con los horarios que mejor encajan con vuestra jornada.</p></article>
+<article class="card"><h3>3. Clases en directo</h3><p class="muted">Online, con profesor y centradas en el inglés que el equipo usa en su trabajo.</p></article>
+<article class="card"><h3>4. Informes</h3><p class="muted">Recursos Humanos recibe el seguimiento del progreso de cada persona.</p></article>
+</div></div></section>
+<section class="mintbg band"><div class="wrap grid2">
+<div><h2>Inglés profesional para el día a día</h2><p style="font-size:19px">Nada de temarios genéricos: trabajamos las situaciones reales de tu equipo. Reuniones y videollamadas con clientes internacionales, emails claros y profesionales, presentaciones y llamadas en inglés.</p></div>
+<div><h2>Formación bonificada por FUNDAE</h2><p style="font-size:19px">Los cursos de inglés para empresas son bonificables: la empresa puede bonificarse el coste con su crédito de formación de FUNDAE. Somos entidad inscrita en el Registro Estatal de Entidades de Formación (código 9900034945). Pregúntanos y te explicamos los pasos.</p></div>
+</div></section>
+<section class="band"><div class="wrap grid2"><div><h2>Preguntas frecuentes</h2><p class="muted">¿Otra duda sobre la formación para empresas?</p><a class="btn o" href="{wa('Hola, tengo una duda sobre la formación de inglés para empresas')}">Escríbenos por WhatsApp</a></div><div>{faq(FAQ_EM)}</div></div></section>
+''', nav=None, ld=[faq_ld(FAQ_EM)])
+
 
 # ---------------------------------------------------------------- CONTACTO
 page('contacto/', 'Contacto · Virtual English, academia de inglés online',
