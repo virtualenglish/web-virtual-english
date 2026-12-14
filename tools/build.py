@@ -47,11 +47,12 @@ GEN = [
 ]
 EXC = [
     ('Aptis General', 'Guía del examen, test de gramática aleatorio, 10 tests de vocabulario y 10 de reading, writing y speaking con fotos reales.', 'https://buy.stripe.com/dRm9AT49Weai5bZ1PE1VK2s', 'Curso_Aptis_General.mp4'),
-    ('Aptis Advanced', 'Lo mismo para el nivel B1-C2: gramática, 10 tests de vocabulario y 10 de reading, writing y speaking.', 'https://buy.stripe.com/eVq8wPdKwc2a0VJ8e21VK2t', 'Curso_Aptis_Advanced.mp4'),
+    ('Aptis Advanced', 'El mismo formato para el examen avanzado: gramática, 10 tests de vocabulario y 10 de reading, writing y speaking.', 'https://buy.stripe.com/eVq8wPdKwc2a0VJ8e21VK2t', 'Curso_Aptis_Advanced.mp4'),
     ('Cambridge B2 First', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/eVqbJ121OaY67k7dym1VK2u', 'Curso_Cambridge_B2_First.mp4'),
     ('Cambridge C1 Advanced', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/3cI6oH5e0giqcErbqe1VK2v', 'Curso_Cambridge_C1_Advanced.mp4'),
     ('Cambridge C2 Proficiency', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/8x27sL0XKeai5bZ9i61VK2C', None),
 ]
+EXAM_LEVELS = {'Aptis General': 'Certifica de A1 a C (sin distinguir C1 y C2)', 'Aptis Advanced': 'Certifica de B1 a C2'}
 PACK2 = 'https://buy.stripe.com/5kQfZheOA2rA9sf79Y1VK2A'
 TOTAL = 'https://buy.stripe.com/6oU00jeOA8PY7k71PE1VK2B'
 TOTAL_PRICE = 499
@@ -231,11 +232,12 @@ def exam_video(n, v):
 
 def exam_cards():
     out = []
+    lvl = lambda n: f'<p style="margin:0 0 6px;font-weight:700">🎓 {e(EXAM_LEVELS[n])}</p>' if n in EXAM_LEVELS else ''
     for n, d, buy, v in EXC:
         vid = exam_video(n, v)
         btn = f'<button class="vlink" data-video="{vid}">Ver vídeo del curso</button>' if vid else ''
         out.append(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">{exprice(n)} €</span></div>
-<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · {exprice(n)} €</a>{btn}</div></article>''')
+{lvl(n)}<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · {exprice(n)} €</a>{btn}</div></article>''')
     return ''.join(out)
 
 VDLG = '<dialog class="vid" id="vdlg" aria-label="Vídeo del curso"><button aria-label="Cerrar vídeo">×</button><video controls playsinline preload="none"></video></dialog>'
