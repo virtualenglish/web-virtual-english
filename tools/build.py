@@ -202,7 +202,7 @@ def btn_test(cls='m', label='Hacer el test de nivel gratis'):
 def seal():
     return '''<div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs><text font-size="11.5" font-weight="700" fill="#B5D4BA" letter-spacing="2.2"><textPath href="#c">APROBADOS · CAMBRIDGE · APTIS · IELTS · PAU ·</textPath></text></svg><b>100%<small>APROBADOS</small></b></div>'''
 
-STARS = False  # poner True solo si todas las opiniones tienen 5 estrellas en la web de origen
+STARS = True  # confirmado por Óscar: las 71 opiniones tienen 5 estrellas en tusclasesparticulares
 
 def rev_slide(r):
     name, d, t = r
