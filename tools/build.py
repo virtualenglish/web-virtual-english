@@ -270,15 +270,22 @@ featured = [next(r for r in REVIEWS if r[0] == n) for n in FEATURED]
 page('', 'Virtual English · Academia de inglés online: clases, cursos y exámenes oficiales',
      'Academia de inglés 100 % online: clases en directo con profesor, cursos a tu ritmo de A1 a C2 y preparación de Cambridge, Aptis, IELTS, Trinity y PAU. 100 % de aprobados. Test de nivel gratis.',
      f'''
-<section class="hero dark band"><div class="wrap">
-<div>
-<h1>Inglés con objetivos claros. <span class="hl">Resultados que se certifican.</span></h1>
-<p class="lead">Clases en directo con profesor o cursos a tu ritmo con corrector de IA. Tú eliges cómo; nosotros te llevamos al nivel que necesitas.</p>
-<div class="chips"><span>Cambridge</span><span>Aptis</span><span>IELTS</span><span>Trinity</span><span>PAU</span><span>A1 – C2</span></div>
-<div class="row"><a class="btn m" href="@/cursos-online/">Cursos desde 89 €</a><a class="btn o" href="@/clases/">Clases desde 49,95 €/mes</a><a class="btn o" href="@/regala-ingles/" style="color:var(--mint)">🎁 Regala inglés esta Navidad</a></div>
-<div class="hero-proof">{seal()}<p style="margin:0">Todos nuestros alumnos que se han presentado a un examen oficial <b>lo han aprobado</b>.<br><a href="@/opiniones/" style="color:var(--mint)">Lee sus {NREV} opiniones →</a></p></div>
+<a class="xmas" href="@/regala-ingles/">🎁 Regala inglés esta Navidad →</a>
+<section class="hg dark band"><div class="wrap"><div>
+<span class="eyebrow">Academia de inglés online · A1 – C2</span>
+<h1>¿Para qué <span class="hl">necesitas el inglés</span>?</h1>
+<p class="lead">Elige tu objetivo y te llevamos por el camino más corto: con profesor en directo o a tu ritmo.</p>
+<div class="goals">
+<a href="@/examenes/"><i>🎓</i><span>Aprobar un examen oficial<small>Cambridge, Aptis, IELTS, Trinity</small></span></a>
+<a href="@/clases/"><i>💬</i><span>Hablar con soltura<small>En directo · desde 49,95 €/mes</small></span></a>
+<a href="@/empresas/"><i>💼</i><span>Inglés para el trabajo<small>Empresas · bonificable FUNDAE</small></span></a>
+<a href="@/apoyo-escolar/"><i>🎒</i><span>Apoyo escolar<small>ESO, Bachillerato y PAU</small></span></a>
 </div>
-<div class="quiz" id="quiz" data-test="{TESTP}" aria-live="polite"></div>
+<div class="alt"><a class="btn m" href="@/test-de-nivel/">¿No sabes tu nivel? Test gratis →</a><a class="btn o" href="{WA}" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a></div>
+<div class="trust"><span>100 % aprobados en exámenes oficiales</span><span>{NREV} opiniones reales</span><span>Sin matrícula ni permanencia</span><span>Cursos desde 89 €</span></div>
+</div>
+<div class="ph"><figure><img src="@/assets/img/oscar.jpg" alt="Óscar Besoy, fundador y profesor de Virtual English" width="480" height="480" fetchpriority="high"><figcaption><b>Óscar Besoy</b>Fundador y profesor</figcaption></figure><div class="badge"><big>100 %</big>aprobados</div>
+<div class="q2"><div class="qh"><span class="av">X</span><div><b>Xavi</b><small>Alumno · B2 First de Cambridge</small></div></div>«Obtuve en 4 meses mi título FIRST de Cambridge. Clases amenas y al grano.»<a href="@/opiniones/">Ver las {NREV} opiniones →</a></div></div>
 </div></section>
 
 <section class="mintbg band"><div class="wrap">
