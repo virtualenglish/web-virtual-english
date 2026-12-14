@@ -228,3 +228,16 @@ footer .legalrow a{display:inline;padding:0}
 .hg .qh b{display:block;font-size:16px}.hg .qh small{color:#55627a;font-size:13px;font-weight:600}
 .hg .q2 a{display:block;margin-top:8px;font-weight:700;font-size:14px;color:var(--ok)}
 @media(max-width:860px){.hg .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.goals{grid-template-columns:minmax(0,1fr)}.goals a{font-size:18px;padding:16px 16px 12px}.hg .ph{margin:10px auto 0;max-width:340px;width:100%}.hg .badge{right:8px}.hg .q2{margin:-50px 8px 0}}
+/* Opiniones deslizándose */
+.rslide{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);margin-top:18px}
+.rslide .track{display:flex;gap:16px;width:max-content;animation:slide 240s linear infinite;align-items:stretch}
+.rslide.rev2 .track{animation-direction:reverse;animation-duration:260s}
+.rslide:hover .track{animation-play-state:paused}
+.rslide .dup{display:contents}
+.rs{flex:0 0 330px;margin:0;background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px 22px 16px;display:flex;flex-direction:column}
+.rs .stars{color:#F5B301;font-size:20px;letter-spacing:2px;line-height:1;margin-bottom:10px}
+.rs q{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;quotes:none;font-size:16px;line-height:1.4;flex:1}
+.rs figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:14px;color:var(--soft)}
+.rs figcaption b{color:var(--ink);text-transform:capitalize}
+@media(prefers-reduced-motion:reduce){.rslide{overflow-x:auto}.rslide .dup{display:none}}
+@media(max-width:600px){.rs{flex-basis:280px}}

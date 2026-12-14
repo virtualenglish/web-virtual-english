@@ -202,6 +202,25 @@ def btn_test(cls='m', label='Hacer el test de nivel gratis'):
 def seal():
     return '''<div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs><text font-size="11.5" font-weight="700" fill="#B5D4BA" letter-spacing="2.2"><textPath href="#c">APROBADOS · CAMBRIDGE · APTIS · IELTS · PAU ·</textPath></text></svg><b>100%<small>APROBADOS</small></b></div>'''
 
+STARS = False  # poner True solo si todas las opiniones tienen 5 estrellas en la web de origen
+
+def rev_slide(r):
+    name, d, t = r
+    st = '<span class="stars" aria-label="5 estrellas">★★★★★</span>' if STARS else ''
+    return (f'<figure class="rs">{st}<q>{e(t)}</q>'
+            f'<figcaption><b>{e(name)}</b><span>{KINDS[kind(t)]}</span></figcaption></figure>')
+
+def rev_slider():
+    first = [r for r in REVIEWS if r[0] in FEATURED]
+    rest = [r for r in REVIEWS if r[0] not in FEATURED]
+    allr = first + rest
+    rows = [allr[0::2], allr[1::2]]
+    out = ''
+    for i, row in enumerate(rows):
+        cards = ''.join(rev_slide(r) for r in row)
+        out += f'<div class="rslide{" rev2" if i else ""}"><div class="track">{cards}<span aria-hidden="true" class="dup">{cards}</span></div></div>'
+    return out
+
 def marquee():
     items = ''.join(f'<span class="pass"><i>{e(a)}</i>{e(b)}</span>' for a, b in PASSES)
     return f'<div class="marquee" aria-hidden="true"><div class="track">{items}{items}</div></div>'
@@ -317,8 +336,8 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 
 <section class="band"><div class="wrap">
 <div class="row" style="justify-content:space-between;align-items:end"><div><span class="tag">{NREV} opiniones reales</span><h2>Lo que dicen nuestros alumnos</h2></div><a class="btn o" href="@/opiniones/">Ver las {NREV} opiniones</a></div>
-<div class="revs" style="margin-top:24px">{''.join(rev_card(r) for r in featured)}</div>
-<p class="small muted">Opiniones publicadas por nuestros alumnos en <a href="{TCP}" target="_blank" rel="noopener">tusclasesparticulares.com</a>.</p>
+</div>{rev_slider()}<div class="wrap">
+<p class="small muted" style="margin-top:18px">Opiniones publicadas por nuestros alumnos en <a href="{TCP}" target="_blank" rel="noopener">tusclasesparticulares.com</a>.</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
