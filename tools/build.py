@@ -418,7 +418,7 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
      'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First, C1 Advanced y C2 Proficiency. Donky corrige tus writings y speakings, 12 meses de acceso y certificado.',
      f'''
 <section class="band page-head"><div class="wrap">{crumbs(('', 'Cursos online'))}<span class="tag">A tu ritmo</span><h1>Cursos online de inglés</h1>
-<p class="muted">Unidades interactivas con la explicación en español de cada error, repasos y examen final. Pago único, sin suscripción, 12 meses de acceso y, de regalo, el curso de Tiempos verbales.</p>
+<p class="muted">Unidades interactivas con la explicación en español de cada error, repasos y examen final. Pago único, sin suscripción, 12 meses de acceso y, de regalo, el curso de Tiempos verbales. <button class="vlink" data-video="@/assets/video/curso-tiempos.mp4">Ver vídeo de Tiempos verbales</button></p>
 <div class="card mintbg" style="border:0;margin-top:12px"><b>🎯 Propósito 2027:</b> 20 € de descuento con el código <b>PROPOSITO2027</b> al pagar.</div>
 <p class="small muted" style="margin-top:14px">¿No sabes tu nivel? <a href="{TESTP}">Haz el test gratis</a>.</p></div></section>
 <section class="band"><div class="wrap"><h2>General English, de A1 a C2</h2><p class="muted">89 € por nivel · IVA incluido · 12 unidades, 4 repasos y examen final · Donky corrige tus writings y speakings, listening con voces naturales, 12 vídeos de gramática y certificado</p>
@@ -427,13 +427,13 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 <div class="grid2">{exam_cards()}</div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><h2>Pronunciación</h2><p class="muted">IVA incluido · cada curso: 12 unidades, 4 repasos, examen oral y certificado</p>
 <div class="grid2"><article class="card course" id="pronunciacion"><div class="top"><h3 style="margin:0">{e(PRON[0])}</h3><span class="pr" style="white-space:nowrap">{PRON[3]} €</span></div>
-<p style="margin:0 0 6px;font-weight:700">🎓 Niveles A2 a C1</p><p class="muted">{e(PRON[1])}</p><div class="row"><a class="btn n" href="{PRON[2]}">Comprar · {PRON[3]} €</a></div></article>
+<p style="margin:0 0 6px;font-weight:700">🎓 Niveles A2 a C1</p><p class="muted">{e(PRON[1])}</p><div class="row"><a class="btn n" href="{PRON[2]}">Comprar · {PRON[3]} €</a><button class="vlink" data-video="@/assets/video/curso-pronunciacion.mp4">Ver vídeo del curso</button></div></article>
 <article class="card course" id="pronunciacion-avanzada"><div class="top"><h3 style="margin:0">{e(PRONAV[0])}</h3><span class="pr" style="white-space:nowrap">{PRONAV[3]} €</span></div>
-<p style="margin:0 0 6px;font-weight:700">🎓 Niveles C1 y C2</p><p class="muted">{e(PRONAV[1])}</p><div class="row"><a class="btn n" href="{PRONAV[2]}">Comprar · {PRONAV[3]} €</a></div></article></div>
+<p style="margin:0 0 6px;font-weight:700">🎓 Niveles C1 y C2</p><p class="muted">{e(PRONAV[1])}</p><div class="row"><a class="btn n" href="{PRONAV[2]}">Comprar · {PRONAV[3]} €</a><button class="vlink" data-video="@/assets/video/curso-pronunciacion-avanzada.mp4">Ver vídeo del curso</button></div></article></div>
 <div class="card mintbg" style="border:0;margin-top:16px"><span class="tag" style="background:var(--navy);color:var(--mint)">Ahorra {eur(PRON[3] + PRONAV[3] - PRONPACK[1])} €</span><h3>Pack Pronunciación: los dos cursos</h3><div class="small" style="font-weight:600">Por separado: <s>{eur(PRON[3] + PRONAV[3])} €</s></div><div class="price">{PRONPACK[1]} €</div><a class="btn n" href="{PRONPACK[0]}">Comprar el pack · {PRONPACK[1]} €</a></div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><h2>Inglés para viajar</h2><p class="muted">IVA incluido · 10 unidades, 3 repasos, simulacro con Donky, examen final y certificado</p>
 <div class="grid2"><article class="card course" id="viajar"><div class="top"><h3 style="margin:0">{e(VIAJE[0])}</h3><span class="pr" style="white-space:nowrap">{VIAJE[3]} €</span></div>
-<p style="margin:0 0 6px;font-weight:700">✈️ Niveles A2 y B1</p><p class="muted">{e(VIAJE[1])}</p><div class="row"><a class="btn n" href="{VIAJE[2]}">Comprar · {VIAJE[3]} €</a></div></article></div></div></section>
+<p style="margin:0 0 6px;font-weight:700">✈️ Niveles A2 y B1</p><p class="muted">{e(VIAJE[1])}</p><div class="row"><a class="btn n" href="{VIAJE[2]}">Comprar · {VIAJE[3]} €</a><button class="vlink" data-video="@/assets/video/curso-viajar.mp4">Ver vídeo del curso</button></div></article></div></div></section>
 <section class="dark band"><div class="wrap"><h2>Packs: más cursos, mejor precio</h2><p class="muted">Pago único · IVA incluido · 12 meses de acceso · curso de Tiempos verbales de regalo</p>
 <div class="grid2" style="margin-top:20px">
 <article class="card"><span class="tag">Ahorra 29 €</span><h3>Pack 2 niveles General English</h3><div class="price">149 €</div><p class="muted">Elige 2 niveles (A1, A2, B1, B2, C1 o C2) al pagar y estudia los dos durante 12 meses.</p><a class="btn m" href="{PACK2}">Comprar pack · 149 €</a></article>
