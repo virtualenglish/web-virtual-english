@@ -25,6 +25,8 @@ function apply(){
     c.style.setProperty('background',p[1],'important');c.style.setProperty('border-radius','12px','important');c.classList.add('ve-ic');
   });
 }
-function run(){if(!/^page-course-view-/.test(document.body.id||''))return;apply();setTimeout(apply,2500);setTimeout(apply,7000);}
+function run(){if(!/^page-(course-view-|mod-)/.test(document.body.id||''))return;apply();
+  var t=null,root=document.getElementById('region-main')||document.body;
+  if(window.MutationObserver)new MutationObserver(function(){if(t)return;t=setTimeout(function(){t=null;apply();},150);}).observe(root,{childList:true,subtree:true});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
