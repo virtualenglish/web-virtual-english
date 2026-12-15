@@ -99,7 +99,7 @@ button.vx-chip{cursor:pointer;text-decoration:underline dotted}\
 .vx-date{display:none;align-items:center;gap:8px;margin-top:10px;background:#fff;color:var(--navy);border-radius:12px;padding:8px 10px;flex-wrap:wrap}\
 .vx-date.on{display:flex}.vx-date input{font-size:16px;border:1px solid var(--line);border-radius:8px;padding:5px 8px;font-family:inherit}\
 .vx-hr{display:grid;gap:8px;justify-items:end}.vx-hr .sub{font-size:13px;color:#b9c6d6;text-align:right}\
-.vx-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}\
+.vx-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:10px;margin:14px 0 4px}\
 .vx-tool{background:var(--mint2);border-radius:14px;padding:10px 8px;text-align:center;font-weight:700;font-size:14px;color:var(--navy)!important;cursor:pointer;border:0;font-family:inherit;transition:transform .15s}\
 .vx-tool:hover{transform:translateY(-2px);background:#d9ebdc}.vx-tool i{display:block;font-style:normal;font-size:24px;line-height:28px;margin-bottom:3px}\
 .vx-tool i img{width:28px;height:28px;border-radius:50%;vertical-align:top}.vx-tool.off{opacity:.45;cursor:default}\
