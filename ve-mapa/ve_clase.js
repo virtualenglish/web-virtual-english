@@ -56,6 +56,7 @@ var CSS='\
 .vc-strip.gift code{background:var(--navy);color:#fff}\
 .vc-strip .vc-sb{margin-left:auto;background:var(--navy);color:#fff!important;border-radius:9px;padding:7px 14px;font-weight:800;font-size:14px;white-space:nowrap}\
 .vc-strip.gift .vc-sb{background:#fff;color:var(--navy)!important;border:1.5px solid var(--navy)}\
+#vc-reco-slot .ve-reco>div{margin:12px 0 0!important}\
 .vc-tools{display:flex;gap:6px;margin:14px 4px 0;padding:6px 6px 12px;border-bottom:1px solid var(--line)}\
 .vc-tool{width:104px;text-align:center;font-size:13px;font-weight:600;color:var(--navy)!important;background:none;border:0;cursor:pointer;font-family:inherit;padding:0}\
 .vc-tool i{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 4px;border-radius:50%;background:var(--mint2);font-style:normal;font-size:21px}.vc-tool i img{width:44px;height:44px;border-radius:50%}\
@@ -114,11 +115,15 @@ function render(cid,st){
       l.classList.add('vc-hide');
     }else if(/^\s*✍️\s*Tu muestra/i.test(txt)){l.classList.add('vc-hide');}
   });
+  h+='<div id="vc-reco-slot"></div>';
   h+='<div class="vc-tools">'+tools.map(function(c){var i=/BANCO/i.test(c.name)?'📒':(c.module==='folder'?'📁':'📄');var t=/BANCO/i.test(c.name)?'Banco de errores':(c.name.charAt(0)+c.name.slice(1).toLowerCase());return '<a class="vc-tool" href="'+esc(c.url)+'"><i>'+i+'</i>'+esc(t)+'</a>';}).join('')+
     (document.getElementById('ve-dk-fab')?'<button class="vc-tool" data-vc="donky"><i><img src="'+BASE+'img/donky.png" alt=""></i>Pregunta a Donky</button>':'')+'</div>';
   h+='<h4>Tus ejercicios</h4>';
   var box=document.createElement('div');box.className='vc';box.id='vc-root';box.innerHTML=h;
   li0.insertBefore(box,li0.firstChild);
+  /* Cursos que te recomendamos: arriba, debajo de los avisos */
+  var slot=box.querySelector('#vc-reco-slot');
+  [].slice.call(ul.querySelectorAll(':scope>li.modtype_label .ve-reco')).forEach(function(r){var li=r.closest('li.modtype_label');slot.appendChild(r);if(li)li.classList.add('vc-hide');});
   box.addEventListener('click',function(e){var t=e.target.closest('[data-vc=donky]');if(t){e.preventDefault();var f=document.getElementById('ve-dk-fab');if(f)f.click();}});
   /* tarjetas */
   if(meet){var ml=document.getElementById('module-'+meet.id);if(ml)ml.classList.add('vc-hide');}
