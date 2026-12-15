@@ -3,9 +3,9 @@
 'use strict';
 var CFG=window.VE_MAPA||{};
 var BASE=(function(){var s=document.currentScript&&document.currentScript.src;return s?s.replace(/[^\/]*$/,''):'';})();
-var LV={93:'A1',95:'A2',96:'B1',97:'B2',98:'C1',99:'C2',108:'Pronunciación',109:'Pronunciación avanzada',110:'Inglés para viajar'};
+var LV={93:'A1',95:'A2',96:'B1',97:'B2',98:'C1',99:'C2',108:'Pronunciación',109:'Pronunciación avanzada',110:'Inglés para viajar',111:'Erasmus',112:'Trabajar en el extranjero',113:'Viajar a Estados Unidos'};
 var STEPD108_={a:'el sonido explicado',p:'entrena el oído',k:'graba tu voz y Donky te corrige'};
-var STEPDX={108:STEPD108_,109:STEPD108_,110:{a:'frases clave del viaje',p:'entiende lo que te dicen',k:'role-play, dictado y repite con Donky'}};
+var STEPDX={108:STEPD108_,109:STEPD108_,110:{a:'frases clave del viaje',p:'entiende lo que te dicen',k:'role-play, dictado y repite con Donky'}};STEPDX[111]={a:'frases clave',p:'entiende lo que te dicen',k:'role-play, dictado y repite con Donky'};STEPDX[112]=STEPDX[111];STEPDX[113]=STEPDX[111];
 var CURMD=null;
 function revRng(s){var secs=CURMD?CURMD.secs:[],us=[],seen=[];for(var i=0;i<secs.length;i++){var x=secs[i];if(x===s)break;if(x.type==='r')us=[];else if(x.type==='u')us.push(x.num);}return us.length?us[0]+'-'+us[us.length-1]:((s.num-1)*3+1)+'-'+(s.num*3);}
 var STEP={a:{n:'Aprende',d:'vocabulario y gramática',c:'#2f8a5f',e:'📘'},p:{n:'Practica',d:'reading, listening y frases útiles',c:'#3a6ea5',e:'✏️'},k:{n:'Con Donky',d:'escribe, habla y escucha con corrección al momento',c:'#e8833a',e:''},t:{n:'Test',d:'demuestra lo que sabes',c:'#c99a1e',e:'🏁'}};
@@ -34,7 +34,7 @@ function stepOf(c){
   if(c.module==='customcert')return 't';
   return 'a';
 }
-var FN=[[/SIMULACRO: EL VIAJE/,'Simulacro: el viaje completo','🧳',15],[/FRASES CLAVE/,'Frases clave','💬',15],[/ROLE-PLAY/,'Role-play con Donky','🗣️',10],[/QU[EÉ] HAS O[IÍ]DO/,'¿Qué has oído?','🎧',10],[/EXAMEN ORAL/,'Examen oral con Donky','🎙️',15],[/EL SONIDO/,'El sonido explicado','👄',15],[/PARES M[IÍ]NIMOS/,'Pares mínimos','🎧',10],[/QU[EÉ] OYES/,'¿Qué oyes?','🎧',10],[/UNIT TEST/,'Test de la unidad','📝',30],[/REVIEW TEST/,'Test de repaso','📝',30],[/FINAL - EXAM/,'Examen final','🏆',75],[/FINAL - INSTRUCTIONS/,'Instrucciones del examen','📋',5],
+var FN=[[/SIMULACRO: EL VIAJE/,'Simulacro: el viaje completo','🧳',15],[/SIMULACRO/,'Simulacro con Donky','🧳',15],[/FRASES CLAVE/,'Frases clave','💬',15],[/ROLE-PLAY/,'Role-play con Donky','🗣️',10],[/QU[EÉ] HAS O[IÍ]DO/,'¿Qué has oído?','🎧',10],[/EXAMEN ORAL/,'Examen oral con Donky','🎙️',15],[/EL SONIDO/,'El sonido explicado','👄',15],[/PARES M[IÍ]NIMOS/,'Pares mínimos','🎧',10],[/QU[EÉ] OYES/,'¿Qué oyes?','🎧',10],[/UNIT TEST/,'Test de la unidad','📝',30],[/REVIEW TEST/,'Test de repaso','📝',30],[/FINAL - EXAM/,'Examen final','🏆',75],[/FINAL - INSTRUCTIONS/,'Instrucciones del examen','📋',5],
  [/CERTIFICADO/,'Tu certificado','🎓',0],[/CAN-DO/,'¿Qué sé hacer ya?','✅',10],[/GRAMMAR REVIEW/,'Repaso de gramática','🧩',25],[/VOCABULARY REVIEW/,'Repaso de vocabulario','📚',25],
  [/VOC (\d)/,'Vocabulario $1','📚',20],[/GRAM (\d)/,'Gramática $1','🧩',20],[/READING/,'Reading','📖',20],[/LISTENING/,'Listening','🎧',15],[/FUNCTIONS/,'Frases útiles','💬',15],
  [/WRITING/,'Writing con Donky','✍️',25],[/EVAL[UÚ]A TU SPEAKING/,'Evalúa tu speaking con Donky','🎙️',10],[/REPITE|SPEAKING PRACTICE/,'Repite con Donky','🎙️',10],[/CONVERSA/,'Conversa con Donky','🗣️',5],[/DICTADO/,'Dictado con Donky','🎧',10]];
@@ -243,7 +243,7 @@ function renderMap(cid,md,subs){CURMD=md;
     '<a class="vm-tool" href="'+M.cfg.wwwroot+'/blocks/xp/index.php/ladder/'+cid+'"><i>🏆</i>Ranking</a>'+
     (cert?(cert.l||!cert.c.url?'<span class="vm-tool off" title="Al aprobar el examen final"><i>🎓</i>Certificado 🔒</span>':'<a class="vm-tool" href="'+esc(cert.c.url)+'"><i>🎓</i>Certificado</a>'):'')+
   '</div>';
-  h+='<div class="vm-hd"><h4>Tu camino · '+(cid===108||cid===109||cid===110?esc(lv):'General English '+esc(lv))+'</h4></div>';
+  h+='<div class="vm-hd"><h4>Tu camino · '+(/^[ABC][12]$/.test(lv)?'General English '+esc(lv):esc(lv))+'</h4></div>';
   /* bloques */
   var blocks=[],b=[];
   md.secs.forEach(function(s){if(s.type==='f')return;b.push(s);if(s.type==='r'){blocks.push(b);b=[];}});
