@@ -332,7 +332,7 @@ function renderUnit(cid,n,md,subs){
     el.classList.add('vm-'+it.step);
     var f=friendly(it.c,subs),a=el.querySelector('.activityname a, a.aalink');
     if(a&&!el.querySelector('.vm-fn')&&f.t!==it.c.name){var fn=document.createElement('span');fn.className='vm-fn';fn.innerHTML='<b>'+esc(f.t)+'</b><small>'+esc([f.s,f.m?f.m+' min':''].filter(Boolean).join(' · '))+'</small>';a.appendChild(fn);el.classList.add('vm-has-fn');}
-    veIcon(el,f.e||'📄',it.c.name);
+    var N=(it.c.name||'').toUpperCase();veIcon(el,/ - VOC/.test(N)?'🧩':(/ - GRAM/.test(N)?'📘':(/READING/.test(N)?'📖':(/LISTENING/.test(N)?'🎧':(/TEST|EXAM/.test(N)?'📝':(f.e||'📄'))))),it.c.name);
     if(nx&&nx.c.id===id)el.classList.add('vm-nx');
     if(groups[it.step])groups[it.step].appendChild(el);
   });
