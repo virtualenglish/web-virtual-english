@@ -63,6 +63,10 @@ var CSS='\
 .vc-tool{width:104px;text-align:center;font-size:13px;font-weight:600;color:var(--navy)!important;background:none;border:0;cursor:pointer;font-family:inherit;padding:0}\
 .vc-tool i{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 4px;border-radius:50%;background:var(--mint2);font-style:normal;font-size:21px}.vc-tool i img{width:44px;height:44px;border-radius:50%}\
 .vc h4{font-size:20px;margin:20px 2px 4px;font-weight:800}\
+body.vc-on #section-0 ul.section>li.vc-gh{grid-column:1/-1;list-style:none;display:flex;align-items:center;gap:10px;margin:14px 2px 0;padding:0 0 6px;border-bottom:1px solid #e2e9e4;font-family:"League Spartan",system-ui,sans-serif;color:#1b263b}\
+li.vc-gh i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-size:17px}li.vc-gh b{font-size:18px;font-weight:800}\
+li.vc-gh span{margin-left:auto;font-size:13.5px;font-weight:600;color:#5b6678}li.vc-gh span.ok{color:#2f8a5f}\
+body.vc-grp .vc h4{display:none}\
 body.vc-on .ve-pg{display:none!important}\
 body.vc-on #section-0>.section-item>.course-section-header,body.vc-on #section-0>.course-section-header{display:none!important}\
 body.vc-on #section-0 .collapse{display:block!important}\
@@ -83,6 +87,23 @@ body.vc-on #section-0 [data-action=toggle-manual-completion][data-toggletype="ma
 @media (max-width:900px){.vc-hero{grid-template-columns:auto minmax(0,1fr)}.vc-go{grid-column:1/-1}}\
 @media (max-width:600px){.vc-hero{padding:16px;gap:14px}.vc-ring{width:66px;height:66px}.vc-ring b{width:52px;height:52px;font-size:18px}.vc-hero h3{font-size:19px}.vc-tool{width:78px}.vc-strip .vc-sb{margin-left:0}body.vc-on #section-0 ul.section{grid-template-columns:1fr}}\
 ';
+
+var GRP=[['gv','📘','Gramática y vocabulario','#e3ecf7'],['rd','📖','Reading','#e6f1e8'],['li','🎧','Listening','#efe7f7'],['wr','✍️','Writing','#fdeedd'],['sp','🎙️','Speaking','#fbe4e4'],['ot','⭐','Más práctica','#fbf1d6']];
+function grpOf(c){var f=friendly(c),n=(c.name||'').toUpperCase();
+  if(/SPEAK/.test(n)||(f&&/Speaking/.test(f.t)))return 'sp';
+  if(/WRIT/.test(n)||(f&&/Writing/.test(f.t)))return 'wr';
+  if(!f)return /LISTEN/.test(n)?'li':(/READ/.test(n)?'rd':(/GRAM|VOC|USE OF ENGLISH/.test(n)?'gv':'ot'));
+  return {ue:'gv',vo:'gv',rd:'rd',li:'li'}[f.k]||'ot';}
+function isDone(c){return +c.completionstate===1||+c.completionstate===2;}
+function groupCards(ul,acts,box){
+  var by={};acts.forEach(function(c){var el=document.getElementById('module-'+c.id);if(!el||el.classList.contains('vc-hide'))return;var g=grpOf(c);(by[g]=by[g]||[]).push([c,el]);});
+  var used=GRP.filter(function(g){return by[g[0]];});if(used.length<2)return;
+  used.forEach(function(g){var it=by[g[0]],tr=it.filter(function(x){return 'completionstate' in x[0];}),dn=tr.filter(function(x){return isDone(x[0]);}).length;
+    var hd=document.createElement('li');hd.className='vc-gh';
+    hd.innerHTML='<i style="background:'+g[3]+'">'+g[1]+'</i><b>'+esc(g[2])+'</b>'+(tr.length?'<span class="'+(dn===tr.length?'ok':'')+'">'+(dn===tr.length?'✓ Hecho':dn+' de '+tr.length)+'</span>':'');
+    ul.appendChild(hd);it.forEach(function(x){ul.appendChild(x[1]);});});
+  document.body.classList.add('vc-grp');
+}
 function render(cid,st){
   var li0=sec0(),ul=li0.querySelector('ul.section');if(!ul)return;
   var cms={};st.cm.forEach(function(c){cms[c.id]=c;});
@@ -141,6 +162,7 @@ function render(cid,st){
     }
     if(nx&&nx.id===c.id)el.classList.add('vc-nx');
   });
+  groupCards(ul,acts,box);
   /* si no se oculta ninguna actividad, se ven también las etiquetas que no son avisos (vídeo, etc.) */
   setTimeout(function(){var sk2=streak(),m=box.querySelector('.vc-m');if(m&&sk2!==null&&sk===null)m.textContent='🔥 '+sk2+' '+(sk2===1?'día':'días')+' · Ejercicios nuevos cada 2 semanas';},2500);
 }
