@@ -1954,11 +1954,272 @@
   "duration": 56
  },
  {
-  "slug": "",
+  "slug": "for-vs-since",
   "level": "B1",
   "cat": "Gramática",
   "title": "For vs since",
-  "hook": "¿For o since? Mira lo que va detrás"
+  "short": "For vs since",
+  "hook": "¿For o since? Mira lo que va detrás",
+  "date": "2026-12-15",
+  "voice": "Charon",
+  "seo_title": "For o since: diferencia y truco para no fallar (B1)",
+  "desc": "¿For o since? For va con un periodo (cuánto tiempo) y since con el momento en que empezó. El truco: «desde hace» es for. Vídeo corto, explicación y ejercicio para el B1.",
+  "intro": "Los dos se traducen por «desde», y por eso nos liamos. El truco: «desde hace» es for; «desde» a secas es since.",
+  "rules": [
+   {
+    "h": "for + periodo",
+    "t": "Cuánto tiempo dura: two years, ten minutes, a long time, ages.",
+    "ex": "I've lived here for two years."
+   },
+   {
+    "h": "since + momento",
+    "t": "Cuándo empezó: 2020, Monday, last summer, I was a child.",
+    "ex": "I've lived here since 2020."
+   },
+   {
+    "h": "El truco",
+    "t": "«Desde hace» → for. «Desde» → since. ¿Puedes contar el tiempo? For. ¿Lo señalas en el calendario? Since.",
+    "ex": "for three weeks · since last Friday"
+   },
+   {
+    "h": "Ojo",
+    "t": "Con for y since (algo que empezó en el pasado y sigue) se usa present perfect, no el presente.",
+    "ex": "I've known her for ten years. (no «I know her since…»)"
+   }
+  ],
+  "quiz": [
+   {
+    "p": "I've worked here ___ 2018.",
+    "o": [
+     "for",
+     "since"
+    ],
+    "a": 1,
+    "w": "2018 es el momento en que empezó: since."
+   },
+   {
+    "p": "We've been waiting ___ forty minutes.",
+    "o": [
+     "for",
+     "since"
+    ],
+    "a": 0,
+    "w": "Forty minutes es un periodo: for."
+   },
+   {
+    "p": "She hasn't called me ___ last week.",
+    "o": [
+     "for",
+     "since"
+    ],
+    "a": 1,
+    "w": "Last week señala cuándo empezó: since."
+   },
+   {
+    "p": "They've been married ___ a long time.",
+    "o": [
+     "for",
+     "since"
+    ],
+    "a": 0,
+    "w": "A long time es un periodo: for."
+   },
+   {
+    "p": "«Estudio inglés desde hace tres años.»",
+    "o": [
+     "I study English since three years.",
+     "I've been studying English for three years."
+    ],
+    "a": 1,
+    "w": "«Desde hace» + periodo = for, y con present perfect (continuous), no con presente."
+   }
+  ],
+  "cta": {
+   "h": "¿Estás en nivel B1?",
+   "t": "Curso General English B1 a tu ritmo: tiempos verbales, pasiva, condicionales y mucha práctica interactiva.",
+   "btn": "Curso B1 · 89 €",
+   "href": "@/cursos-online/#b1",
+   "btn2": "Haz el test de nivel",
+   "href2": "@/test-de-nivel/"
+  },
+  "video": {
+   "cta": "Domina el B1",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "¿*For* o *since*?"
+      },
+      {
+       "k": "sub",
+       "v": "Mira lo que va detrás",
+       "at": 1
+      }
+     ],
+     "say": [
+      "¿For o since? Los dos se traducen por desde, y por eso nos liamos.",
+      "Mira lo que va detrás y no vuelves a fallar."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*For*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "+ un periodo: cuánto tiempo",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I've lived here *for* two years.",
+       "at": 2
+      },
+      {
+       "k": "tr",
+       "v": "Vivo aquí desde hace dos años.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Uno: for, con un periodo de tiempo.",
+      "Dos años, diez minutos, mucho tiempo...",
+      {
+       "t": "I've lived here for two years.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*Since*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "+ un momento: cuándo empezó",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I've lived here *since* 2020.",
+       "at": 2
+      },
+      {
+       "k": "tr",
+       "v": "Vivo aquí desde 2020.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Dos: since, con el momento en que empezó.",
+      "Desde dos mil veinte, desde el lunes, desde el verano pasado...",
+      {
+       "t": "I've lived here since 2020.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "«Desde hace» → *for*",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "desde hace dos años → *for*",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "desde 2020 → *since*",
+       "at": 1
+      },
+      {
+       "k": "wrong",
+       "v": "I live here since 2020",
+       "at": 2
+      },
+      {
+       "k": "note",
+       "v": "I've lived here since 2020",
+       "at": 2
+      }
+     ],
+     "say": [
+      "El truco: si en español dices desde hace, es for.",
+      "Si dices solo desde, es since.",
+      "Y ojo: va con present perfect, no con el presente."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Estudio inglés desde hace tres años",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I've been studying English *for* three years.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: estudio inglés desde hace tres años?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "I've been studying English for three years.",
+       "en": true
+      },
+      "For, porque desde hace es un periodo."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Practica los tiempos verbales con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 65
  },
  {
   "slug": "",
