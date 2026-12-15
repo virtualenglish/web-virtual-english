@@ -48,7 +48,7 @@ def expack_cards():
 
 def sep_total():
     # Precio de todos los cursos comprados por separado (General English 89 €, exámenes 149/159 €)
-    return 89 * len(GEN) + sum(exprice(x[0]) for x in EXC) + PRON[3] + PRONAV[3] + VIAJE[3]
+    return 89 * len(GEN) + sum(exprice(x[0]) for x in EXC) + PRON[3] + PRONAV[3] + VIAJE[3] + sum(m[3] for m in VMINIS)
 
 def eur(n):
     return f'{n:,}'.replace(',', '.')
@@ -72,6 +72,11 @@ EXC = [
 PRON = ('Pronunciación inglesa con Donky', 'Pronunciación británica para hispanohablantes, de A2 a C1: 12 unidades con pares mínimos, dictados y «Repite con Donky», que te escucha y te dice qué palabra corregir. Examen oral y certificado.', 'https://buy.stripe.com/aFa00jdKw4zI6g3eCq1VK2I', 119)
 PRONAV = ('Pronunciación inglesa avanzada con Donky', 'Para niveles C1 y C2: L oscura, sonidos finos, grupos de consonantes, acento que cambia el significado, sonidos que se unen y entonación con intención. 12 unidades con «Repite con Donky», examen oral y certificado.', 'https://buy.stripe.com/bJe3cvdKwfemawj51Q1VK2J', 139)
 VIAJE = ('Inglés para viajar con Donky', 'Inglés práctico para tus viajes (A2-B1): 10 unidades del aeropuerto al hotel, restaurantes, compras, transporte y emergencias. Frases clave con audio británico, dictados, «Mi chuleta de viaje» imprimible y role-plays hablando con Donky. Examen final y certificado.', 'https://buy.stripe.com/00w4gz35SaY633R3XM1VK2L', 99)
+VMINIS = [
+    ('Erasmus: inglés para estudiar fuera', 'Para tu Erasmus (B1): llegar al campus, clases y profesores, piso compartido, fiestas y viajes. Role-plays con Donky, simulacro final y certificado.', 'https://buy.stripe.com/fZu00jdKw2rAdIvbqe1VK2M', 39, '🎓'),
+    ('Trabajar en el extranjero', 'Para trabajar fuera (A2-B1): CV y entrevista, papeleo de piso y banco, primer día de trabajo y atender a clientes. Role-plays con Donky, simulacro final y certificado.', 'https://buy.stripe.com/5kQdR96i4d6eawjfGu1VK2N', 39, '💼'),
+    ('Viajar a Estados Unidos', 'Inglés americano para tu viaje (A2-B1): ESTA e inmigración, propinas e impuestos, alquilar coche y el inglés que vas a oír, con voces americanas. Role-plays con Donky y certificado.', 'https://buy.stripe.com/6oUdR96i4c2acEreCq1VK2O', 39, '🗽'),
+]
 PRONPACK = ('https://buy.stripe.com/fZu6oHbCoaY69sf65U1VK2K', 199)
 EXAM_LEVELS = {'Aptis General': 'Certifica de A1 a C (sin distinguir C1 y C2)', 'Aptis Advanced': 'Certifica de B1 a C2'}
 PACK2 = 'https://buy.stripe.com/5kQfZheOA2rA9sf79Y1VK2A'
@@ -413,7 +418,7 @@ course_ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListEle
      'provider': {'@type': 'Organization', 'name': 'Virtual English', 'sameAs': SITE + '/'},
      'offers': {'@type': 'Offer', 'price': p, 'priceCurrency': 'EUR', 'category': 'Paid'},
      'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online', 'courseWorkload': 'P12M'}}}
-    for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], str(exprice(x[0]))) for x in EXC] + [(PRON[0], PRON[1], str(PRON[3])), (PRONAV[0], PRONAV[1], str(PRONAV[3])), (VIAJE[0], VIAJE[1], str(VIAJE[3]))])]}
+    for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], str(exprice(x[0]))) for x in EXC] + [(PRON[0], PRON[1], str(PRON[3])), (PRONAV[0], PRONAV[1], str(PRONAV[3])), (VIAJE[0], VIAJE[1], str(VIAJE[3]))] + [('Minicurso ' + m[0], m[1], str(m[3])) for m in VMINIS])]}
 page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis y Cambridge | Virtual English',
      'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First, C1 Advanced y C2 Proficiency. Donky corrige tus writings y speakings, 12 meses de acceso y certificado.',
      f'''
@@ -433,11 +438,13 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 <div class="card mintbg" style="border:0;margin-top:16px"><span class="tag" style="background:var(--navy);color:var(--mint)">Ahorra {eur(PRON[3] + PRONAV[3] - PRONPACK[1])} €</span><h3>Pack Pronunciación: los dos cursos</h3><div class="small" style="font-weight:600">Por separado: <s>{eur(PRON[3] + PRONAV[3])} €</s></div><div class="price">{PRONPACK[1]} €</div><a class="btn n" href="{PRONPACK[0]}">Comprar el pack · {PRONPACK[1]} €</a></div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><h2>Inglés para viajar</h2><p class="muted">IVA incluido · 10 unidades, 3 repasos, simulacro con Donky, examen final y certificado</p>
 <div class="grid2"><article class="card course" id="viajar"><div class="top"><h3 style="margin:0">{e(VIAJE[0])}</h3><span class="pr" style="white-space:nowrap">{VIAJE[3]} €</span></div>
-<p style="margin:0 0 6px;font-weight:700">✈️ Niveles A2 y B1</p><p class="muted">{e(VIAJE[1])}</p><div class="row"><a class="btn n" href="{VIAJE[2]}">Comprar · {VIAJE[3]} €</a><button class="vlink" data-video="@/assets/video/curso-viajar.mp4">Ver vídeo del curso</button></div></article></div></div></section>
+<p style="margin:0 0 6px;font-weight:700">✈️ Niveles A2 y B1</p><p class="muted">{e(VIAJE[1])}</p><div class="row"><a class="btn n" href="{VIAJE[2]}">Comprar · {VIAJE[3]} €</a><button class="vlink" data-video="@/assets/video/curso-viajar.mp4">Ver vídeo del curso</button></div></article></div>
+<h3 style="margin-top:28px">Minicursos de viaje</h3><p class="muted">39 € cada uno · 4 unidades, simulacro con Donky, examen y certificado</p>
+<div class="grid3" style="margin-top:12px">{''.join(f'<article class="card course"><div class="top"><h3 style="margin:0">{m[4]} {e(m[0])}</h3><span class="pr" style="white-space:nowrap">{m[3]} €</span></div><p class="muted">{e(m[1])}</p><div class="row"><a class="btn n" href="{m[2]}">Comprar · {m[3]} €</a></div></article>' for m in VMINIS)}</div></div></section>
 <section class="dark band"><div class="wrap"><h2>Packs: más cursos, mejor precio</h2><p class="muted">Pago único · IVA incluido · 12 meses de acceso · curso de Tiempos verbales de regalo</p>
 <div class="grid2" style="margin-top:20px">
 <article class="card"><span class="tag">Ahorra 29 €</span><h3>Pack 2 niveles General English</h3><div class="price">149 €</div><p class="muted">Elige 2 niveles (A1, A2, B1, B2, C1 o C2) al pagar y estudia los dos durante 12 meses.</p><a class="btn m" href="{PACK2}">Comprar pack · 149 €</a></article>
-<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Ahorra {eur(sep_total() - TOTAL_PRICE)} €</span><h3>Acceso total</h3><div class="small" style="font-weight:600">Por separado: <s>{eur(sep_total())} €</s></div><div class="price">{TOTAL_PRICE} €</div><p>Los 14 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First, C1 Advanced y C2 Proficiency, los dos de Pronunciación con Donky e Inglés para viajar, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · {TOTAL_PRICE} €</a></article>
+<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Ahorra {eur(sep_total() - TOTAL_PRICE)} €</span><h3>Acceso total</h3><div class="small" style="font-weight:600">Por separado: <s>{eur(sep_total())} €</s></div><div class="price">{TOTAL_PRICE} €</div><p>Los 17 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First, C1 Advanced y C2 Proficiency, los dos de Pronunciación con Donky, Inglés para viajar y sus 3 minicursos, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · {TOTAL_PRICE} €</a></article>
 </div>
 <h3 style="margin-top:36px">Examen + General English de tu nivel</h3><p class="muted">Prepara el examen y, a la vez, sube tu nivel con el curso de General English. Los dos cursos durante 12 meses.</p>
 <div class="grid3" style="margin-top:16px">{expack_cards()}</div></div></section>
@@ -630,6 +637,7 @@ gopts += ''.join(f'<option value="{buy}" data-n="{e(n)}" data-p="{exprice(n)}">{
 gopts += f'<option value="{PRON[2]}" data-n="{e(PRON[0])}" data-p="{PRON[3]}">{e(PRON[0])} · {PRON[3]} €</option>'
 gopts += f'<option value="{PRONAV[2]}" data-n="{e(PRONAV[0])}" data-p="{PRONAV[3]}">{e(PRONAV[0])} · {PRONAV[3]} €</option>'
 gopts += f'<option value="{VIAJE[2]}" data-n="{e(VIAJE[0])}" data-p="{VIAJE[3]}">{e(VIAJE[0])} · {VIAJE[3]} €</option>'
+gopts += ''.join(f'<option value="{m[2]}" data-n="Minicurso {e(m[0])}" data-p="{m[3]}">Minicurso {e(m[0])} · {m[3]} €</option>' for m in VMINIS)
 gopts += f'<option value="{PRONPACK[0]}" data-n="Pack Pronunciación" data-p="{PRONPACK[1]}">Pack Pronunciación (los dos cursos) · {PRONPACK[1]} €</option>'
 gopts += ''.join(f'<option value="{buy}" data-n="Pack {e(ex)} + General English {lv[0]}" data-p="{pr}">Pack {e(ex)} + General English {lv[0]} · {pr} €</option>' for ex, lv, pr, buy in EXPACKS if ex.startswith('Cambridge'))
 gopts += f'<option value="{PACK2}" data-n="Pack 2 niveles" data-p="149">Pack 2 niveles · 149 €</option><option value="{TOTAL}" data-n="Acceso total" data-p="{TOTAL_PRICE}">Acceso total · {TOTAL_PRICE} €</option>'
