@@ -90,7 +90,7 @@ body.vc-on #section-0 [data-action=toggle-manual-completion][data-toggletype="ma
 
 var GRP=[['gv','📘','Gramática y vocabulario','#e3ecf7'],['rd','📖','Reading','#e6f1e8'],['li','🎧','Listening','#efe7f7'],['wr','✍️','Writing','#fdeedd'],['sp','🎙️','Speaking','#fbe4e4'],['ot','⭐','Más práctica','#fbf1d6']];
 function grpOf(c){var f=friendly(c),n=(c.name||'').toUpperCase();
-  if(/SPEAK/.test(n)||(f&&/Speaking/.test(f.t)))return 'sp';
+  if(/SPEAK|CONVERSA|REPITE/.test(n)||(f&&/Speaking/.test(f.t)))return 'sp';
   if(/WRIT/.test(n)||(f&&/Writing/.test(f.t)))return 'wr';
   if(!f)return /LISTEN/.test(n)?'li':(/READ/.test(n)?'rd':(/GRAM|VOC|USE OF ENGLISH/.test(n)?'gv':'ot'));
   return {ue:'gv',vo:'gv',rd:'rd',li:'li'}[f.k]||'ot';}
