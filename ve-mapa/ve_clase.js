@@ -97,7 +97,11 @@ function grpOf(c){var f=friendly(c),n=(c.name||'').toUpperCase();
 function isDone(c){return +c.completionstate===1||+c.completionstate===2;}
 function groupCards(ul,acts,box){
   var by={};acts.forEach(function(c){var el=document.getElementById('module-'+c.id);if(!el||el.classList.contains('vc-hide'))return;var g=grpOf(c);(by[g]=by[g]||[]).push([c,el]);});
-  var used=GRP.filter(function(g){return by[g[0]];});if(used.length<2)return;
+  var T=(title()+' '+acts.map(function(c){return c.name;}).join(' ')).toUpperCase(),G=GRP;
+  if(/USE OF ENGLISH|CAMBRIDGE|ADVANCED|PROFICIENCY|FIRST/.test(T)&&!/APTIS/.test(T)){if(by.rd||by.gv){by.gv=(by.gv||[]).concat(by.rd||[]);delete by.rd;}
+    G=[['gv','📖','Reading and Use of English','#e6f1e8'],['wr','✍️','Writing','#fdeedd'],['li','🎧','Listening','#efe7f7'],['sp','🎙️','Speaking','#fbe4e4'],['ot','⭐','Más práctica','#fbf1d6']];}
+  else if(/APTIS/.test(T))G=[['gv','📘','Grammar & Vocabulary','#e3ecf7'],['rd','📖','Reading','#e6f1e8'],['li','🎧','Listening','#efe7f7'],['wr','✍️','Writing','#fdeedd'],['sp','🎙️','Speaking','#fbe4e4'],['ot','⭐','Más práctica','#fbf1d6']];
+  var used=G.filter(function(g){return by[g[0]];});if(used.length<2)return;
   used.forEach(function(g){var it=by[g[0]],tr=it.filter(function(x){return 'completionstate' in x[0];}),dn=tr.filter(function(x){return isDone(x[0]);}).length;
     var hd=document.createElement('li');hd.className='vc-gh';
     hd.innerHTML='<i style="background:'+g[3]+'">'+g[1]+'</i><b>'+esc(g[2])+'</b>'+(tr.length?'<span class="'+(dn===tr.length?'ok':'')+'">'+(dn===tr.length?'✓ Hecho':dn+' de '+tr.length)+'</span>':'');
