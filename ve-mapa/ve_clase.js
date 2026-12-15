@@ -101,6 +101,7 @@ function render(cid,st){
   /* avisos: desbloquear y regalar (solo los que Moodle muestra a este alumno) */
   [].slice.call(ul.querySelectorAll(':scope>li.modtype_label')).forEach(function(l){
     var txt=l.textContent||'',a;
+    if(l.querySelector('.ve-reco'))return; /* Cursos que te recomendamos: se queda como está */
     if((a=l.querySelector('a[href*="buy.stripe.com"]'))){
       var code=(a.getAttribute('href').match(/prefilled_promo_code=([A-Z0-9]+)/i)||[])[1];
       var p1=l.querySelector('p');var crs=((p1?p1.textContent:'').match(/curso online de (.+)$/i)||[])[1]||'';
