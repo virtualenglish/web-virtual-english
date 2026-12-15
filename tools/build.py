@@ -159,7 +159,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 <a class="btn m cta sm" href="{r}test-de-nivel/">Test de nivel gratis</a>
 <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i></button>
 </div></header>
-<a class="xmas" href="{r}regala-ingles/">🎁 Regala inglés esta Navidad →</a>'''
+<div class="xmas"><a href="{r}regala-ingles/">🎁 Regala inglés esta Navidad →</a><a href="{r}cursos-online/">🎯 20 € de descuento en los cursos con el código <b>PROPOSITO2027</b></a></div>'''
     dk = '' if path.startswith('test-de-nivel') else f'''<button type="button" class="dkfab" id="dkfab" aria-label="Pregúntale a Donky, tu profe de inglés" aria-controls="dkpanel" aria-expanded="false"><img src="{r}assets/img/donky-128.png" alt="" width="64" height="64"><span class="dktip">¿Una duda de inglés? <b>Pregúntale a Donky</b></span></button>
 <div class="dkpanel" id="dkpanel" role="dialog" aria-label="Chat con Donky" hidden><div class="dkbar"><span>Donky · 10 preguntas gratis</span><button type="button" class="dkx" aria-label="Cerrar chat">×</button></div><iframe title="Chat con Donky" allow="clipboard-write"></iframe></div>'''
     footer = '' if bare else f'''<footer class="band"><div class="wrap">
