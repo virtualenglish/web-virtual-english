@@ -30,6 +30,7 @@ function partInfo(ex,p){var x=(PARTS[ex.k]&&PARTS[ex.k][p])||(PARTS[ex.t]&&PARTS
 function uid(){var a=document.querySelector('.logininfo a[href*="/user/profile.php?id="]')||document.querySelector('a[href*="/user/profile.php?id="]');var m=a&&a.href.match(/id=(\d+)/);return m?+m[1]:0;}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+function isAdmin(){return !!document.querySelector('a[href*="/admin/search.php"],a[href$="/admin/index.php"]');}
 function enabled(){
   if(!/^page-course-view-/.test(document.body.id||''))return false;
   if(document.body.classList.contains('editing'))return false;
@@ -57,7 +58,7 @@ function model(cid,st){
     var all=(s.cmlist||[]).map(function(id){return cms[id];}).filter(function(c){return c&&c.uservisible!==false&&c.visible!==false;});
     if(s.visible===false)return;
     var kind=+s.number===0&&!/INFORMACI/i.test(s.title)?'z':secKind(s.title);
-    var items=all.filter(function(c){return c.module!=='label';}).map(function(c){var tr=('completionstate' in c)&&c.istrackeduser;return {c:c,tr:tr,d:tr&&(+c.completionstate===1||+c.completionstate===2),l:c.accessvisible===false};});
+    var items=all.filter(function(c){return c.module!=='label';}).map(function(c){var tr=('completionstate' in c)&&c.istrackeduser;return {c:c,tr:tr,d:tr&&(+c.completionstate===1||+c.completionstate===2),l:c.accessvisible===false&&!isAdmin()};});
     var trk=items.filter(function(i){return i.tr;}),sd=trk.filter(function(i){return i.d;}).length;
     var m=(s.title||'').match(/TEST\s+(\d+)/i);
     var sec={s:s,kind:kind,num:m?+m[1]:0,items:items,trk:trk,done:sd,all:all};
@@ -245,7 +246,7 @@ function renderMap(cid,md){
     h+='<details class="vx-fold" open><summary><div class="vx-hd"><h4>🎯 La meta: simulacros de examen</h4><span>Exámenes completos, con el tiempo real</span></div></summary><div class="vx-sims">';
     Object.keys(sims).sort().forEach(function(n){
       var ps=sims[n],ks=Object.keys(ps).sort(),dn=ks.filter(function(k){return ps[k].i.d;}).length;
-      h+='<div class="vx-sim"><h5>Simulacro '+n+'</h5><small>'+dn+' de '+ks.length+' partes hechas</small><div class="vx-pp">'+ks.map(function(k){var p=ps[k],t=cap(p.t);var ok=p.i.d;var url=p.i.l||!p.i.c.url?'#':p.i.c.url;
+      h+='<div class="vx-sim"><h5>Simulacro '+n+'</h5><small>'+dn+' de '+ks.length+' partes hechas</small><div class="vx-pp">'+ks.map(function(k){var p=ps[k],t=cap(p.t);var ok=p.i.d;var url=p.i.c.url||secUrl(cid,simSec.s.number);
         return '<a href="'+esc(url)+'"><span>'+esc(t)+'</span><span class="'+(ok?'ok':'')+'">'+(ok?'✓':(p.i.l?'🔒':'▶'))+'</span></a>';}).join('')+'</div></div>';
     });
     if(cert)h+='<a class="vx-cert" href="'+esc(cert.l||!cert.c.url?secUrl(cid,simSec.s.number):cert.c.url)+'"><i>🎓</i><b>Certificado Virtual English</b><small>'+(cert.l||!cert.c.url?'Se desbloquea al completar el Simulacro 1':'¡Ya puedes descargarlo!')+'</small></a>';
