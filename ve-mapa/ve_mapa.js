@@ -258,7 +258,6 @@ function renderMap(cid,md,subs){
     h+='<div class="vm-map" style="margin-top:22px"><a class="vm-fin" href="'+secUrl(cid,fin.s.number)+'"><span class="tr">🏆</span><div><b>Examen final '+esc(lv)+' + certificado</b><small>'+(fd?'¡Aprobado! Descarga tu certificado':(fin.testDone?'Ya has hecho el examen':'Cuando termines los 4 bloques: aprueba con 6/10 y descarga tu certificado'))+'</small></div><span class="sp"></span><span class="vm-btn'+(fl?'" style="opacity:.6':'')+'">'+(fl?'🔒 Bloqueado':(fd?'✓ Hecho':'Ver examen ▶'))+'</span></a></div>';
   }
   h+='<div class="vm-leg"><span><b style="background:#2f8a5f"></b>Aprende</span><span><b style="background:#3a6ea5"></b>Practica</span><span><b style="background:#e8833a"></b>Con Donky</span><span><b style="background:#c99a1e"></b>Test</span></div>';
-  h+='<button class="vm-list" data-vm="lista">Ver el curso como lista</button>';
   var box=document.createElement('div');box.className='vm';box.id='vm-root';box.innerHTML=h;
   var a=anchor();if(!a)return;a.parentNode.insertBefore(box,a);
   document.body.classList.add('vm-on');
