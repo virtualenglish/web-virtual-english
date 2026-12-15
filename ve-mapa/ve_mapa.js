@@ -3,7 +3,8 @@
 'use strict';
 var CFG=window.VE_MAPA||{};
 var BASE=(function(){var s=document.currentScript&&document.currentScript.src;return s?s.replace(/[^\/]*$/,''):'';})();
-var LV={93:'A1',95:'A2',96:'B1',97:'B2',98:'C1',99:'C2'};
+var LV={93:'A1',95:'A2',96:'B1',97:'B2',98:'C1',99:'C2',108:'Pronunciación'};
+var STEPD108={a:'el sonido explicado',p:'entrena el oído',k:'graba tu voz y Donky te corrige'};
 var STEP={a:{n:'Aprende',d:'vocabulario y gramática',c:'#2f8a5f',e:'📘'},p:{n:'Practica',d:'reading, listening y frases útiles',c:'#3a6ea5',e:'✏️'},k:{n:'Con Donky',d:'escribe, habla y escucha con corrección al momento',c:'#e8833a',e:''},t:{n:'Test',d:'demuestra lo que sabes',c:'#c99a1e',e:'🏁'}};
 var ORDER=['a','p','k','t'];
 
@@ -30,7 +31,7 @@ function stepOf(c){
   if(c.module==='customcert')return 't';
   return 'a';
 }
-var FN=[[/UNIT TEST/,'Test de la unidad','📝',30],[/REVIEW TEST/,'Test de repaso','📝',30],[/FINAL - EXAM/,'Examen final','🏆',75],[/FINAL - INSTRUCTIONS/,'Instrucciones del examen','📋',5],
+var FN=[[/EXAMEN ORAL/,'Examen oral con Donky','🎙️',15],[/EL SONIDO/,'El sonido explicado','👄',15],[/PARES M[IÍ]NIMOS/,'Pares mínimos','🎧',10],[/QU[EÉ] OYES/,'¿Qué oyes?','🎧',10],[/UNIT TEST/,'Test de la unidad','📝',30],[/REVIEW TEST/,'Test de repaso','📝',30],[/FINAL - EXAM/,'Examen final','🏆',75],[/FINAL - INSTRUCTIONS/,'Instrucciones del examen','📋',5],
  [/CERTIFICADO/,'Tu certificado','🎓',0],[/CAN-DO/,'¿Qué sé hacer ya?','✅',10],[/GRAMMAR REVIEW/,'Repaso de gramática','🧩',25],[/VOCABULARY REVIEW/,'Repaso de vocabulario','📚',25],
  [/VOC (\d)/,'Vocabulario $1','📚',20],[/GRAM (\d)/,'Gramática $1','🧩',20],[/READING/,'Reading','📖',20],[/LISTENING/,'Listening','🎧',15],[/FUNCTIONS/,'Frases útiles','💬',15],
  [/WRITING/,'Writing con Donky','✍️',25],[/EVAL[UÚ]A TU SPEAKING/,'Evalúa tu speaking con Donky','🎙️',10],[/REPITE|SPEAKING PRACTICE/,'Repite con Donky','🎙️',10],[/CONVERSA/,'Conversa con Donky','🗣️',5],[/DICTADO/,'Dictado con Donky','🎧',10]];
@@ -239,7 +240,7 @@ function renderMap(cid,md,subs){
     '<a class="vm-tool" href="'+M.cfg.wwwroot+'/blocks/xp/index.php/ladder/'+cid+'"><i>🏆</i>Ranking</a>'+
     (cert?(cert.l||!cert.c.url?'<span class="vm-tool off" title="Al aprobar el examen final"><i>🎓</i>Certificado 🔒</span>':'<a class="vm-tool" href="'+esc(cert.c.url)+'"><i>🎓</i>Certificado</a>'):'')+
   '</div>';
-  h+='<div class="vm-hd"><h4>Tu camino · General English '+esc(lv)+'</h4></div>';
+  h+='<div class="vm-hd"><h4>Tu camino · '+(cid===108?'Pronunciación':'General English '+esc(lv))+'</h4></div>';
   /* bloques */
   var blocks=[],b=[];
   md.secs.forEach(function(s){if(s.type==='f')return;b.push(s);if(s.type==='r'){blocks.push(b);b=[];}});
@@ -323,7 +324,7 @@ function renderUnit(cid,n,md,subs){
     var x=sec.steps[k],ok=x.n&&x.d===x.n;
     var d=document.createElement('details');d.className='vm-grp '+k+(ok?' done':'');d.dataset.step=k;if(k===openStep||(!openStep&&!ok))d.open=true;
     var ico=k==='k'?'<img src="'+BASE+'img/donky.png" alt="">':(ok?'✓':STEP[k].e);
-    d.innerHTML='<summary>'+ico+' '+(i+1)+' · '+STEP[k].n+' <span class="d">· '+STEP[k].d+'</span><span class="r">'+(x.n?x.d+' de '+x.n:'')+'</span></summary>';
+    d.innerHTML='<summary>'+ico+' '+(i+1)+' · '+STEP[k].n+' <span class="d">· '+((cid===108&&STEPD108[k])||STEP[k].d)+'</span><span class="r">'+(x.n?x.d+' de '+x.n:'')+'</span></summary>';
     var gu=document.createElement('ul');gu.className='section img-text';d.appendChild(gu);groups[k]=gu;
     ul.parentNode.insertBefore(d,ul);
   });
