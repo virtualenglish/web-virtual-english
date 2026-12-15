@@ -143,6 +143,7 @@ var CSS='\
 body.vm-on .course-content>ul.topics,body.vm-on .course-content>.topics{display:none}\
 body.vm-on .ve-pg,body.vm-unit .ve-pg{display:none!important}\
 body.vm-unit li#section-0{display:none!important}\
+body.vm-unit li.section>.course-section-header{display:none!important}body.vm-unit li.section>.collapse{display:block!important}\
 /* unidad */\
 .vm-ban{display:grid;grid-template-columns:280px minmax(0,1fr);border-radius:16px;overflow:hidden;background:var(--navy);color:#fff}\
 .vm-ban .im{width:100%;height:100%;min-height:170px;object-fit:cover;background:var(--mint);display:grid;place-items:center;font-size:70px}\
@@ -298,7 +299,7 @@ function renderUnit(cid,n,md,subs){
   var sec=md.secs.filter(function(s){return +s.s.number===n;})[0];if(!sec)return;
   var li=document.getElementById('section-'+n);if(!li)return;
   var ul=li.querySelector('ul.section');if(!ul)return;
-  document.body.classList.add('vm-unit');
+  document.body.classList.add('vm-unit');var cl=li.querySelector(':scope>.collapse');if(cl)cl.classList.add('show');
   var lv=LV[cid]||'',nx=md.next&&md.next.sec===sec?md.next:null;
   var kicker=lv+' · '+(sec.type==='u'?'UNIT '+sec.num:(sec.type==='r'?'REPASO '+sec.num:'EXAMEN FINAL'));
   var title=sec.type==='f'?'Examen final '+lv:(sec.type==='r'?'Repaso de las units '+((sec.num-1)*3+1)+'-'+(sec.num*3):sec.name);
