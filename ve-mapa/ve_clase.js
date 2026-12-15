@@ -14,6 +14,9 @@ function enabled(){
   var st=s.querySelector('.sectionname, h3');if(!st||!/TU PR[AÁ]CTICA/i.test(st.textContent))return false;
   return +(window.M&&M.cfg&&M.cfg.courseId)||0;
 }
+function veIcon(el,emo,name){var c=el.querySelector('.activityiconcontainer');if(!c||c.dataset.veic)return;var n=(name||'').toUpperCase();
+  var bg=/LISTEN/.test(n)?'#efe7f7':(/READ/.test(n)?'#e6f1e8':(/GRAM/.test(n)?'#e3ecf7':(/TEST|EXAM|SIMULACRO/.test(n)?'#fbf1d6':(/VOC|WRIT|SPEAK|DONKY|CONVERSA|DICTADO/.test(n)?'#fdeedd':'#e6f1e8'))));
+  c.dataset.veic=1;c.innerHTML='<span aria-hidden="true" style="font-size:22px;line-height:1">'+emo+'</span>';c.style.setProperty('background',bg,'important');c.style.setProperty('border-radius','12px','important');c.classList.add('ve-ic');}
 function getState(cid){
   return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:cid}}])})
   .then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});
@@ -65,7 +68,7 @@ body.vc-on #section-0 ul.section{display:grid;grid-template-columns:repeat(auto-
 body.vc-on #section-0 ul.section>li.activity{margin:0!important}\
 body.vc-on #section-0 ul.section>li.modtype_label{grid-column:1/-1}\
 body.vc-on #section-0 li.activity .activity-item{border-radius:12px!important;height:100%}\
-body.vc-on #section-0 li.activity.vc-card .activity-icon,body.vc-on #section-0 li.activity.vc-card .activityiconcontainer{display:none!important}\
+\
 li.activity .vc-fi{width:40px;height:40px;border-radius:11px;display:inline-grid;place-items:center;font-size:19px;flex:none;margin-right:10px;vertical-align:middle}\
 .vc-ue{background:#e3ecf7}.vc-vo{background:#fdeedd}.vc-rd{background:#e6f1e8}.vc-li{background:#efe7f7}.vc-wr,.vc-sp{background:#fdeedd}\
 li.activity .vc-fn{display:inline-block;vertical-align:middle;font-family:"League Spartan",system-ui,sans-serif;color:#1b263b;line-height:1.2}\
@@ -122,9 +125,8 @@ function render(cid,st){
   acts.forEach(function(c){
     var el=document.getElementById('module-'+c.id);if(!el)return;var f=friendly(c),a=el.querySelector('.activityname a, a.aalink');
     if(f&&a&&!el.querySelector('.vc-fn')){
-      var ic=document.createElement('span');ic.className='vc-fi vc-'+f.k;ic.textContent=f.i;
       var fn=document.createElement('span');fn.className='vc-fn';fn.innerHTML='<b>'+esc(f.t)+'</b>'+(f.s?'<small>'+esc(f.s)+'</small>':'');
-      a.insertBefore(ic,a.firstChild);a.appendChild(fn);el.classList.add('vc-card');
+      a.appendChild(fn);veIcon(el,f.i,{ue:'GRAM',vo:'VOC',rd:'READ',li:'LISTEN',wr:'WRIT',sp:'WRIT'}[f.k]);el.classList.add('vc-card');
     }
     if(nx&&nx.id===c.id)el.classList.add('vc-nx');
   });

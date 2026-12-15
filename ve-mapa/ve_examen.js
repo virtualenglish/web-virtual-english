@@ -38,6 +38,9 @@ function enabled(){
   var u=CFG.users||[];if(u.length&&u.indexOf(uid())<0)return false;
   return cid;
 }
+function veIcon(el,emo,name){var c=el.querySelector('.activityiconcontainer');if(!c||c.dataset.veic||/DONKY|CONVERSA/i.test(name||''))return;var n=(name||'').toUpperCase();
+  var bg=/LISTEN/.test(n)?'#efe7f7':(/READ/.test(n)?'#e6f1e8':(/GRAM/.test(n)?'#e3ecf7':(/TEST|EXAM|SIMULACRO/.test(n)?'#fbf1d6':(/VOC|WRIT|SPEAK|DONKY|CONVERSA|DICTADO/.test(n)?'#fdeedd':'#e6f1e8'))));
+  c.dataset.veic=1;c.innerHTML='<span aria-hidden="true" style="font-size:22px;line-height:1">'+emo+'</span>';c.style.setProperty('background',bg,'important');c.style.setProperty('border-radius','12px','important');c.classList.add('ve-ic');}
 function getState(cid){
   return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:cid}}])})
   .then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});
@@ -284,6 +287,8 @@ function renderSection(cid,n,md){
     var id=(el.id||'').replace('module-','');var it=byId[id];if(!it)return;
     var f=friendly(ex,it.c,sec),a=el.querySelector('.activityname a, a.aalink');
     if(f&&a&&!el.querySelector('.vx-fn')){var fn=document.createElement('span');fn.className='vx-fn';fn.innerHTML='<b>'+esc(f.t)+'</b>'+(f.s?'<small>'+esc(f.s)+'</small>':'');a.appendChild(fn);el.classList.add('vx-has-fn');}
+    var em=f&&f.p?(sec.kind==='u'?'🧩':'📖'):(/LISTEN/i.test(it.c.name)?'🎧':(/WRIT/i.test(it.c.name)?'✍️':(/SPEAK/i.test(it.c.name)?'🎙️':(/VOCAB|\(\d+-\d+\)/i.test(it.c.name)?'🧩':(/GRAMMAR/i.test(it.c.name)?'📘':(it.c.module==='customcert'?'🎓':(/SIMULACRO/i.test(it.c.name)?'🎯':'📄')))))));
+    veIcon(el,em,sec.kind==='u'?'GRAM':(sec.kind==='r'?'READ':it.c.name));
     if(nx&&nx.c.id===id)el.classList.add('vx-nx');
   });
 }

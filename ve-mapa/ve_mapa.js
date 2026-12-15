@@ -43,6 +43,9 @@ function friendly(c,subs){
 }
 
 /* datos del curso */
+function veIcon(el,emo,name){var c=el.querySelector('.activityiconcontainer');if(!c||c.dataset.veic||/DONKY|CONVERSA/i.test(name||''))return;var n=(name||'').toUpperCase();
+  var bg=/LISTEN/.test(n)?'#efe7f7':(/READ/.test(n)?'#e6f1e8':(/GRAM/.test(n)?'#e3ecf7':(/TEST|EXAM|SIMULACRO/.test(n)?'#fbf1d6':(/VOC|WRIT|SPEAK|DONKY|CONVERSA|DICTADO/.test(n)?'#fdeedd':'#e6f1e8'))));
+  c.dataset.veic=1;c.innerHTML='<span aria-hidden="true" style="font-size:22px;line-height:1">'+emo+'</span>';c.style.setProperty('background',bg,'important');c.style.setProperty('border-radius','12px','important');c.classList.add('ve-ic');}
 function getState(cid){
   return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:cid}}])})
   .then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});
@@ -174,9 +177,6 @@ li.activity.vm-nx .activity-item{outline:2.5px solid #1b263b;outline-offset:-2px
 li.activity .vm-fn{display:block;font-family:"League Spartan",system-ui,sans-serif;color:#1b263b;line-height:1.2}\
 li.activity .vm-fn b{font-size:16.5px;font-weight:800}li.activity .vm-fn small{display:block;font-size:13.5px;color:#5b6678;font-weight:500}\
 li.activity.vm-has-fn .instancename{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\
-li.activity.vm-a .activityiconcontainer{background:#2f8a5f!important}li.activity.vm-p .activityiconcontainer{background:#3a6ea5!important}\
-li.activity.vm-k .activityiconcontainer{background:#e8833a!important}li.activity.vm-t .activityiconcontainer{background:#c99a1e!important}\
-li.activity.vm-a .activityiconcontainer img,li.activity.vm-p .activityiconcontainer img,li.activity.vm-k .activityiconcontainer img,li.activity.vm-t .activityiconcontainer img{filter:brightness(0) invert(1)!important}\
 .vm-intro{margin:12px 0 4px}\
 /* celebración */\
 .vm-cel{position:fixed;inset:0;z-index:10000;background:rgba(27,38,59,.6);display:grid;place-items:center;padding:20px;font-family:"League Spartan",system-ui,sans-serif;animation:vmf .25s}\
@@ -332,6 +332,7 @@ function renderUnit(cid,n,md,subs){
     el.classList.add('vm-'+it.step);
     var f=friendly(it.c,subs),a=el.querySelector('.activityname a, a.aalink');
     if(a&&!el.querySelector('.vm-fn')&&f.t!==it.c.name){var fn=document.createElement('span');fn.className='vm-fn';fn.innerHTML='<b>'+esc(f.t)+'</b><small>'+esc([f.s,f.m?f.m+' min':''].filter(Boolean).join(' · '))+'</small>';a.appendChild(fn);el.classList.add('vm-has-fn');}
+    veIcon(el,f.e||'📄',it.c.name);
     if(nx&&nx.c.id===id)el.classList.add('vm-nx');
     if(groups[it.step])groups[it.step].appendChild(el);
   });
