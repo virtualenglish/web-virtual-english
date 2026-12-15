@@ -93,3 +93,30 @@ setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;cons
   var seen='';try{seen=localStorage.getItem('ve_donky_seen')||''}catch(e){}
   if(!seen){setTimeout(function(){fab.classList.add('tip');setTimeout(function(){fab.classList.remove('tip')},7000)},2500)}
 })();
+
+/* Donky: micrófono. Google no deja usar el micro dentro de su marco: grabamos aquí y se lo pasamos al chat (igual que en el aula virtual) */
+(function(){
+  if(!document.getElementById('dkpanel')||window.__veDkMic)return;window.__veDkMic=1;
+  var mr=null,ch=[],tmo=null;
+  window.addEventListener('message',function(e){
+    var d=e.data;if(!d||!d.dk||!d.dkq)return;
+    var h='';try{h=new URL(e.origin).hostname}catch(x){}
+    if(!/\.googleusercontent\.com$/.test(h))return;
+    var src=e.source,org=e.origin;function reply(m){try{src.postMessage(m,org)}catch(x){}}
+    if(d.dkq==='hello'){if(navigator.mediaDevices&&window.MediaRecorder)reply({dkm:'ok'});return}
+    if(d.dkq==='start'){
+      if(mr&&mr.state==='recording')return;
+      navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
+        var mt=MediaRecorder.isTypeSupported('audio/webm')?'audio/webm':(MediaRecorder.isTypeSupported('audio/mp4')?'audio/mp4':'');
+        ch=[];mr=mt?new MediaRecorder(st,{mimeType:mt}):new MediaRecorder(st);
+        mr.ondataavailable=function(ev){if(ev.data&&ev.data.size)ch.push(ev.data)};
+        mr.onstop=function(){clearTimeout(tmo);st.getTracks().forEach(function(t){t.stop()});
+          var b=new Blob(ch,{type:mr.mimeType||mt||'audio/webm'});var fr=new FileReader();
+          fr.onload=function(){reply({dkm:'audio',b64:String(fr.result).split(',')[1]||'',mime:b.type})};fr.readAsDataURL(b)};
+        mr.start();reply({dkm:'rec'});tmo=setTimeout(function(){if(mr&&mr.state==='recording')mr.stop()},60000);
+      }).catch(function(){reply({dkm:'err',msg:'No puedo usar tu micrófono 🎙️. Dale permiso en el candado de la barra de direcciones y vuelve a probar.'})});
+      return;
+    }
+    if(d.dkq==='stop'&&mr&&mr.state==='recording')mr.stop();
+  });
+})();
