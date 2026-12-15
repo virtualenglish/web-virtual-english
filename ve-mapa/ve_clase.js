@@ -23,6 +23,7 @@ function getState(cid){
 }
 function firstName(){var a=document.querySelector('.logininfo a[href*="/user/profile.php"]');return a?a.textContent.trim().split(/\s+/)[0]:'';}
 function streak(){var p=document.getElementById('ve-ra-pill');var m=p&&(p.getAttribute('title')||'').match(/(\d+)/);return m?+m[1]:null;}
+var APN={1:'Sentence comprehension',2:'Text cohesion',3:'Opinion matching',4:'Long text comprehension'};
 var PN={1:'Multiple-choice cloze',2:'Open cloze',3:'Word formation',4:'Key word transformations',5:'Multiple choice',6:'Gapped text',7:'Multiple matching',8:'Multiple matching'};
 function friendly(c){
   var n=(c.name||'').toUpperCase(),m;
@@ -30,7 +31,7 @@ function friendly(c){
   if(/CORRIGE TU WRITING|WRITING.*DONKY/.test(n))return {t:'Writing con Donky',s:'Escribe y Donky te corrige',i:'✍️',k:'wr'};
   if(/SPEAKING.*DONKY/.test(n))return {t:'Speaking con Donky',s:'Habla y Donky te evalúa',i:'🎙️',k:'wr'};
   if((m=n.match(/USE OF ENGLISH T(\d+) - PART (\d)/)))return {t:'Use of English · Part '+m[2],s:PN[m[2]]||'',i:'🧩',k:'ue'};
-  if((m=n.match(/READING T(\d+) - PART (\d)/)))return {t:'Reading · Part '+m[2],s:PN[m[2]]||'',i:'📖',k:'rd'};
+  if((m=n.match(/READING T(\d+) - PART (\d)/)))return {t:'Reading · Part '+m[2],s:(/APTIS/.test(n)?APN:PN)[m[2]]||'',i:'📖',k:'rd'};
   if((m=n.match(/READING (?:TEST )?(\d+) - PART (\d)/)))return {t:'Reading · Part '+m[2],i:'📖',k:'rd'};
   if((m=n.match(/LISTENING - TEST (\d+)/)))return {t:'Listening · Test '+m[1],s:'Test con audio',i:'🎧',k:'li'};
   if((m=n.match(/WRITING PRACTICE (\d)/)))return {t:'Writing practice '+m[1],s:'Tarea de writing del examen',i:'✍️',k:'wr'};
