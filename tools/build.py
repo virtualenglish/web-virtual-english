@@ -47,7 +47,7 @@ def expack_cards():
 
 def sep_total():
     # Precio de todos los cursos comprados por separado (General English 89 €, exámenes 149/159 €)
-    return 89 * len(GEN) + sum(exprice(x[0]) for x in EXC)
+    return 89 * len(GEN) + sum(exprice(x[0]) for x in EXC) + PRON[3]
 
 def eur(n):
     return f'{n:,}'.replace(',', '.')
@@ -67,6 +67,8 @@ EXC = [
     ('Cambridge C1 Advanced', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/3cI6oH5e0giqcErbqe1VK2v', 'Curso_Cambridge_C1_Advanced.mp4'),
     ('Cambridge C2 Proficiency', 'Guía del examen, 10 tests de Use of English y 10 de Reading tipo examen, writing con respuestas modelo y speaking con fotos reales.', 'https://buy.stripe.com/8x27sL0XKeai5bZ9i61VK2C', None),
 ]
+# Curso de pronunciación (15/12/2026): (nombre, descripción, enlace, precio)
+PRON = ('Pronunciación inglesa con Donky', 'Pronunciación británica para hispanohablantes, de A2 a C1: 12 unidades con pares mínimos, dictados y «Repite con Donky», que te escucha y te dice qué palabra corregir. Examen oral y certificado.', 'https://buy.stripe.com/aFa00jdKw4zI6g3eCq1VK2I', 119)
 EXAM_LEVELS = {'Aptis General': 'Certifica de A1 a C (sin distinguir C1 y C2)', 'Aptis Advanced': 'Certifica de B1 a C2'}
 PACK2 = 'https://buy.stripe.com/5kQfZheOA2rA9sf79Y1VK2A'
 TOTAL = 'https://buy.stripe.com/6oU00jeOA8PY7k71PE1VK2B'
@@ -396,7 +398,7 @@ course_ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListEle
      'provider': {'@type': 'Organization', 'name': 'Virtual English', 'sameAs': SITE + '/'},
      'offers': {'@type': 'Offer', 'price': p, 'priceCurrency': 'EUR', 'category': 'Paid'},
      'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online', 'courseWorkload': 'P12M'}}}
-    for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], str(exprice(x[0]))) for x in EXC])]}
+    for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], str(exprice(x[0]))) for x in EXC] + [(PRON[0], PRON[1], str(PRON[3]))])]}
 page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis y Cambridge | Virtual English',
      'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First, C1 Advanced y C2 Proficiency. Corrector de writing con IA, 12 meses de acceso y certificado.',
      f'''
@@ -408,10 +410,13 @@ page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis
 <div class="grid3">{course_cards()}</div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><h2>Preparación de exámenes oficiales</h2><p class="muted">149 € por curso (C2 Proficiency 159 €) · IVA incluido · simulacro cronometrado, corrector de writing con IA, speaking grabado, listening con voces naturales y certificado</p>
 <div class="grid2">{exam_cards()}</div></div></section>
+<section class="band" style="padding-top:0"><div class="wrap"><h2>Pronunciación</h2><p class="muted">{PRON[3]} € · IVA incluido · 12 unidades, 4 repasos, examen oral y certificado</p>
+<div class="grid2"><article class="card course" id="pronunciacion"><div class="top"><h3 style="margin:0">{e(PRON[0])}</h3><span class="pr">{PRON[3]} €</span></div>
+<p style="margin:0 0 6px;font-weight:700">🎓 Niveles A2 a C1</p><p class="muted">{e(PRON[1])}</p><div class="row"><a class="btn n" href="{PRON[2]}">Comprar · {PRON[3]} €</a></div></article></div></div></section>
 <section class="dark band"><div class="wrap"><h2>Packs: más cursos, mejor precio</h2><p class="muted">Pago único · IVA incluido · 12 meses de acceso · curso de Tiempos verbales de regalo</p>
 <div class="grid2" style="margin-top:20px">
 <article class="card"><span class="tag">Ahorra 29 €</span><h3>Pack 2 niveles General English</h3><div class="price">149 €</div><p class="muted">Elige 2 niveles (A1, A2, B1, B2, C1 o C2) al pagar y estudia los dos durante 12 meses.</p><a class="btn m" href="{PACK2}">Comprar pack · 149 €</a></article>
-<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Ahorra {eur(sep_total() - TOTAL_PRICE)} €</span><h3>Acceso total</h3><div class="small" style="font-weight:600">Por separado: <s>{eur(sep_total())} €</s></div><div class="price">{TOTAL_PRICE} €</div><p>Los 11 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First, C1 Advanced y C2 Proficiency, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · {TOTAL_PRICE} €</a></article>
+<article class="card mintbg" style="border:0"><span class="tag" style="background:var(--navy);color:var(--mint)">Ahorra {eur(sep_total() - TOTAL_PRICE)} €</span><h3>Acceso total</h3><div class="small" style="font-weight:600">Por separado: <s>{eur(sep_total())} €</s></div><div class="price">{TOTAL_PRICE} €</div><p>Los 12 cursos: General English A1 a C2, Aptis General y Advanced, Cambridge B2 First, C1 Advanced y C2 Proficiency, y Pronunciación inglesa con Donky, con simulacros y certificados.</p><a class="btn n" href="{TOTAL}">Comprar acceso total · {TOTAL_PRICE} €</a></article>
 </div>
 <h3 style="margin-top:36px">Examen + General English de tu nivel</h3><p class="muted">Prepara el examen y, a la vez, sube tu nivel con el curso de General English. Los dos cursos durante 12 meses.</p>
 <div class="grid3" style="margin-top:16px">{expack_cards()}</div></div></section>
@@ -601,6 +606,7 @@ page('opiniones/', f'Opiniones de alumnos de Virtual English ({NREV} reseñas re
 # ---------------------------------------------------------------- REGALA INGLÉS
 gopts = ''.join(f'<option value="{buy}" data-n="General English {lv}" data-p="89"{" selected" if lv == "B1" else ""}>General English {lv} · 89 €</option>' for lv, _, buy, _ in GEN)
 gopts += ''.join(f'<option value="{buy}" data-n="{e(n)}" data-p="{exprice(n)}">{e(n)} · {exprice(n)} €</option>' for n, _, buy, _ in EXC)
+gopts += f'<option value="{PRON[2]}" data-n="{e(PRON[0])}" data-p="{PRON[3]}">{e(PRON[0])} · {PRON[3]} €</option>'
 gopts += ''.join(f'<option value="{buy}" data-n="Pack {e(ex)} + General English {lv[0]}" data-p="{pr}">Pack {e(ex)} + General English {lv[0]} · {pr} €</option>' for ex, lv, pr, buy in EXPACKS if ex.startswith('Cambridge'))
 gopts += f'<option value="{PACK2}" data-n="Pack 2 niveles" data-p="149">Pack 2 niveles · 149 €</option><option value="{TOTAL}" data-n="Acceso total" data-p="{TOTAL_PRICE}">Acceso total · {TOTAL_PRICE} €</option>'
 page('regala-ingles/', 'Regala un curso de inglés online: vale regalo de 12 meses | Virtual English',
