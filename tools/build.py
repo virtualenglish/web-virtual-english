@@ -17,6 +17,7 @@ SITE = 'https://virtual-english.com'
 TESTP = '@/test-de-nivel/'  # página del test en la web
 TEST = 'https://script.google.com/macros/s/AKfycbx6wIXg9Kn5MAYnQFKQyAkIQJFXkGGD7IVM2X7pNHP-R6uJ8oNNfqtDilpnNiNocdol/exec'
 CAMPUS = 'https://virtual-english-aulavirtual.com/'
+DONKY = 'https://script.google.com/macros/s/AKfycby02m4N5jJB_QEc3fAs4fCxLX4rJZVsmS-3-ocwys5iR7aSThcFFU106uHTytcuuRhIIg/exec?mode=chat&level=WEB'
 WA = 'https://wa.me/34650356286'
 VID = 'https://virtual-english-aulavirtual.com/pluginfile.php/5892/mod_label/intro/'
 TIKTOK = 'https://www.tiktok.com/@virtual_english_'
@@ -155,6 +156,8 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 <a class="btn m cta sm" href="{r}test-de-nivel/">Test de nivel gratis</a>
 <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i></button>
 </div></header>'''
+    dk = '' if path.startswith('test-de-nivel') else f'''<button type="button" class="dkfab" id="dkfab" aria-label="Pregúntale a Donky, tu profe de inglés" aria-controls="dkpanel" aria-expanded="false"><img src="{r}assets/img/donky-128.png" alt="" width="64" height="64"><span class="dktip">¿Una duda de inglés? <b>Pregúntale a Donky</b></span></button>
+<div class="dkpanel" id="dkpanel" role="dialog" aria-label="Chat con Donky" hidden><div class="dkbar"><span>Donky · 10 preguntas gratis</span><button type="button" class="dkx" aria-label="Cerrar chat">×</button></div><iframe title="Chat con Donky" allow="clipboard-write"></iframe></div>'''
     footer = '' if bare else f'''<footer class="band"><div class="wrap">
 <div class="cols">
 <div><a class="brand" href="{r}" style="color:#fff"><img src="{r}assets/img/logo.png" alt="" width="46" height="46" loading="lazy">Virtual English</a>
@@ -166,11 +169,12 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 </div>
 <div class="legalrow"><span>© {date.today().year} Virtual English · Óscar Besoy</span><a href="{r}aviso-legal/">Aviso legal</a><a href="{r}politica-de-privacidad/">Política de privacidad</a><a href="{r}politica-de-privacidad/#cookies">Cookies</a></div>
 </div></footer>
-<a class="wa" href="{WA}" aria-label="Escríbenos por WhatsApp">{WA_SVG}</a>'''
+<a class="wa" href="{WA}" aria-label="Escríbenos por WhatsApp">{WA_SVG}</a>
+{dk}'''
     extra_js = ''.join(f'<script src="{r}{x}" defer></script>' for x in scripts)
     robots = '<meta name="robots" content="noindex">' if noindex else ''
     doc = f'''<!DOCTYPE html>
-<html lang="es" data-root="{r}"><head><meta charset="utf-8">
+<html lang="es" data-root="{r}" data-donky="{DONKY}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -336,9 +340,17 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <a class="btn m" href="@/clases/">Calcular mi precio</a></article>
 <article class="card"><span class="tag">A tu ritmo</span><h3>Cursos online de A1 a C2, Aptis y Cambridge</h3>
 <div class="price">89 € <small>pago único</small></div><div class="small muted">12 meses de acceso · exámenes desde 149 € · acceso total {TOTAL_PRICE} €</div>
-<ul class="check"><li>Corrector de writing con IA y speaking grabado</li><li>Listening con voces naturales y vídeos de gramática</li><li>Certificado y curso de Tiempos verbales de regalo</li></ul>
+<ul class="check"><li>Donky te corrige writings y speakings y resuelve tus dudas</li><li>Listening con voces naturales y vídeos de gramática</li><li>Certificado y curso de Tiempos verbales de regalo</li></ul>
 <a class="btn n" href="@/cursos-online/">Ver los cursos</a></article>
 </div></div></section>
+
+<section class="mintbg band dkhome"><div class="wrap grid2" style="align-items:center">
+<div class="dkpic"><picture><source srcset="@/assets/img/donky.webp" type="image/webp"><img src="@/assets/img/donky.png" alt="Donky, el burrito profe de inglés de Virtual English, con su gorra VE" width="440" height="440" loading="lazy"></picture></div>
+<div><span class="tag">Conoce a Donky</span><h2>Tu profe de inglés que nunca duerme</h2>
+<p class="muted" style="font-size:19px">Donky es el burrito de Virtual English, y es tan cabezota que no para hasta que lo entiendes. Está dentro de todos nuestros cursos, 24 horas al día.</p>
+<ul class="check"><li>Resuelve tus dudas al momento, con ejemplos</li><li>Corrige tus writings y speakings como en el examen</li><li>Conversa contigo y te habla con acento británico</li></ul>
+<div class="row"><button type="button" class="btn n" data-donky>🫏 Pruébalo gratis: 10 preguntas</button><a class="btn o" href="@/cursos-online/">Ver los cursos</a></div></div>
+</div></section>
 
 <section class="dark band"><div class="wrap">
 <h2>Tu camino de A1 a C2</h2><p class="muted">Toca un nivel para ver qué sabrás hacer y con qué curso llegas.</p>
@@ -400,15 +412,15 @@ course_ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'itemListEle
      'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online', 'courseWorkload': 'P12M'}}}
     for i, (n, d, p) in enumerate([('General English ' + g[0], g[1], '89') for g in GEN] + [(x[0], x[1], str(exprice(x[0]))) for x in EXC] + [(PRON[0], PRON[1], str(PRON[3]))])]}
 page('cursos-online/', 'Cursos de inglés online a tu ritmo, de A1 a C2 · Aptis y Cambridge | Virtual English',
-     'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First, C1 Advanced y C2 Proficiency. Corrector de writing con IA, 12 meses de acceso y certificado.',
+     'Cursos de inglés online con pago único desde 89 €: General English de A1 a C2, Aptis y Cambridge B2 First, C1 Advanced y C2 Proficiency. Donky corrige tus writings y speakings, 12 meses de acceso y certificado.',
      f'''
 <section class="band page-head"><div class="wrap">{crumbs(('', 'Cursos online'))}<span class="tag">A tu ritmo</span><h1>Cursos online de inglés</h1>
 <p class="muted">Unidades interactivas con la explicación en español de cada error, repasos y examen final. Pago único, sin suscripción, 12 meses de acceso y, de regalo, el curso de Tiempos verbales.</p>
 <div class="card mintbg" style="border:0;margin-top:12px"><b>🎯 Propósito 2027:</b> 20 € de descuento con el código <b>PROPOSITO2027</b> al pagar.</div>
 <p class="small muted" style="margin-top:14px">¿No sabes tu nivel? <a href="{TESTP}">Haz el test gratis</a>.</p></div></section>
-<section class="band"><div class="wrap"><h2>General English, de A1 a C2</h2><p class="muted">89 € por nivel · IVA incluido · 12 unidades, 4 repasos y examen final · corrector de writing con IA, speaking grabado, listening con voces naturales, 12 vídeos de gramática y certificado</p>
+<section class="band"><div class="wrap"><h2>General English, de A1 a C2</h2><p class="muted">89 € por nivel · IVA incluido · 12 unidades, 4 repasos y examen final · Donky corrige tus writings y speakings, listening con voces naturales, 12 vídeos de gramática y certificado</p>
 <div class="grid3">{course_cards()}</div></div></section>
-<section class="band" style="padding-top:0"><div class="wrap"><h2>Preparación de exámenes oficiales</h2><p class="muted">149 € por curso (C2 Proficiency 159 €) · IVA incluido · simulacro cronometrado, corrector de writing con IA, speaking grabado, listening con voces naturales y certificado</p>
+<section class="band" style="padding-top:0"><div class="wrap"><h2>Preparación de exámenes oficiales</h2><p class="muted">149 € por curso (C2 Proficiency 159 €) · IVA incluido · simulacro cronometrado, Donky corrige tus writings y speakings, listening con voces naturales y certificado</p>
 <div class="grid2">{exam_cards()}</div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><h2>Pronunciación</h2><p class="muted">{PRON[3]} € · IVA incluido · 12 unidades, 4 repasos, examen oral y certificado</p>
 <div class="grid2"><article class="card course" id="pronunciacion"><div class="top"><h3 style="margin:0">{e(PRON[0])}</h3><span class="pr">{PRON[3]} €</span></div>

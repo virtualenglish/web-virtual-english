@@ -75,3 +75,21 @@ dlg.querySelector('button').onclick=close;dlg.addEventListener('click',e=>{if(e.
 (function(){const q=document.getElementById('q2');if(!q)return;const s=q.querySelectorAll('.qs');if(s.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;let i=0,p=false;
 q.addEventListener('mouseenter',()=>p=true);q.addEventListener('mouseleave',()=>p=false);
 setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;const b=s[i];a.classList.remove('on');a.classList.add('out');setTimeout(()=>{a.classList.remove('out');b.classList.add('on')},430)},5000)})();
+
+/* Donky: chat de prueba (10 preguntas por visitante; el límite lo controla el servidor) */
+(function(){
+  var fab=document.getElementById('dkfab'),pn=document.getElementById('dkpanel');
+  var EXEC=document.documentElement.getAttribute('data-donky');
+  if(!fab||!pn||!EXEC)return;
+  var fr=pn.querySelector('iframe');
+  function uid(){var k='ve_donky_uid',u='';try{u=localStorage.getItem(k)||''}catch(e){}
+    if(!/^web[0-9a-z]{6,}$/.test(u)){u='web'+Math.random().toString(36).slice(2,10)+Date.now().toString(36);try{localStorage.setItem(k,u)}catch(e){}}return u}
+  function open(){if(!fr.src)fr.src=EXEC+'&uid='+encodeURIComponent(uid());pn.hidden=false;fab.style.display='none';fab.setAttribute('aria-expanded','true');try{localStorage.setItem('ve_donky_seen','1')}catch(e){}}
+  function close(){pn.hidden=true;fab.style.display='';fab.setAttribute('aria-expanded','false')}
+  fab.addEventListener('click',open);
+  pn.querySelector('.dkx').addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pn.hidden)close()});
+  [].forEach.call(document.querySelectorAll('[data-donky]'),function(b){if(b!==document.documentElement)b.addEventListener('click',function(e){e.preventDefault();open()})});
+  var seen='';try{seen=localStorage.getItem('ve_donky_seen')||''}catch(e){}
+  if(!seen){setTimeout(function(){fab.classList.add('tip');setTimeout(function(){fab.classList.remove('tip')},7000)},2500)}
+})();
