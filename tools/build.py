@@ -158,7 +158,8 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 <nav class="menu" id="menu" aria-label="Principal">{menu}<a class="mcta" href="{r}test-de-nivel/">Test de nivel gratis</a></nav>
 <a class="btn m cta sm" href="{r}test-de-nivel/">Test de nivel gratis</a>
 <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i></button>
-</div></header>'''
+</div></header>
+<a class="xmas" href="{r}regala-ingles/">🎁 Regala inglés esta Navidad →</a>'''
     dk = '' if path.startswith('test-de-nivel') else f'''<button type="button" class="dkfab" id="dkfab" aria-label="Pregúntale a Donky, tu profe de inglés" aria-controls="dkpanel" aria-expanded="false"><img src="{r}assets/img/donky-128.png" alt="" width="64" height="64"><span class="dktip">¿Una duda de inglés? <b>Pregúntale a Donky</b></span></button>
 <div class="dkpanel" id="dkpanel" role="dialog" aria-label="Chat con Donky" hidden><div class="dkbar"><span>Donky · 10 preguntas gratis</span><button type="button" class="dkx" aria-label="Cerrar chat">×</button></div><iframe title="Chat con Donky" allow="clipboard-write"></iframe></div>'''
     footer = '' if bare else f'''<footer class="band"><div class="wrap">
@@ -308,7 +309,6 @@ featured = [next(r for r in REVIEWS if r[0] == n) for n in FEATURED]
 page('', 'Virtual English · Academia de inglés online: clases, cursos y exámenes oficiales',
      'Academia de inglés 100 % online: clases en directo con profesor, cursos a tu ritmo de A1 a C2 y preparación de Cambridge, Aptis, IELTS, Trinity y PAU. 100 % de aprobados. Test de nivel gratis.',
      f'''
-<a class="xmas" href="@/regala-ingles/">🎁 Regala inglés esta Navidad →</a>
 <section class="hg dark band"><div class="wrap"><div>
 <span class="eyebrow">Academia de inglés online · A1 – C2</span>
 <h1>¿Para qué <span class="hl">necesitas el inglés</span>?</h1>
