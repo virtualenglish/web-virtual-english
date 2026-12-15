@@ -65,7 +65,7 @@ body.vc-on #section-0 ul.section{display:grid;grid-template-columns:repeat(auto-
 body.vc-on #section-0 ul.section>li.activity{margin:0!important}\
 body.vc-on #section-0 ul.section>li.modtype_label{grid-column:1/-1}\
 body.vc-on #section-0 li.activity .activity-item{border-radius:12px!important;height:100%}\
-body.vc-on #section-0 li.activity.vc-card .activity-icon{display:none}\
+body.vc-on #section-0 li.activity.vc-card .activity-icon,body.vc-on #section-0 li.activity.vc-card .activityiconcontainer{display:none!important}\
 li.activity .vc-fi{width:40px;height:40px;border-radius:11px;display:inline-grid;place-items:center;font-size:19px;flex:none;margin-right:10px;vertical-align:middle}\
 .vc-ue{background:#e3ecf7}.vc-vo{background:#fdeedd}.vc-rd{background:#e6f1e8}.vc-li{background:#efe7f7}.vc-wr,.vc-sp{background:#fdeedd}\
 li.activity .vc-fn{display:inline-block;vertical-align:middle;font-family:"League Spartan",system-ui,sans-serif;color:#1b263b;line-height:1.2}\
