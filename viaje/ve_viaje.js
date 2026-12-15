@@ -93,7 +93,7 @@ function mission(box,D){box.innerHTML='<div class="ms"><img src="'+DK+'" alt="">
 /* 2 · Listening: elige lo que has oído */
 function game(box,D){
  var KEY='vv_g_'+(UID||'x')+'_'+CM;
- var base=(D.items||[]).map(function(it){return it;});
+ var base=(D.items||[]).map(function(it){if(!D.tx)return it;var ix=shuffle(it.o.map(function(_,j){return j;}));return {a:it.a,q:it.q,t:it.t,o:ix.map(function(j){return it.o[j];}),k:ix.indexOf(it.k)};});
  if(D.pairs)base=D.pairs.map(function(p){var s=Math.random()<.5?0:1;return{a:s?p[5]:p[2],o:[p[0],p[3]],ip:[p[1],p[4]],au:[p[2],p[5]],k:s};});
  var S={q:shuffle(base),i:0,ok:0,first:[],wrong:[],ans:null,retry:false};
  function draw(){
