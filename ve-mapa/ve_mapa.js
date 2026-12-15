@@ -98,10 +98,10 @@ var CSS='\
 .vm-ic{width:40px;height:40px;flex:none;border-radius:11px;display:grid;place-items:center;color:#fff;font-size:19px}\
 .vm-unl{display:flex;align-items:center;gap:12px;background:#fff3e8;border:1.5px solid #f3c79f;border-radius:14px;padding:10px 14px;margin-top:12px;font-weight:700}\
 .vm-unl span{flex:1}\
-.vm-tools{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:14px 0 4px}\
-.vm-tool{background:var(--mint2);border-radius:14px;padding:10px 8px;text-align:center;font-weight:700;font-size:14px;color:var(--navy)!important;cursor:pointer;border:0;font-family:inherit;transition:transform .15s}\
-.vm-tool:hover{transform:translateY(-2px);background:#d9ebdc}.vm-tool i{display:block;font-style:normal;font-size:24px;margin-bottom:3px;line-height:28px}\
-.vm-tool i img{width:28px;height:28px;border-radius:50%;vertical-align:top}.vm-tool.off{opacity:.45}\
+.vm-tools{display:flex;justify-content:space-between;gap:6px;margin:16px 4px 2px;padding:10px 6px;border-bottom:1px solid var(--line,#e2e9e4)}\
+.vm-tool{background:none;border-radius:12px;padding:4px 2px;flex:1;text-align:center;font-weight:600;font-size:13px;color:var(--navy)!important;cursor:pointer;border:0;font-family:inherit;transition:transform .15s}\
+.vm-tool:hover{transform:translateY(-2px)}.vm-tool i{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 4px;border-radius:50%;background:var(--mint2);font-style:normal;font-size:21px}\
+.vm-tool i img{width:44px;height:44px;border-radius:50%;vertical-align:top}.vm-tool.off{opacity:.45}\
 .vm-hd{display:flex;align-items:baseline;justify-content:space-between;margin:22px 2px 6px;gap:12px;flex-wrap:wrap}\
 .vm-hd h4{margin:0;font-size:21px;font-weight:800}\
 .vm-flt{display:flex;gap:6px}.vm-flt button{border:0;border-radius:99px;padding:5px 12px;font-size:14px;background:#eef2f0;font-weight:700;color:var(--mut);cursor:pointer;font-family:inherit}\
@@ -137,6 +137,8 @@ var CSS='\
 .vm-ok{display:inline-block;background:var(--mint2);color:var(--s1);border-radius:99px;padding:2px 9px;font-size:13px;font-weight:800}\
 .vm-fin{grid-column:span 4;display:flex;align-items:center;gap:18px;background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff!important;border-radius:16px;padding:16px 20px}\
 .vm-fin .tr{font-size:44px}.vm-fin b{font-size:20px}.vm-fin small{display:block;color:#b9c6d6;font-size:14px}.vm-fin .sp{flex:1}\
+.vm-meta{margin-top:12px;color:#b9c6d6;font-size:14.5px}.vm-next2{margin-top:6px;color:#cfd9e6;font-size:15.5px}.vm-next2 b{color:#fff}.vm-hero .go .vm-btn{padding:15px 26px;font-size:18px}\
+body.vm-unit li.activity [data-action=toggle-manual-completion]{background:transparent!important;border:1.5px solid #cfd6dd!important;color:#5b6678!important;border-radius:99px!important;font:600 13px "League Spartan",system-ui,sans-serif!important;padding:4px 12px!important;box-shadow:none!important}body.vm-unit li.activity [data-action=toggle-manual-completion][data-toggletype="manual:undo"]{background:#e6f1e8!important;border-color:#e6f1e8!important;color:#2f8a5f!important}\
 .vm-leg{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 0;font-size:14px;color:var(--mut)}\
 .vm-leg b{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px}\
 .vm-list{display:block;margin:14px auto 0;background:none;border:0;color:var(--mut);font-size:14px;text-decoration:underline;cursor:pointer;font-family:inherit}\
@@ -189,9 +191,9 @@ li.activity.vm-a .activityiconcontainer img,li.activity.vm-p .activityiconcontai
 .vm-rt{position:fixed;inset:0;z-index:10000;background:rgba(27,38,59,.6);display:grid;place-items:center;padding:20px}\
 .vm-rt>div{background:#fff;border-radius:20px;max-width:760px;width:100%;max-height:85vh;overflow:auto;padding:22px;position:relative}\
 @media (prefers-reduced-motion:reduce){.vm-u,.vm-tool{transition:none}.vm-mod,.vm-cel{animation:none}.vm-cf{display:none}}\
-@media (max-width:900px){.vm-map{grid-template-columns:repeat(2,minmax(0,1fr))}.vm-cur,.vm-fin,.vm-rev.w{grid-column:span 2}.vm-tools{grid-template-columns:repeat(3,minmax(0,1fr))}.vm-hero{grid-template-columns:auto minmax(0,1fr)}.vm-hero .go{grid-column:1/-1}.vm-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}\
+@media (max-width:900px){.vm-map{grid-template-columns:repeat(2,minmax(0,1fr))}.vm-cur,.vm-fin,.vm-rev.w{grid-column:span 2}.vm-hero{grid-template-columns:auto minmax(0,1fr)}.vm-hero .go{grid-column:1/-1}.vm-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}\
 @media (max-width:600px){.vm-hero{padding:16px;gap:14px}.vm-ring{width:72px;height:72px}.vm-ring b{width:56px;height:56px;font-size:19px}.vm-hero h3{font-size:19px}.vm-hero .go .vm-btn{width:100%;justify-content:center}\
-.vm-tools{display:flex;overflow-x:auto;gap:8px;scroll-snap-type:x mandatory}.vm-tool{flex:0 0 84px;font-size:12.5px;scroll-snap-align:start}\
+.vm-tools{overflow-x:auto;justify-content:flex-start;scroll-snap-type:x mandatory}.vm-tool{flex:0 0 72px;scroll-snap-align:start}.vm-leg{display:none}\
 .vm-map{grid-template-columns:minmax(0,1fr);gap:8px}.vm-cur,.vm-fin,.vm-rev.w{grid-column:auto}\
 .vm-u,.vm-cur{flex-direction:row;align-items:center}.vm-u .im,.vm-cur .im{width:78px;height:62px;min-height:0;aspect-ratio:auto;border-radius:10px;margin:8px 0 8px 8px}\
 .vm-u .b{flex:1;padding:8px 10px}.vm-u .t{font-size:15.5px;margin-bottom:5px}.vm-st,.vm-sc{position:static;display:inline-block;margin-right:8px;font-size:12px;padding:2px 8px}.vm-u .tags{display:flex;order:3;padding-right:8px;flex-direction:column;gap:4px}\
@@ -218,9 +220,9 @@ function renderMap(cid,md,subs){
   var msg=pct===0?'¡Empecemos'+(nm?', '+nm:'')+'!':pct<100?'¡Vas genial'+(nm?', '+nm:'')+'!':'¡Curso completado'+(nm?', '+nm:'')+'! 🏆';
   var where=cur?(cur.type==='u'?' Estás en la Unit '+cur.num+' de '+units.length:(cur.type==='r'?' Toca el Repaso '+cur.num:' Toca el examen final')):'';
   var h='<div class="vm-hero"><div class="vm-ring" style="background:conic-gradient(#b4d4b9 0 '+pct+'%,rgba(255,255,255,.15) 0)"><b>'+pct+'%<small>del curso</small></b></div><div style="min-width:0"><h3>'+esc(msg)+esc(where)+'</h3>';
-  if(nx){var f=friendly(nx.c,subs);var si=ORDER.indexOf(nx.step)+1;h+='<a class="vm-next" href="'+esc(nx.c.url)+'"><span class="vm-ic" style="background:'+STEP[nx.step].c+'">'+f.e+'</span><div style="min-width:0"><small>Siguiente actividad · paso '+si+' de 4 · '+STEP[nx.step].n+'</small><b>'+esc(f.t)+(f.s?' · '+esc(f.s):'')+'</b>'+(f.m?' <span style="color:#b9c6d6">· '+f.m+' min</span>':'')+'</div></a>';}
+  if(nx){var f=friendly(nx.c,subs);h+='<div class="vm-next2">Te toca: <b>'+esc(f.t)+(f.s?' · '+esc(f.s):'')+'</b></div>';}
   var sk=streak();
-  h+='<div class="vm-chips">'+(sk!==null?'<span class="vm-chip" id="vm-sk">🔥 Racha de '+sk+' '+(sk===1?'día':'días')+'</span>':'<span class="vm-chip" id="vm-sk" style="display:none"></span>')+'<span class="vm-chip">✅ '+md.done+' de '+md.total+' actividades</span><span class="vm-chip">📘 '+udone+' de '+units.length+' unidades</span></div></div>';
+  h+='<div class="vm-meta"><span id="vm-sk">'+(sk!==null?'🔥 '+sk+' '+(sk===1?'día':'días')+' · ':'')+'</span>'+md.done+' de '+md.total+' actividades · '+udone+' de '+units.length+' unidades</div></div>';
   h+='<div class="go">'+(nx?'<a class="vm-btn" href="'+esc(nx.c.url)+'">Continuar ▶</a>':'')+'</div></div>';
   var buy=document.querySelector('#section-0 a[href*="buy.stripe.com"]');
   if(buy&&buy.offsetParent!==null)h+='<div class="vm-unl">🔓<span>Estás en la prueba gratis: tienes abierta la Unit 1. Desbloquea el curso completo, con todas las unidades, el examen final y el certificado.</span><a class="vm-btn dk sm" href="'+esc(buy.href)+'" target="_blank" rel="noopener">Desbloquear →</a></div>';
@@ -237,7 +239,7 @@ function renderMap(cid,md,subs){
     '<a class="vm-tool" href="'+M.cfg.wwwroot+'/blocks/xp/index.php/ladder/'+cid+'"><i>🏆</i>Ranking</a>'+
     (cert?(cert.l||!cert.c.url?'<span class="vm-tool off" title="Al aprobar el examen final"><i>🎓</i>Certificado 🔒</span>':'<a class="vm-tool" href="'+esc(cert.c.url)+'"><i>🎓</i>Certificado</a>'):'')+
   '</div>';
-  h+='<div class="vm-hd"><h4>Tu camino · General English '+esc(lv)+'</h4><div class="vm-flt"><button class="on" data-f="all">Todo</button><button data-f="pend">Pendiente</button><button data-f="done">Hecho</button></div></div>';
+  h+='<div class="vm-hd"><h4>Tu camino · General English '+esc(lv)+'</h4></div>';
   /* bloques */
   var blocks=[],b=[];
   md.secs.forEach(function(s){if(s.type==='f')return;b.push(s);if(s.type==='r'){blocks.push(b);b=[];}});
@@ -262,7 +264,7 @@ function renderMap(cid,md,subs){
   var a=anchor();if(!a)return;a.parentNode.insertBefore(box,a);
   document.body.classList.add('vm-on');
   bind(box,cid,md);
-  setTimeout(function(){var sk=streak(),el=document.getElementById('vm-sk');if(el&&sk!==null){el.style.display='';el.textContent='🔥 Racha de '+sk+' '+(sk===1?'día':'días');}},2500);
+  setTimeout(function(){var sk=streak(),el=document.getElementById('vm-sk');if(el&&sk!==null){el.textContent='🔥 '+sk+' '+(sk===1?'día':'días')+' · ';}},2500);
 }
 function card(cid,s,isCur,subs,md){
   var st=s.complete?'done':'pend',u=secUrl(cid,s.num?s.s.number:s.s.number);
