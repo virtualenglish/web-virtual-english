@@ -57,6 +57,7 @@ var CSS='\
 .vc-strip .vc-sb{margin-left:auto;background:var(--navy);color:#fff!important;border-radius:9px;padding:7px 14px;font-weight:800;font-size:14px;white-space:nowrap}\
 .vc-strip.gift .vc-sb{background:#fff;color:var(--navy)!important;border:1.5px solid var(--navy)}\
 #vc-reco-slot .ve-reco>div{margin:12px 0 0!important}\
+.vc-top{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:12px;align-items:stretch}.vc-top .vc-hero{grid-template-columns:auto minmax(0,1fr);gap:16px;padding:18px 20px}.vc-top .vc-hero h3{font-size:20px}.vc-top .vc-ring{width:72px;height:72px}.vc-top .vc-ring b{width:58px;height:58px;font-size:19px}.vc-top .vc-go{grid-column:2;justify-items:start;margin-top:-4px}.vc-top .vc-btn{padding:9px 18px;font-size:15.5px}.vc-top .vc-m{margin-top:6px}.vc-meetc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;background:#fff;border:2px solid #00ac47;border-radius:18px;padding:16px}.vc-meetc i{width:46px;height:40px;background:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2048%2040%27%3E%3Cpath%20d%3D%27M10%206h20a4%204%200%200%201%204%204v10H2V14z%27%20fill%3D%27%2300ac47%27%2F%3E%3Cpath%20d%3D%27M2%2014l8-8v14H2z%27%20fill%3D%27%23ea4335%27%2F%3E%3Cpath%20d%3D%27M2%2020h32v10a4%204%200%200%201-4%204H6a4%204%200%200%201-4-4z%27%20fill%3D%27%230066da%27%2F%3E%3Cpath%20d%3D%27M2%2020h8v14H6a4%204%200%200%201-4-4z%27%20fill%3D%27%232684fc%27%2F%3E%3Cpath%20d%3D%27M34%2015l10-7.5c1.3-1%203%200%203%201.6v21.8c0%201.6-1.7%202.6-3%201.6L34%2025z%27%20fill%3D%27%2300832d%27%2F%3E%3C%2Fsvg%3E\") center/contain no-repeat}.vc-meetc b{color:var(--navy);font-size:17px;font-weight:800;line-height:1.2}.vc-meetc a{background:#00ac47;color:#fff!important;border-radius:999px;padding:9px 20px;font-weight:800;font-size:15.5px;white-space:nowrap;text-decoration:none}@media (max-width:760px){.vc-top{grid-template-columns:1fr}.vc-meetc{flex-direction:row;flex-wrap:wrap;padding:12px 14px}}\
 .vc-tools{display:flex;gap:6px;margin:14px 4px 0;padding:6px 6px 12px;border-bottom:1px solid var(--line)}\
 .vc-tool{width:104px;text-align:center;font-size:13px;font-weight:600;color:var(--navy)!important;background:none;border:0;cursor:pointer;font-family:inherit;padding:0}\
 .vc-tool i{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 4px;border-radius:50%;background:var(--mint2);font-style:normal;font-size:21px}.vc-tool i img{width:44px;height:44px;border-radius:50%}\
@@ -94,11 +95,12 @@ function render(cid,st){
   var nx=trk.filter(function(c){return !(+c.completionstate===1||+c.completionstate===2)&&c.accessvisible!==false&&c.url;})[0]||null;
   var nm=firstName(),sk=streak(),tot=trk.length,dn=done.length;
   var nf=nx?(friendly(nx)||{t:nx.name}):null;
-  var h='<div class="vc-hero"><div class="vc-ring" style="background:conic-gradient(#b4d4b9 0 '+(tot?Math.round(dn*100/tot):0)+'%,rgba(255,255,255,.15) 0)"><b>'+dn+'/'+tot+'<small>hechos</small></b></div>';
+  var h=(meet?'<div class="vc-top">':'')+'<div class="vc-hero"><div class="vc-ring" style="background:conic-gradient(#b4d4b9 0 '+(tot?Math.round(dn*100/tot):0)+'%,rgba(255,255,255,.15) 0)"><b>'+dn+'/'+tot+'<small>hechos</small></b></div>';
   h+='<div style="min-width:0"><h3>'+(nm?'¡Hola, '+esc(nm)+'! ':'')+'Tu práctica de estas 2 semanas</h3>';
   h+=nf?'<div class="vc-t">Te toca: <b>'+esc(nf.t)+'</b></div>':(tot?'<div class="vc-t"><b>¡Lo tienes todo hecho! 🎉</b></div>':'');
   h+='<div class="vc-m">'+(sk!==null?'🔥 '+sk+' '+(sk===1?'día':'días')+' · ':'')+'Ejercicios nuevos cada 2 semanas</div></div>';
   h+='<div class="vc-go">'+(nx?'<a class="vc-btn" href="'+esc(nx.url)+'">Continuar ▶</a>':'')+'</div></div>';
+  if(meet)h+='<div class="vc-meetc"><i></i><b>Tu clase en directo</b><a href="'+esc(meet.url)+'">🎥 Entrar a clase</a></div></div>';
   /* avisos: desbloquear y regalar (solo los que Moodle muestra a este alumno) */
   [].slice.call(ul.querySelectorAll(':scope>li.modtype_label')).forEach(function(l){
     var txt=l.textContent||'',a;
@@ -126,8 +128,7 @@ function render(cid,st){
   [].slice.call(ul.querySelectorAll(':scope>li.modtype_label .ve-reco')).forEach(function(r){var li=r.closest('li.modtype_label');slot.appendChild(r);if(li)li.classList.add('vc-hide');});
   box.addEventListener('click',function(e){var t=e.target.closest('[data-vc=donky]');if(t){e.preventDefault();var f=document.getElementById('ve-dk-fab');if(f)f.click();}});
   /* tarjetas */
-  /* enlace de clase (Meet): tarjeta verde de siempre, justo debajo del recuadro azul */
-  if(meet){var ml=document.getElementById('module-'+meet.id);if(ml){var mu=document.createElement('ul');mu.className='section vc-meet';mu.style.cssText='list-style:none;padding:0;margin:12px 0 0;display:block';ml.classList.remove('vc-hide');mu.appendChild(ml);box.querySelector('.vc-hero').after(mu);}}
+  if(meet){var ml=document.getElementById('module-'+meet.id);if(ml)ml.classList.add('vc-hide');}
   tools.forEach(function(c){var el=document.getElementById('module-'+c.id);if(el)el.classList.add('vc-hide');});
   acts.forEach(function(c){
     var el=document.getElementById('module-'+c.id);if(!el)return;var f=friendly(c),a=el.querySelector('.activityname a, a.aalink');
