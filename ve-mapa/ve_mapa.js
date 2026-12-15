@@ -140,7 +140,7 @@ var CSS='\
 .vm-leg{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 0;font-size:14px;color:var(--mut)}\
 .vm-leg b{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px}\
 .vm-list{display:block;margin:14px auto 0;background:none;border:0;color:var(--mut);font-size:14px;text-decoration:underline;cursor:pointer;font-family:inherit}\
-body.vm-on .course-content>ul.topics,body.vm-on .course-content>.topics{display:none}\
+body.vm-on .course-content ul.topics{display:none!important}\
 body.vm-on .ve-pg,body.vm-unit .ve-pg{display:none!important}\
 body.vm-unit li#section-0{display:none!important}\
 body.vm-unit li.section>.course-section-header{display:none!important}body.vm-unit li.section>.collapse{display:block!important}\

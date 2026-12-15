@@ -99,7 +99,7 @@ button.vx-chip{cursor:pointer;text-decoration:underline dotted}\
 .vx-date{display:none;align-items:center;gap:8px;margin-top:10px;background:#fff;color:var(--navy);border-radius:12px;padding:8px 10px;flex-wrap:wrap}\
 .vx-date.on{display:flex}.vx-date input{font-size:16px;border:1px solid var(--line);border-radius:8px;padding:5px 8px;font-family:inherit}\
 .vx-hr{display:grid;gap:8px;justify-items:end}.vx-hr .sub{font-size:13px;color:#b9c6d6;text-align:right}\
-.vx-tools{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:14px 0 4px}\
+.vx-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px;margin:14px 0 4px}\
 .vx-tool{background:var(--mint2);border-radius:14px;padding:10px 8px;text-align:center;font-weight:700;font-size:14px;color:var(--navy)!important;cursor:pointer;border:0;font-family:inherit;transition:transform .15s}\
 .vx-tool:hover{transform:translateY(-2px);background:#d9ebdc}.vx-tool i{display:block;font-style:normal;font-size:24px;line-height:28px;margin-bottom:3px}\
 .vx-tool i img{width:28px;height:28px;border-radius:50%;vertical-align:top}.vx-tool.off{opacity:.45;cursor:default}\
@@ -130,7 +130,7 @@ table.vx-mx{border-collapse:separate;border-spacing:5px;width:100%;margin:0}\
 .vx-pp a:hover{background:rgba(255,255,255,.16)}.vx-pp .ok{color:var(--mint)}\
 .vx-cert{border:1.5px dashed #e2c46a;background:linear-gradient(160deg,#fff9e6,#fff);border-radius:16px;padding:16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--navy)!important}\
 .vx-cert i{font-style:normal;font-size:44px}.vx-cert small{color:var(--mut)}\
-body.vx-on .course-content>ul.topics,body.vx-on .course-content>.topics{display:none}\
+body.vx-on .course-content ul.topics{display:none!important}\
 body.vx-on .ve-pg,body.vx-sec .ve-pg{display:none!important}\
 body.vx-sec li#section-0{display:none!important}\
 body.vx-sec li.section>.course-section-header{display:none!important}body.vx-sec li.section>.collapse{display:block!important}\
@@ -155,6 +155,7 @@ li.activity.vx-nx .activity-item{outline:2.5px solid #1b263b;outline-offset:-2px
 ';
 function injectCSS(){if(document.getElementById('vx-css'))return;var s=document.createElement('style');s.id='vx-css';s.textContent=CSS;document.head.appendChild(s);}
 function anchor(){return document.querySelector('#region-main .course-content')||document.querySelector('#region-main [role="main"]');}
+function cap(t){return t.charAt(0)+t.slice(1).toLowerCase().replace(/english/,'English').replace(/donky/,'Donky');}
 function secUrl(cid,n){return M.cfg.wwwroot+'/course/view.php?id='+cid+'&section='+n;}
 function streak(){var p=document.getElementById('ve-ra-pill');var m=p&&(p.getAttribute('title')||'').match(/(\d+)/);return m?+m[1]:null;}
 function firstName(){var a=document.querySelector('.logininfo a[href*="/user/profile.php"]');return a?a.textContent.trim().split(/\s+/)[0]:'';}
@@ -169,7 +170,7 @@ function renderMap(cid,md){
   var pend=md.total-md.done,sub='';
   if(dd!==null&&dd>0&&pend>0){var pd=Math.ceil(pend/dd);sub='Con '+pd+' '+(pd===1?'actividad':'actividades')+' al día llegas a todo';}
   var h='<div class="vx-hero"><div class="vx-ring" style="background:conic-gradient(#b4d4b9 0 '+pct+'%,rgba(255,255,255,.15) 0)"><b>'+pct+'%<small>preparado</small></b></div><div style="min-width:0"><h3>'+esc(title)+'</h3>';
-  if(nx){var f=friendly(ex,nx.c,nx.sec)||{t:nx.c.name,s:''};h+='<a class="vx-next" href="'+esc(nx.c.url)+'"><span class="vx-ic">'+(SK[nx.sec.kind==='v'||nx.sec.kind==='gr'?'g':nx.sec.kind]?'▶':'▶')+'</span><div style="min-width:0"><small>Siguiente · '+esc(nx.sec.s.title.charAt(0)+nx.sec.s.title.slice(1).toLowerCase())+'</small><b>'+esc(f.t)+'</b>'+(f.s?' <span style="color:#b9c6d6">· '+esc(f.s)+'</span>':'')+'</div></a>';}
+  if(nx){var f=friendly(ex,nx.c,nx.sec)||{t:nx.c.name,s:''};h+='<a class="vx-next" href="'+esc(nx.c.url)+'"><span class="vx-ic">'+(SK[nx.sec.kind==='v'||nx.sec.kind==='gr'?'g':nx.sec.kind]?'▶':'▶')+'</span><div style="min-width:0"><small>Siguiente · '+esc(cap(nx.sec.s.title))+'</small><b>'+esc(f.t)+'</b>'+(f.s?' <span style="color:#b9c6d6">· '+esc(f.s)+'</span>':'')+'</div></a>';}
   var sk=streak();
   h+='<div class="vx-chips">'+(sk!==null?'<span class="vx-chip">🔥 Racha de '+sk+' '+(sk===1?'día':'días')+'</span>':'')+'<span class="vx-chip">✅ '+md.done+' de '+md.total+' actividades</span><button class="vx-chip" data-vx="fecha">📅 '+(fecha?'Examen: '+fmtDate(fecha)+' · cambiar':'¿Cuándo es tu examen? Ponlo aquí')+'</button></div>';
   h+='<div class="vx-date" id="vx-date"><b>Fecha de tu examen:</b><input type="date" id="vx-fi" value="'+esc(fecha||'')+'"><button class="vx-btn dk sm" data-vx="guardar">Guardar</button>'+(fecha?'<button class="vx-btn sm" data-vx="borrar">Quitar</button>':'')+'</div></div>';
@@ -222,8 +223,8 @@ function renderMap(cid,md){
         if(!its.length){h+='<td></td>';return;}
         var tr=its.filter(function(i){return i.tr;}),dn=tr.filter(function(i){return i.d;}).length,lk=its.every(function(i){return i.l;});
         var isN=md.next&&its.indexOf(md.next)>=0;
-        var cls=lk?'l':(tr.length&&dn===tr.length?'d':(isN?'n':(dn?'h':'')));
-        var txt=lk?'🔒':(cls==='d'?'✓':(isN?'▶':(dn?dn+'/'+tr.length:'')));
+        var cls=(tr.length&&dn===tr.length)?'d':(lk?'l':(isN?'n':(dn?'h':'')));
+        var txt=cls==='d'?'✓':(lk?'🔒':(isN?'▶':(dn?dn+'/'+tr.length:'')));
         var url=its.length===1&&its[0].c.url&&!lk?its[0].c.url:secUrl(cid,sec.s.number);
         h+='<td class="'+cls+'"><a href="'+esc(url)+'" title="Test '+r+' · '+esc(c.label)+'">'+txt+'</a></td>';
       });
@@ -240,7 +241,7 @@ function renderMap(cid,md){
     Object.keys(sims).sort().forEach(function(n){
       var ps=sims[n],ks=Object.keys(ps).sort(),dn=ks.filter(function(k){return ps[k].i.d;}).length;
       h+='<div class="vx-sim"><h5>Simulacro '+n+'</h5><small>'+dn+' de '+ks.length+' partes hechas</small><div class="vx-pp">'+ks.map(function(k){var p=ps[k],t=p.t.charAt(0)+p.t.slice(1).toLowerCase().replace('donky','Donky');var ok=p.i.d;var url=p.i.l||!p.i.c.url?'#':p.i.c.url;
-        return '<a href="'+esc(url)+'"><span>'+esc(t)+'</span><span class="'+(ok?'ok':'')+'">'+(p.i.l?'🔒':(ok?'✓':'▶'))+'</span></a>';}).join('')+'</div></div>';
+        return '<a href="'+esc(url)+'"><span>'+esc(t)+'</span><span class="'+(ok?'ok':'')+'">'+(ok?'✓':(p.i.l?'🔒':'▶'))+'</span></a>';}).join('')+'</div></div>';
     });
     if(cert)h+='<a class="vx-cert" href="'+esc(cert.l||!cert.c.url?secUrl(cid,simSec.s.number):cert.c.url)+'"><i>🎓</i><b>Certificado Virtual English</b><small>'+(cert.l||!cert.c.url?'Se desbloquea al completar el Simulacro 1':'¡Ya puedes descargarlo!')+'</small></a>';
     h+='</div>';
