@@ -98,7 +98,7 @@ function render(cid,st){
   h+='<div style="min-width:0"><h3>'+(nm?'¡Hola, '+esc(nm)+'! ':'')+'Tu práctica de estas 2 semanas</h3>';
   h+=nf?'<div class="vc-t">Te toca: <b>'+esc(nf.t)+'</b></div>':(tot?'<div class="vc-t"><b>¡Lo tienes todo hecho! 🎉</b></div>':'');
   h+='<div class="vc-m">'+(sk!==null?'🔥 '+sk+' '+(sk===1?'día':'días')+' · ':'')+'Ejercicios nuevos cada 2 semanas</div></div>';
-  h+='<div class="vc-go">'+(meet?'<a class="vc-btn meet" href="'+esc(meet.url)+'">🎥 Entrar a la clase</a>':'')+(nx?'<a class="vc-btn'+(meet?' sec':'')+'" href="'+esc(nx.url)+'">Continuar ▶</a>':'')+'</div></div>';
+  h+='<div class="vc-go">'+(nx?'<a class="vc-btn" href="'+esc(nx.url)+'">Continuar ▶</a>':'')+'</div></div>';
   /* avisos: desbloquear y regalar (solo los que Moodle muestra a este alumno) */
   [].slice.call(ul.querySelectorAll(':scope>li.modtype_label')).forEach(function(l){
     var txt=l.textContent||'',a;
@@ -126,7 +126,8 @@ function render(cid,st){
   [].slice.call(ul.querySelectorAll(':scope>li.modtype_label .ve-reco')).forEach(function(r){var li=r.closest('li.modtype_label');slot.appendChild(r);if(li)li.classList.add('vc-hide');});
   box.addEventListener('click',function(e){var t=e.target.closest('[data-vc=donky]');if(t){e.preventDefault();var f=document.getElementById('ve-dk-fab');if(f)f.click();}});
   /* tarjetas */
-  if(meet){var ml=document.getElementById('module-'+meet.id);if(ml)ml.classList.add('vc-hide');}
+  /* enlace de clase (Meet): tarjeta verde de siempre, justo debajo del recuadro azul */
+  if(meet){var ml=document.getElementById('module-'+meet.id);if(ml){var mu=document.createElement('ul');mu.className='section vc-meet';mu.style.cssText='list-style:none;padding:0;margin:12px 0 0;display:block';ml.classList.remove('vc-hide');mu.appendChild(ml);box.querySelector('.vc-hero').after(mu);}}
   tools.forEach(function(c){var el=document.getElementById('module-'+c.id);if(el)el.classList.add('vc-hide');});
   acts.forEach(function(c){
     var el=document.getElementById('module-'+c.id);if(!el)return;var f=friendly(c),a=el.querySelector('.activityname a, a.aalink');
