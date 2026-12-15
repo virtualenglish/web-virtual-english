@@ -48,8 +48,9 @@ var CM=(document.body.className.match(/cmid-(\d+)/)||[])[1]||'';var CID=(documen
 var NAME=((document.querySelector('.usermenu .usertext, .userbutton .usertext')||{}).textContent||'').trim();
 function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
 var AU=new Audio();AU.preload='auto';
-function play(url,btn,rate){try{AU.pause();AU.src=url;AU.playbackRate=rate||1;[].forEach.call(document.querySelectorAll('.vp .on'),function(x){x.classList.remove('on');});
+function play(url,btn,rate){try{AU.pause();AU.src=au(url);AU.playbackRate=rate||1;[].forEach.call(document.querySelectorAll('.vp .on'),function(x){x.classList.remove('on');});
  if(btn){btn.classList.add('on');AU.onended=function(){btn.classList.remove('on');};}AU.play().catch(function(){});}catch(e){}}
+var AB='';function au(x){return /\//.test(x)?x:AB+x+'.mp3';}
 function head(title,sub,pg){return '<div class="hd"><img src="'+DK+'" alt=""><div><b>'+esc(title)+'</b><small>'+esc(sub)+'</small></div>'+(pg?'<div class="pg">'+esc(pg)+'</div>':'')+'</div>';}
 function api(o){o.uid=UID;o.name=NAME;o.course=CID;return fetch(EXEC,{method:'POST',body:JSON.stringify(o)}).then(function(r){return r.json();});}
 
@@ -188,7 +189,7 @@ function map(box,D){
 function go(){
  var boxes=document.querySelectorAll('div.ve-pron');if(!boxes.length)return;css();
  [].forEach.call(boxes,function(b){if(b.dataset.vpOn)return;b.dataset.vpOn=1;var s=b.querySelector('script.ve-pron-data'),D;try{D=JSON.parse(s.textContent);}catch(e){return;}
-  var w=document.createElement('div');w.className='vp';b.parentNode.insertBefore(w,b);b.style.display='none';
+  if(D.ab)AB=D.ab;var w=document.createElement('div');w.className='vp';b.parentNode.insertBefore(w,b);b.style.display='none';
   if(D.kind==='sound')sound(w,D);else if(D.kind==='game')game(w,D);else if(D.kind==='repeat')repeat(w,D);else if(D.kind==='map')map(w,D);});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
