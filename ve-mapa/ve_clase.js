@@ -94,6 +94,7 @@ function grpOf(c){var f=friendly(c),n=(c.name||'').toUpperCase();
   if(/WRIT/.test(n)||(f&&/Writing/.test(f.t)))return 'wr';
   if(!f)return /LISTEN/.test(n)?'li':(/READ/.test(n)?'rd':(/GRAM|VOC|USE OF ENGLISH/.test(n)?'gv':'ot'));
   return {ue:'gv',vo:'gv',rd:'rd',li:'li'}[f.k]||'ot';}
+function pk(c){var n=(c.name||'').toUpperCase(),m=n.match(/PART (\d)/);var b=/LISTEN/.test(n)?50:(/READING/.test(n)&&!/USE OF/.test(n)?10:0);return b+(m?+m[1]:9)+(/DONKY/.test(n)?0.5:0);}
 function isDone(c){return +c.completionstate===1||+c.completionstate===2;}
 function groupCards(ul,acts,box){
   var by={};acts.forEach(function(c){var el=document.getElementById('module-'+c.id);if(!el||el.classList.contains('vc-hide'))return;var g=grpOf(c);(by[g]=by[g]||[]).push([c,el]);});
@@ -105,7 +106,7 @@ function groupCards(ul,acts,box){
   used.forEach(function(g){var it=by[g[0]],tr=it.filter(function(x){return 'completionstate' in x[0];}),dn=tr.filter(function(x){return isDone(x[0]);}).length;
     var hd=document.createElement('li');hd.className='vc-gh';
     hd.innerHTML='<i style="background:'+g[3]+'">'+g[1]+'</i><b>'+esc(g[2])+'</b>'+(tr.length?'<span class="'+(dn===tr.length?'ok':'')+'">'+(dn===tr.length?'✓ Hecho':dn+' de '+tr.length)+'</span>':'');
-    ul.appendChild(hd);it.forEach(function(x){ul.appendChild(x[1]);});});
+    ul.appendChild(hd);it.sort(function(a,b){return pk(a[0])-pk(b[0]);});it.forEach(function(x){ul.appendChild(x[1]);});});
   document.body.classList.add('vc-grp');
 }
 function render(cid,st){
