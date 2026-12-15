@@ -3,8 +3,11 @@
 'use strict';
 var CFG=window.VE_MAPA||{};
 var BASE=(function(){var s=document.currentScript&&document.currentScript.src;return s?s.replace(/[^\/]*$/,''):'';})();
-var LV={93:'A1',95:'A2',96:'B1',97:'B2',98:'C1',99:'C2',108:'Pronunciación',109:'Pronunciación avanzada'};
-var STEPD108={a:'el sonido explicado',p:'entrena el oído',k:'graba tu voz y Donky te corrige'};
+var LV={93:'A1',95:'A2',96:'B1',97:'B2',98:'C1',99:'C2',108:'Pronunciación',109:'Pronunciación avanzada',110:'Inglés para viajar'};
+var STEPD108_={a:'el sonido explicado',p:'entrena el oído',k:'graba tu voz y Donky te corrige'};
+var STEPDX={108:STEPD108_,109:STEPD108_,110:{a:'frases clave del viaje',p:'entiende lo que te dicen',k:'role-play, dictado y repite con Donky'}};
+var CURMD=null;
+function revRng(s){var secs=CURMD?CURMD.secs:[],us=[],seen=[];for(var i=0;i<secs.length;i++){var x=secs[i];if(x===s)break;if(x.type==='r')us=[];else if(x.type==='u')us.push(x.num);}return us.length?us[0]+'-'+us[us.length-1]:((s.num-1)*3+1)+'-'+(s.num*3);}
 var STEP={a:{n:'Aprende',d:'vocabulario y gramática',c:'#2f8a5f',e:'📘'},p:{n:'Practica',d:'reading, listening y frases útiles',c:'#3a6ea5',e:'✏️'},k:{n:'Con Donky',d:'escribe, habla y escucha con corrección al momento',c:'#e8833a',e:''},t:{n:'Test',d:'demuestra lo que sabes',c:'#c99a1e',e:'🏁'}};
 var ORDER=['a','p','k','t'];
 
@@ -31,7 +34,7 @@ function stepOf(c){
   if(c.module==='customcert')return 't';
   return 'a';
 }
-var FN=[[/EXAMEN ORAL/,'Examen oral con Donky','🎙️',15],[/EL SONIDO/,'El sonido explicado','👄',15],[/PARES M[IÍ]NIMOS/,'Pares mínimos','🎧',10],[/QU[EÉ] OYES/,'¿Qué oyes?','🎧',10],[/UNIT TEST/,'Test de la unidad','📝',30],[/REVIEW TEST/,'Test de repaso','📝',30],[/FINAL - EXAM/,'Examen final','🏆',75],[/FINAL - INSTRUCTIONS/,'Instrucciones del examen','📋',5],
+var FN=[[/SIMULACRO: EL VIAJE/,'Simulacro: el viaje completo','🧳',15],[/FRASES CLAVE/,'Frases clave','💬',15],[/ROLE-PLAY/,'Role-play con Donky','🗣️',10],[/QU[EÉ] HAS O[IÍ]DO/,'¿Qué has oído?','🎧',10],[/EXAMEN ORAL/,'Examen oral con Donky','🎙️',15],[/EL SONIDO/,'El sonido explicado','👄',15],[/PARES M[IÍ]NIMOS/,'Pares mínimos','🎧',10],[/QU[EÉ] OYES/,'¿Qué oyes?','🎧',10],[/UNIT TEST/,'Test de la unidad','📝',30],[/REVIEW TEST/,'Test de repaso','📝',30],[/FINAL - EXAM/,'Examen final','🏆',75],[/FINAL - INSTRUCTIONS/,'Instrucciones del examen','📋',5],
  [/CERTIFICADO/,'Tu certificado','🎓',0],[/CAN-DO/,'¿Qué sé hacer ya?','✅',10],[/GRAMMAR REVIEW/,'Repaso de gramática','🧩',25],[/VOCABULARY REVIEW/,'Repaso de vocabulario','📚',25],
  [/VOC (\d)/,'Vocabulario $1','📚',20],[/GRAM (\d)/,'Gramática $1','🧩',20],[/READING/,'Reading','📖',20],[/LISTENING/,'Listening','🎧',15],[/FUNCTIONS/,'Frases útiles','💬',15],
  [/WRITING/,'Writing con Donky','✍️',25],[/EVAL[UÚ]A TU SPEAKING/,'Evalúa tu speaking con Donky','🎙️',10],[/REPITE|SPEAKING PRACTICE/,'Repite con Donky','🎙️',10],[/CONVERSA/,'Conversa con Donky','🗣️',5],[/DICTADO/,'Dictado con Donky','🎧',10]];
@@ -213,7 +216,7 @@ function firstName(){var a=document.querySelector('.logininfo a[href*="/user/pro
 function s0find(md,re,mod){if(!md.s0)return null;return md.s0.cms.filter(function(c){return (!mod||c.module===mod)&&re.test((c.name||'').toUpperCase());})[0]||null;}
 
 /* ---------- MAPA ---------- */
-function renderMap(cid,md,subs){
+function renderMap(cid,md,subs){CURMD=md;
   var lv=LV[cid]||'',nm=firstName(),nx=md.next,pct=md.pct;
   var units=md.secs.filter(function(s){return s.type==='u';});
   var udone=units.filter(function(s){return s.complete;}).length;
@@ -240,7 +243,7 @@ function renderMap(cid,md,subs){
     '<a class="vm-tool" href="'+M.cfg.wwwroot+'/blocks/xp/index.php/ladder/'+cid+'"><i>🏆</i>Ranking</a>'+
     (cert?(cert.l||!cert.c.url?'<span class="vm-tool off" title="Al aprobar el examen final"><i>🎓</i>Certificado 🔒</span>':'<a class="vm-tool" href="'+esc(cert.c.url)+'"><i>🎓</i>Certificado</a>'):'')+
   '</div>';
-  h+='<div class="vm-hd"><h4>Tu camino · '+(cid===108||cid===109?esc(lv):'General English '+esc(lv))+'</h4></div>';
+  h+='<div class="vm-hd"><h4>Tu camino · '+(cid===108||cid===109||cid===110?esc(lv):'General English '+esc(lv))+'</h4></div>';
   /* bloques */
   var blocks=[],b=[];
   md.secs.forEach(function(s){if(s.type==='f')return;b.push(s);if(s.type==='r'){blocks.push(b);b=[];}});
@@ -281,7 +284,7 @@ function card(cid,s,isCur,subs,md){
 function revCard(cid,s,wide){
   var st=s.complete?'ok':(s.locked?'lk':'pend');
   var sub=s.complete?'<span class="vm-ok">✓ Medalla conseguida</span>':(s.locked?'Bloqueado':(s.done?s.done+' de '+s.trk.length+' hechas':'Repasa las 3 unidades'));
-  return '<a class="vm-rev '+st+(wide?' w':'')+'" data-b="'+(s.complete?'done':'pend')+'" href="'+secUrl(cid,s.s.number)+'"><div class="vm-med">R'+s.num+'</div><div><b>Repaso '+s.num+'</b><br><small>Units '+((s.num-1)*3+1)+'-'+(s.num*3)+'</small><br>'+(s.complete?sub:'<small>'+sub+'</small>')+'</div></a>';
+  return '<a class="vm-rev '+st+(wide?' w':'')+'" data-b="'+(s.complete?'done':'pend')+'" href="'+secUrl(cid,s.s.number)+'"><div class="vm-med">R'+s.num+'</div><div><b>Repaso '+s.num+'</b><br><small>Units '+revRng(s)+'</small><br>'+(s.complete?sub:'<small>'+sub+'</small>')+'</div></a>';
 }
 function bind(box,cid,md){
   box.addEventListener('click',function(e){
@@ -297,14 +300,14 @@ function bind(box,cid,md){
 }
 
 /* ---------- UNIDAD ---------- */
-function renderUnit(cid,n,md,subs){
+function renderUnit(cid,n,md,subs){CURMD=md;
   var sec=md.secs.filter(function(s){return +s.s.number===n;})[0];if(!sec)return;
   var li=document.getElementById('section-'+n);if(!li)return;
   var ul=li.querySelector('ul.section');if(!ul)return;
   document.body.classList.add('vm-unit');var cl=li.querySelector(':scope>.collapse');if(cl)cl.classList.add('show');
   var lv=LV[cid]||'',nx=md.next&&md.next.sec===sec?md.next:null;
   var kicker=lv+' · '+(sec.type==='u'?'UNIT '+sec.num:(sec.type==='r'?'REPASO '+sec.num:'EXAMEN FINAL'));
-  var title=sec.type==='f'?'Examen final '+lv:(sec.type==='r'?'Repaso de las units '+((sec.num-1)*3+1)+'-'+(sec.num*3):sec.name);
+  var title=sec.type==='f'?'Examen final '+lv:(sec.type==='r'?'Repaso de las units '+revRng(sec):sec.name);
   var visual=sec.type==='u'?'<img class="im" src="'+img(cid,sec)+'" alt="">':'<div class="im">'+(sec.type==='r'?'🏅':'🏆')+'</div>';
   var h='<div class="vm-ban">'+visual+'<div class="c"><a class="bk" href="'+M.cfg.wwwroot+'/course/view.php?id='+cid+'">← Volver al mapa del curso</a><div class="k">'+esc(kicker)+'</div><h3>'+esc(title)+'</h3><div class="vm-chips"><span class="vm-chip">✅ '+sec.done+' de '+sec.trk.length+' hechas</span><span class="vm-chip">⏱ ≈ '+(sec.type==='u'?'4 h':'2 h')+'</span>'+(sec.complete?'<span class="vm-chip">🏅 Completada</span>':'')+'</div>'+
     (nx?'<a class="vm-next" href="'+esc(nx.c.url)+'"><span class="vm-ic" style="background:'+STEP[nx.step].c+'">'+friendly(nx.c,subs).e+'</span><div><small>Te toca ahora</small><b>'+esc(friendly(nx.c,subs).t)+'</b></div><span class="vm-btn sm" style="margin-left:auto">Empezar ▶</span></a>':'')+'</div></div>';
@@ -324,7 +327,7 @@ function renderUnit(cid,n,md,subs){
     var x=sec.steps[k],ok=x.n&&x.d===x.n;
     var d=document.createElement('details');d.className='vm-grp '+k+(ok?' done':'');d.dataset.step=k;if(k===openStep||(!openStep&&!ok))d.open=true;
     var ico=k==='k'?'<img src="'+BASE+'img/donky.png" alt="">':(ok?'✓':STEP[k].e);
-    d.innerHTML='<summary>'+ico+' '+(i+1)+' · '+STEP[k].n+' <span class="d">· '+(((cid===108||cid===109)&&STEPD108[k])||STEP[k].d)+'</span><span class="r">'+(x.n?x.d+' de '+x.n:'')+'</span></summary>';
+    d.innerHTML='<summary>'+ico+' '+(i+1)+' · '+STEP[k].n+' <span class="d">· '+((STEPDX[cid]&&STEPDX[cid][k])||STEP[k].d)+'</span><span class="r">'+(x.n?x.d+' de '+x.n:'')+'</span></summary>';
     var gu=document.createElement('ul');gu.className='section img-text';d.appendChild(gu);groups[k]=gu;
     ul.parentNode.insertBefore(d,ul);
   });
