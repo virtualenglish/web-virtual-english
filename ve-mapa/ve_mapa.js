@@ -283,7 +283,7 @@ function card(cid,s,isCur,subs,md){
 }
 function revCard(cid,s,wide){
   var st=s.complete?'ok':(s.locked?'lk':'pend');
-  var sub=s.complete?'<span class="vm-ok">✓ Medalla conseguida</span>':(s.locked?'Bloqueado':(s.done?s.done+' de '+s.trk.length+' hechas':'Repasa las 3 unidades'));
+  var sub=s.complete?'<span class="vm-ok">✓ Medalla conseguida</span>':(s.locked?'Bloqueado':(s.done?s.done+' de '+s.trk.length+' hechas':'Repasa las '+(function(r){var p=r.split('-');return p.length===2?(+p[1]-+p[0]+1):3;})(revRng(s))+' unidades'));
   return '<a class="vm-rev '+st+(wide?' w':'')+'" data-b="'+(s.complete?'done':'pend')+'" href="'+secUrl(cid,s.s.number)+'"><div class="vm-med">R'+s.num+'</div><div><b>Repaso '+s.num+'</b><br><small>Units '+revRng(s)+'</small><br>'+(s.complete?sub:'<small>'+sub+'</small>')+'</div></a>';
 }
 function bind(box,cid,md){
