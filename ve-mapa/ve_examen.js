@@ -143,7 +143,10 @@ body.vx-sec li.section>.course-section-header{display:none!important}body.vx-sec
 .vx-ban .c{padding:18px 24px}.vx-ban .k{color:var(--mint);font-weight:700;letter-spacing:.4px}\
 .vx-ban h3{margin:2px 0 6px;font-size:30px;color:#fff;font-weight:800}.vx-ban .bk{display:inline-block;color:#b9c6d6!important;font-size:14px;margin-bottom:6px}\
 .vx-ban .goal{color:#cfd9e6;font-size:15.5px}\
-.vx-nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.vx-nav a{background:rgba(255,255,255,.12);color:#fff!important;border-radius:99px;padding:4px 12px;font-size:14px;font-weight:700}\
+.vx-nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:14px}.vx-nav a.pv{color:#b9c6d6!important;font-size:14px;font-weight:600}\
+.vx-nav a.nt,a.vx-ntb{display:inline-flex;align-items:center;gap:8px;background:#b4d4b9;color:#1b263b!important;border-radius:14px;padding:12px 22px;font-size:18px;font-weight:800;text-decoration:none!important;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:transform .15s}\
+.vx-nav a.nt:hover,a.vx-ntb:hover{transform:translateY(-2px)}\
+.vx-ntw{text-align:center;margin:22px 0 8px}a.vx-ntb{background:#1b263b;color:#fff!important;font-size:19px;padding:14px 28px}\
 .vx-tip{display:flex;gap:12px;align-items:center;background:#fff3e8;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:15.5px;color:var(--navy)}\
 .vx-tip img{width:50px;height:50px;border-radius:50%;flex:none}\
 li.activity .vx-fn{display:block;font-family:"League Spartan",system-ui,sans-serif;color:#1b263b;line-height:1.2}\
@@ -276,13 +279,14 @@ function renderSection(cid,n,md){
   var im=k?BASE+'img/ex'+k.i+'.jpg':(sec.kind==='sim'?BASE+'img/ex6.jpg':BASE+'img/ex2.jpg');
   var nx=md.next&&md.next.sec===sec?md.next:null;
   var same=md.secs.filter(function(s){return s.kind===sec.kind&&s.num;}),ix=same.indexOf(sec);
-  var nav='';if(sec.num){var pv=same[ix-1],nt=same[ix+1];nav='<div class="vx-nav">'+(pv?'<a href="'+secUrl(cid,pv.s.number)+'">◀ Test '+pv.num+'</a>':'')+(nt?'<a href="'+secUrl(cid,nt.s.number)+'">Test '+nt.num+' ▶</a>':'')+'</div>';}
+  var nav='';if(sec.num){var pv=same[ix-1],nt=same[ix+1];nav='<div class="vx-nav">'+(nt?'<a class="nt" href="'+secUrl(cid,nt.s.number)+'">Siguiente: Test '+nt.num+' ▶</a>':'')+(pv?'<a class="pv" href="'+secUrl(cid,pv.s.number)+'">◀ Test '+pv.num+'</a>':'')+'</div>';}
   var ttl=sec.s.title.charAt(0)+sec.s.title.slice(1).toLowerCase();
   var h='<div class="vx-ban"><img src="'+im+'" alt=""><div class="c"><a class="bk" href="'+M.cfg.wwwroot+'/course/view.php?id='+cid+'">← Volver a la portada del curso</a><div class="k">'+esc(ex.n.toUpperCase())+(k?' · '+esc(k.n.toUpperCase()):'')+'</div><h3>'+esc(ttl.replace(/english/,'English'))+'</h3><div class="vx-chips"><span class="vx-chip">✅ '+sec.done+' de '+sec.trk.length+' hechas</span>'+(sec.complete?'<span class="vx-chip">🏅 Completado</span>':'')+'</div>'+nav+'</div></div>';
   var tip=null;
   if(sec.kind==='u'||sec.kind==='r'){var tgt=nx||sec.items.filter(function(i){return i.tr&&!i.d;})[0];if(tgt){var pi=partInfo(ex,partOf(tgt.c));if(pi)tip='<b>Consejo de Donky para la Part '+partOf(tgt.c)+' ('+esc(pi.n)+'):</b> '+esc(pi.tip);}}
   if(tip)h+='<div class="vx-tip"><img src="'+BASE+'img/donky.png" alt="">'+'<div>'+tip+'</div></div>';
   var top=document.createElement('div');top.className='vx';top.id='vx-root';top.innerHTML=h;li.insertBefore(top,li.firstChild);
+  if(sec.num&&same[ix+1]){var nb=document.createElement('div');nb.className='vx-ntw';nb.innerHTML='<a class="vx-ntb" href="'+secUrl(cid,same[ix+1].s.number)+'">Siguiente: Test '+same[ix+1].num+' ▶</a>';ul.parentNode.insertBefore(nb,ul.nextSibling);}
   var byId={};sec.items.forEach(function(i){byId[i.c.id]=i;});
   [].slice.call(ul.querySelectorAll(':scope>li.activity')).forEach(function(el){
     var id=(el.id||'').replace('module-','');var it=byId[id];if(!it)return;
