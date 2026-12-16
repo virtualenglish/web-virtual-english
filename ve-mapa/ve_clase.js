@@ -173,7 +173,7 @@ function render(cid,st){
   setTimeout(function(){var sk2=streak(),m=box.querySelector('.vc-m');if(m&&sk2!==null&&sk===null)m.textContent='🔥 '+sk2+' '+(sk2===1?'día':'días')+' · Ejercicios nuevos cada 2 semanas';},2500);
 }
 /* ---- Prueba gratis 7 días de los cursos recomendados (auto-matriculación con clave de grupo) ---- */
-var TRIAL_ON=false; /* false = solo lo ven administradores (vista previa) */
+var TRIAL_ON=true; /* false = solo lo ven administradores (vista previa) */
 var TRIAL={ /* enlace de Stripe del curso -> [id del curso en Moodle, clave del grupo «Prueba gratuita 7 días»] */
   'aFa00jdKw4zI6g3eCq1VK2I':[108,'Prueba108-43pwht'],
   'bJe3cvdKwfemawj51Q1VK2J':[109,'Prueba109-ubr7me'],
