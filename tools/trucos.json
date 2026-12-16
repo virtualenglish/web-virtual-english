@@ -2222,11 +2222,270 @@
   "duration": 65
  },
  {
-  "slug": "",
+  "slug": "cleft-sentences",
   "level": "C1",
   "cat": "Gramática",
   "title": "Cleft sentences",
-  "hook": "Cómo dar énfasis sin levantar la voz"
+  "short": "Cleft sentences",
+  "hook": "Cómo dar énfasis sin levantar la voz",
+  "date": "2026-12-16",
+  "voice": "Sulafat",
+  "seo_title": "Cleft sentences en inglés: It was… that / What I need is… (C1)",
+  "desc": "Las cleft sentences sirven para dar énfasis en inglés: «It was Tom who…», «What I need is…». El truco: piensa en «fue… quien» y «lo que…». Vídeo corto, explicación y ejercicio para el C1.",
+  "intro": "En español subimos la voz o cambiamos el orden. En inglés partimos la frase en dos para poner el foco donde queremos. El truco: «fue… quien / lo que» → it-cleft; «lo que… es» → what-cleft.",
+  "rules": [
+   {
+    "h": "It + be + foco + that/who",
+    "t": "Destaca una persona, cosa, lugar o momento: «fue X quien / lo que / donde…». Con personas puedes usar who.",
+    "ex": "It was Laura who called you. (no fui yo)"
+   },
+   {
+    "h": "What + sujeto + verbo + be",
+    "t": "Destaca la idea entera: «lo que… es/fue…». Muy natural para hablar de lo que necesitas, quieres o te molesta.",
+    "ex": "What I need is a holiday."
+   },
+   {
+    "h": "El truco",
+    "t": "«Fue… quien / lo que» → It was… that. «Lo que… es» → What… is. ¿Y para una acción? What I did was + infinitivo.",
+    "ex": "What I did was call the bank."
+   },
+   {
+    "h": "Ojo",
+    "t": "El verbo be va en singular aunque el foco sea plural (It is the details that…), y nunca se repite el sujeto: «It was Tom who did it», no «who he did it».",
+    "ex": "It's the small things that matter."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "«Fue Laura quien te llamó, no yo.»",
+    "o": [
+     "Laura was who called you, not me.",
+     "It was Laura who called you, not me."
+    ],
+    "a": 1,
+    "w": "«Fue… quien» = It was… who/that."
+   },
+   {
+    "p": "___ I need is a long holiday.",
+    "o": [
+     "That",
+     "What",
+     "It"
+    ],
+    "a": 1,
+    "w": "«Lo que necesito es…» = What I need is…"
+   },
+   {
+    "p": "It was in 2019 ___ we moved to Madrid.",
+    "o": [
+     "that",
+     "what",
+     "when it"
+    ],
+    "a": 0,
+    "w": "En una it-cleft, detrás del foco va that (incluso con un momento o un lugar)."
+   },
+   {
+    "p": "What I did ___ call the bank straight away.",
+    "o": [
+     "was",
+     "did",
+     "it was"
+    ],
+    "a": 0,
+    "w": "What I did + was + infinitivo (con o sin to)."
+   },
+   {
+    "p": "«Lo que me molesta es su actitud.»",
+    "o": [
+     "What annoys me is his attitude.",
+     "It annoys me is his attitude."
+    ],
+    "a": 0,
+    "w": "«Lo que… es» = What-cleft: What annoys me is…"
+   }
+  ],
+  "cta": {
+   "h": "¿Preparando el C1?",
+   "t": "Curso General English C1 a tu ritmo, o el curso Cambridge C1 Advanced con tests tipo examen.",
+   "btn": "Curso C1 · 89 €",
+   "href": "@/cursos-online/#c1",
+   "btn2": "Preparar el examen",
+   "href2": "@/examenes/"
+  },
+  "video": {
+   "cta": "Domina el C1",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "Énfasis *sin gritar*"
+      },
+      {
+       "k": "sub",
+       "v": "Cleft sentences · C1",
+       "at": 1
+      }
+     ],
+     "say": [
+      "¿Quieres sonar más natural en inglés? Para dar énfasis, no hace falta gritar.",
+      "Parte la frase en dos: se llaman cleft sentences."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*It was*… *who*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "fue… quien / lo que",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "*It was* Laura *who* called you.",
+       "at": 2
+      },
+      {
+       "k": "tr",
+       "v": "Fue Laura quien te llamó.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Uno: it was, más lo que quieres destacar, más who o that.",
+      "Es nuestro fue... quien, o fue... lo que.",
+      {
+       "t": "It was Laura who called you.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "*What*… *is*",
+       "at": 0
+      },
+      {
+       "k": "note",
+       "v": "lo que… es",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "*What* I need *is* a holiday.",
+       "at": 2
+      },
+      {
+       "k": "tr",
+       "v": "Lo que necesito son unas vacaciones.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Dos: what, para destacar una idea entera.",
+      "Es nuestro lo que... es.",
+      {
+       "t": "What I need is a holiday.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "«Fue… quien» → *It was… who*",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "lo que… es → *What… is*",
+       "at": 1
+      },
+      {
+       "k": "wrong",
+       "v": "Laura was who called you",
+       "at": 2
+      },
+      {
+       "k": "note",
+       "v": "It was Laura who called you",
+       "at": 2
+      }
+     ],
+     "say": [
+      "El truco: si en español dices fue... quien, empieza con it was.",
+      "Si dices lo que... es, empieza con what.",
+      "Y nunca digas Laura was who called you."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Lo que me molesta es su actitud",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "*What* annoys me *is* his attitude.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: lo que me molesta es su actitud?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "What annoys me is his attitude.",
+       "en": true
+      },
+      "Lo que... es: what."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Sube al C1 con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 66
  },
  {
   "slug": "",
