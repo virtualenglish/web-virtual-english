@@ -42,6 +42,7 @@
     '.vx-res details{background:#f7f9fb;border-radius:12px;padding:10px 12px;margin:8px 0}.vx-res summary{cursor:pointer;font-weight:700}.vx-res del{background:#fde2e1;color:#a52a2a}.vx-res ins{background:#dff3e3;color:#1e6b34;text-decoration:none;font-weight:700}' +
     '.vx-dlg{position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;z-index:100001}.vx-dlg>div{background:#fff;border-radius:16px;padding:18px;max-width:380px;margin:10px}' +
     '@media(prefers-reduced-motion:reduce){.vx *{animation:none!important;transition:none!important}}';
+  css += '.vx-pb{margin-top:10px}.vx-pb .vx-b{font-size:15px;padding:9px 16px}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   /* ---------- datos de la página (fotos) ---------- */
@@ -60,11 +61,37 @@
   box.parentNode.insertBefore(card, box);
   var last = null; try { last = JSON.parse(localStorage.getItem('VEX_LAST_' + CM) || 'null'); } catch (e) { }
   if (last && last.html) { var lb = document.createElement('button'); lb.className = 'vx-b g'; lb.style.margin = '0 0 0 8px'; lb.textContent = 'Ver mi última nota'; card.querySelector('.vx-card').appendChild(lb); lb.onclick = function () { overlay(); OV.querySelector('.vx-sh').innerHTML = last.html + '<div class="vx-ctl"><button class="vx-b d" id="vx-x">Cerrar</button></div>'; OV.querySelector('#vx-x').onclick = closeOv; }; }
+  var ONLY = null;
+  function loadG() { return G ? Promise.resolve(G) : fetch(BASE + 'guiones.json').then(function (r) { return r.json(); }).then(function (all) { G = all[CM]; if (!G) throw new Error('Este examen aún no tiene guion.'); return G; }); }
   card.querySelector('#vx-go').onclick = function () {
     var b = this; b.disabled = true; b.textContent = 'Cargando…';
-    fetch(BASE + 'guiones.json').then(function (r) { return r.json(); }).then(function (all) { G = all[CM]; if (!G) throw new Error('Este examen aún no tiene guion.'); b.disabled = false; b.textContent = '▶ Empezar el examen'; start(); })
+    loadG().then(function () { b.disabled = false; b.textContent = '▶ Empezar el examen'; ONLY = null; start(); })
       .catch(function (e) { b.disabled = false; b.textContent = '▶ Empezar el examen'; alertBox('No se ha podido cargar el examen. ' + (e.message || '')); });
   };
+  /* ---------- práctica por partes: botón en cada parte del bloque de práctica ---------- */
+  function barInfo() { var bar = box.querySelector('#vs-main .bar'); if (!bar) return null; var m = bar.textContent.match(/Part\s*(\d)\s*·\s*([A-Za-z]+)/); return m ? { n: +m[1], w: m[2].toLowerCase(), t: bar.textContent } : null; }
+  function partIdx(bi) {
+    var key = 'part ' + bi.n + ' · ' + bi.w;
+    for (var i = 0; i < G.parts.length; i++) if (G.parts[i].title.toLowerCase().indexOf(key) == 0) return i;
+    for (i = 0; i < G.parts.length; i++) if (G.parts[i].n == bi.n) return i;
+    return -1;
+  }
+  function addPartBtn() {
+    var go = box.querySelector('#vs-go'); if (!go || go.parentNode.querySelector('.vx-pb')) return;
+    var bi = barInfo(); if (!bi) return;
+    var pair = /collaborative/i.test(bi.t);
+    var w = document.createElement('div'); w.className = 'vx vx-pb';
+    w.innerHTML = '<button class="vx-b vx-pbb">🗣️ Hacer esta parte con Donky ' + (pair ? 'de compañero' : 'examinador') + '</button>' +
+      '<div class="vx-n" style="margin-top:4px">' + (pair ? 'Como en el examen: Donky te explica la tarea y habla contigo como el otro candidato. Tú le contestas y le preguntas.' : 'Como en el examen: Donky te hace las preguntas en voz alta' + (CAM && bi.w == 'long' && EXAM == 'B2F' && !/SIMULACRO/i.test(document.title) ? ', hace su parte de compañero' : '') + ' y tú contestas por el micrófono.') + '</div>';
+    go.insertAdjacentElement('afterend', w);
+    w.querySelector('button').onclick = function () {
+      var b = this; b.disabled = true; var tx = b.textContent; b.textContent = 'Cargando…';
+      loadG().then(function () { b.disabled = false; b.textContent = tx; var i = partIdx(barInfo() || bi); if (i < 0) throw new Error('Esta parte no tiene guion.'); ONLY = i; start(); })
+        .catch(function (e) { b.disabled = false; b.textContent = tx; alertBox('No se ha podido cargar. ' + (e.message || '')); });
+    };
+  }
+  try { new MutationObserver(function () { addPartBtn(); }).observe(box, { childList: true, subtree: true }); } catch (e) { }
+  setTimeout(addPartBtn, 300); setTimeout(addPartBtn, 1500);
 
   /* ---------- overlay ---------- */
   var OV = null, S = {};
@@ -82,7 +109,7 @@
   }
   function shell() {
     var parts = G.parts.map(function (p, i) { return '<i data-p="' + i + '">' + (i + 1) + '</i>'; }).join('');
-    OV.querySelector('.vx-sh').innerHTML = '<div class="vx-top"><span>' + NAMES[EXAM] + ' · Speaking</span><span class="vx-pts">' + parts + '</span></div><div class="vx-pr"><b id="vx-pr"></b></div>' +
+    OV.querySelector('.vx-sh').innerHTML = '<div class="vx-top"><span>' + NAMES[EXAM] + ' · Speaking' + (ONLY != null ? ' · ' + esc(G.parts[ONLY].title.split(' (')[0].split(':')[0]) : '') + '</span><span class="vx-pts">' + parts + '</span></div><div class="vx-pr"><b id="vx-pr"></b></div>' +
       '<div class="vx-st"><div class="vx-av" id="vx-av"><img alt="Donky" src="' + esc(DONKY) + '"></div><div><div class="vx-who" id="vx-who"></div><div class="vx-say" id="vx-say"></div><div id="vx-x"></div>' +
       '<div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:6px"><div class="vx-clk" id="vx-clk"></div><span class="vx-tag" id="vx-tag"></span></div><div class="vx-meter" id="vx-mt" style="display:none"><b></b></div></div></div>' +
       '<div class="vx-ctl"><button class="vx-b d" id="vx-done" style="display:none">He terminado ⏭</button><label class="vx-n" id="vx-subl"><input type="checkbox" id="vx-sub"> Ver las preguntas escritas</label><span style="flex:1"></span><button class="vx-b g" id="vx-quit">Salir</button></div>';
@@ -207,6 +234,7 @@
   }
   async function run() {
     var steps = G.steps, curPart = -1;
+    if (ONLY != null) { var a0 = -1, b0 = steps.length; for (var k = 0; k < steps.length; k++) if (steps[k].t == 'part') { if (steps[k].n == G.parts[ONLY].n && a0 < 0) a0 = k; else if (a0 >= 0) { b0 = k; break; } } steps = steps.slice(Math.max(0, a0), b0); }
     for (var i = 0; i < steps.length; i++) {
       if (S.dead) return;
       var s = steps[i]; $('vx-pr').style.width = (i / steps.length * 100) + '%'; preload(i + 1);
@@ -229,7 +257,7 @@
       }
       if (s.t == 'disc') { await discuss(s); continue; }
     }
-    recClose(); $('vx-pr').style.width = '100%'; partOn(G.parts.length);
+    recClose(); $('vx-pr').style.width = '100%'; partOn(ONLY != null ? ONLY + 1 : G.parts.length);
     await sleep(800); grade();
   }
   async function discuss(s) {
@@ -258,9 +286,10 @@
   async function grade() {
     try { S.stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) { }
     var sh = OV.querySelector('.vx-sh'); var R = [];
-    sh.innerHTML = '<div class="vx-res"><div class="vx-st" style="padding:0"><div class="vx-av t"><img alt="Donky" src="' + esc(DONKY) + '"></div><div><h3 style="margin-top:0">¡Examen terminado! 👏</h3><p>Donky está escuchando tus respuestas parte por parte. No cierres la página.</p><div id="vx-gp"></div></div></div></div>';
+    sh.innerHTML = '<div class="vx-res"><div class="vx-st" style="padding:0"><div class="vx-av t"><img alt="Donky" src="' + esc(DONKY) + '"></div><div><h3 style="margin-top:0">' + (ONLY != null ? '¡Parte terminada! 👏' : '¡Examen terminado! 👏') + '</h3><p>Donky está escuchando tus respuestas' + (ONLY != null ? '' : ' parte por parte') + '. No cierres la página.</p><div id="vx-gp"></div></div></div></div>';
     var gp = sh.querySelector('#vx-gp');
     for (var i = 0; i < G.parts.length; i++) {
+      if (ONLY != null && i != ONLY) continue;
       var P = G.parts[i], B = S.blobs[i];
       gp.innerHTML += '<div id="vx-g' + i + '">⏳ ' + esc(P.title.split(' (')[0]) + '…</div>';
       var el = gp.querySelector('#vx-g' + i);
@@ -273,7 +302,26 @@
       }
       await sleep(1200);
     }
-    results(R);
+    if (ONLY != null) resultsPart(R[ONLY], G.parts[ONLY]); else results(R);
+  }
+  function partDetail(r, p, open) {
+    return '<details' + (open ? ' open' : '') + '><summary>' + esc(p.title) + ' · ' + r.part_score + ' / ' + r.part_max + ' · ' + esc(r.cefr) + '</summary><p>' + esc(r.summary) + '</p>' +
+      '<p><b>Lo que dijiste:</b><br>' + esc(r.transcript) + '</p>' +
+      (r.corrections && r.corrections.length ? '<p><b>Errores y por qué</b></p><ol>' + r.corrections.map(function (c) { return '<li><del>' + esc(c.original) + '</del> → <ins>' + esc(c.corrected) + '</ins><div class="vx-n">' + esc(c.why) + '</div></li>'; }).join('') + '</ol>' : '<p>👏 Sin errores claros.</p>') +
+      '<p><b>👍 Bien:</b> ' + esc((r.strengths || []).join(' · ')) + '</p><p><b>🎯 Para mejorar:</b> ' + esc((r.next_steps || []).join(' · ')) + '</p>' +
+      '<details><summary>💡 Respuesta modelo</summary><p style="white-space:pre-line">' + esc(r.better_answer) + '</p></details></details>';
+  }
+  function resultsPart(r, p) {
+    var html = '<div class="vx-res">';
+    if (!r || r.err) { html += '<h3>No se ha podido corregir esta parte</h3><p>' + esc(r && r.err || 'No se grabó tu voz. Revisa el micrófono y vuelve a intentarlo.') + '</p></div>'; }
+    else {
+      html += '<div class="vx-sc"><div class="vx-n" style="color:#b4d4b9">' + NAMES[EXAM] + ' · ' + esc(p.title.split(' (')[0].split(':')[0]) + '</div><div class="vx-big">' + r.part_score + ' / ' + r.part_max + '</div><div style="font-size:19px;font-weight:700">Nivel estimado ' + esc(r.cefr) + '</div>' +
+        '<div class="vx-n" style="color:#d9e6dc;margin-top:8px">Nota orientativa de Donky con los criterios ' + (CAM ? 'oficiales de Cambridge' : 'del examen Aptis') + '. No es una nota oficial.</div></div>';
+      html += '<h3>Criterios</h3>' + (r.criteria || []).map(function (c) { var v = Math.round(c.score / c.max * 10) / 2; return '<div class="vx-cr"><div class="t"><span>' + esc(c.name) + '</span><span>' + String(v).replace('.', ',') + ' / 5</span></div><div class="b"><i style="width:' + v * 20 + '%"></i></div><div class="c">' + esc(c.comment || '') + '</div></div>'; }).join('');
+      html += '<h3>Tu respuesta</h3>' + partDetail(r, p, true) + '</div>';
+    }
+    OV.querySelector('.vx-sh').innerHTML = html + '<div class="vx-ctl"><button class="vx-b d" id="vx-x">Cerrar</button><button class="vx-b g" id="vx-r">Repetir esta parte</button></div>';
+    OV.querySelector('#vx-x').onclick = closeOv; OV.querySelector('#vx-r').onclick = function () { closeOv(); start(); };
   }
   function results(R) {
     var good = R.filter(function (r) { return r && !r.err; }); var html = '<div class="vx-res">';
