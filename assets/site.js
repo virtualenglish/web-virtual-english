@@ -123,22 +123,6 @@ setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;cons
   });
 })();
 
-/* Donky en vídeo arriba del chat: escucha, piensa, habla, contento (el chat avisa con postMessage {dk:1,dkst:'think'|'talk'|'happy'|'listen'}) */
-(function(){
-  var pn=document.getElementById('dkpanel');if(!pn)return;
-  var cam=pn.querySelector('.dkcam');if(!cam)return;
-  var v=cam.querySelector('video'),st=cam.querySelector('.dkst'),base=v.getAttribute('data-src'),cur='',tm=null;
-  var F={listen:'c_l',think:'c_k',talk:'c_t',happy:'c_h'},T={listen:'',think:'Donky está pensando…',talk:'Donky está hablando',happy:'¡Muy bien!'};
-  window.__veDkCam=function(s){
-    if(s==='off'){v.pause();return}
-    if(!F[s])s='listen';clearTimeout(tm);st.textContent=T[s];
-    if(s==='happy')tm=setTimeout(function(){window.__veDkCam('listen')},4000);
-    if(cur!==s){cur=s;v.src=base+F[s]+'.mp4'}
-    var p=v.play();if(p&&p.catch)p.catch(function(){});
-  };
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.removeAttribute('loop');
-})();
-
 /* Donky entra andando la primera vez y se mete en la burbuja */
 (function(){
   var fab=document.getElementById('dkfab');if(!fab||!window.requestAnimationFrame)return;
