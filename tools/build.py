@@ -357,7 +357,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <div><span class="tag">Conoce a Donky</span><h2>Tu profe de inglés que nunca duerme</h2>
 <p class="muted" style="font-size:19px">Donky es el burrito de Virtual English, y es tan cabezota que no para hasta que lo entiendes. Está dentro de todos nuestros cursos, 24 horas al día.</p>
 <ul class="check"><li>Resuelve tus dudas al momento, con ejemplos</li><li>Corrige tus writings y speakings como en el examen</li><li>Conversa contigo y te habla con acento británico</li></ul>
-<div class="row"><button type="button" class="btn n" data-donky>🫏 Pruébalo gratis: 10 preguntas</button><a class="btn o" href="@/cursos-online/">Ver los cursos</a></div></div>
+<div class="row"><button type="button" class="btn n" data-donky><img class="dkemo" src="@/assets/img/donky-real-face.jpg" alt="" width="26" height="26"> Pruébalo gratis: 10 preguntas</button><a class="btn o" href="@/cursos-online/">Ver los cursos</a></div></div>
 </div></section>
 
 <section class="dark band"><div class="wrap">
