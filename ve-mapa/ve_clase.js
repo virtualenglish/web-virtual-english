@@ -146,8 +146,8 @@ function render(cid,st){
     }else if(/^\s*✍️\s*Tu muestra/i.test(txt)){l.classList.add('vc-hide');}
   });
   h+='<div id="vc-reco-slot"></div>';
-  h+='<div class="vc-tools">'+tools.map(function(c){var i=/BANCO/i.test(c.name)?'📒':(c.module==='folder'?'📁':'📄');var t=/BANCO/i.test(c.name)?'Banco de errores':(c.name.charAt(0)+c.name.slice(1).toLowerCase());return '<a class="vc-tool" href="'+esc(c.url)+'"><i>'+i+'</i>'+esc(t)+'</a>';}).join('')+
-    (document.getElementById('ve-dk-fab')?'<button class="vc-tool" data-vc="donky"><i><img src="'+BASE+'img/donky.png" alt=""></i>Pregunta a Donky</button>':'')+'</div>';
+  /* «Pregunta a Donky» ya está en la burbuja: aquí solo recursos/apuntes/banco de errores */
+  if(tools.length)h+='<div class="vc-tools">'+tools.map(function(c){var i=/BANCO/i.test(c.name)?'📒':(c.module==='folder'?'📁':'📄');var t=/BANCO/i.test(c.name)?'Banco de errores':(c.name.charAt(0)+c.name.slice(1).toLowerCase());return '<a class="vc-tool" href="'+esc(c.url)+'"><i>'+i+'</i>'+esc(t)+'</a>';}).join('')+'</div>';
   h+='<h4>Tus ejercicios</h4>';
   var box=document.createElement('div');box.className='vc';box.id='vc-root';box.innerHTML=h;
   li0.insertBefore(box,li0.firstChild);
@@ -155,8 +155,8 @@ function render(cid,st){
   var sts=box.querySelectorAll(':scope>.vc-strip');if(sts.length>=2){var duo=document.createElement('div');duo.className='vc-duo';sts[0].parentNode.insertBefore(duo,sts[0]);[].forEach.call(sts,function(x){duo.appendChild(x);});}
   /* Cursos que te recomendamos: arriba, debajo de los avisos */
   var slot=box.querySelector('#vc-reco-slot');
-  [].slice.call(ul.querySelectorAll(':scope>li.modtype_label .ve-reco')).forEach(function(r){var li=r.closest('li.modtype_label');slot.appendChild(r);if(li)li.classList.add('vc-hide');});
-  box.addEventListener('click',function(e){var t=e.target.closest('[data-vc=donky]');if(t){e.preventDefault();var f=document.getElementById('ve-dk-fab');if(f)f.click();}});
+  [].slice.call(ul.querySelectorAll(':scope>li.modtype_label .ve-reco')).forEach(function(r,i){var li=r.closest('li.modtype_label');if(i===0)slot.appendChild(r);if(li)li.classList.add('vc-hide');});
+  trialInit(slot);
   /* tarjetas */
   if(meet){var ml=document.getElementById('module-'+meet.id);if(ml)ml.classList.add('vc-hide');}
   tools.forEach(function(c){var el=document.getElementById('module-'+c.id);if(el)el.classList.add('vc-hide');});
@@ -171,6 +171,57 @@ function render(cid,st){
   groupCards(ul,acts,box);
   /* si no se oculta ninguna actividad, se ven también las etiquetas que no son avisos (vídeo, etc.) */
   setTimeout(function(){var sk2=streak(),m=box.querySelector('.vc-m');if(m&&sk2!==null&&sk===null)m.textContent='🔥 '+sk2+' '+(sk2===1?'día':'días')+' · Ejercicios nuevos cada 2 semanas';},2500);
+}
+/* ---- Prueba gratis 7 días de los cursos recomendados (auto-matriculación con clave de grupo) ---- */
+var TRIAL_ON=false; /* false = solo lo ven administradores (vista previa) */
+var TRIAL={ /* enlace de Stripe del curso -> [id del curso en Moodle, clave del grupo «Prueba gratuita 7 días»] */
+  'aFa00jdKw4zI6g3eCq1VK2I':[108,'Prueba108-43pwht'],
+  'bJe3cvdKwfemawj51Q1VK2J':[109,'Prueba109-ubr7me'],
+  '00w4gz35SaY633R3XM1VK2L':[110,'Prueba110-mx2nsz']
+};
+var TRIAL_CSS='.vc-try{background:#b4d4b9;color:#1b263b!important;border:0;border-radius:999px;padding:7px 16px;font-weight:700;font-size:.92em;font-family:inherit;cursor:pointer;text-decoration:none!important;white-space:nowrap}.vc-try[disabled]{opacity:.6;cursor:default}.vc-try.go{background:#1b263b;color:#fff!important}.vc-try-note{flex-basis:100%;font-size:.88em;color:#55606e;margin-top:-2px}.vc-try-note b{color:#1b263b}';
+function isAdmin(){return !!document.querySelector('a[href*="/admin/search.php"],a[href$="/admin/index.php"]');}
+function trialPage(cid){return fetch(M.cfg.wwwroot+'/enrol/index.php?id='+cid,{credentials:'same-origin'}).then(function(r){
+  if(/\/course\/view\.php/.test(r.url))return {st:'in'};
+  return r.text().then(function(t){var d=new DOMParser().parseFromString(t,'text/html');var inp=d.querySelector('form input[name=enrolpassword]');return inp?{st:'can',form:inp.form}:{st:'used'};});
+});}
+function trialInit(slot){
+  if(!(TRIAL_ON||isAdmin()||localStorage.getItem('veTrialPreview')))return;
+  if(!document.getElementById('vc-try-css')){var s=document.createElement('style');s.id='vc-try-css';s.textContent=TRIAL_CSS;document.head.appendChild(s);}
+  var rows=[];
+  [].forEach.call(slot.querySelectorAll('a[href*="buy.stripe.com/"]'),function(a){
+    var k=(a.getAttribute('href').match(/buy\.stripe\.com\/([A-Za-z0-9]+)/)||[])[1],t=TRIAL[k];if(!t)return;
+    var b=document.createElement('button');b.type='button';b.className='vc-try';b.textContent='🎁 Probar gratis 7 días';b.disabled=true;
+    a.parentNode.insertBefore(b,a);rows.push({a:a,b:b,cid:t[0],key:t[1]});
+  });
+  if(!rows.length)return;
+  var checked=false,det=slot.querySelector('details');
+  function check(){if(checked)return;checked=true;
+    /* de uno en uno, para no cargar el servidor */
+    rows.reduce(function(p,x){return p.then(function(){return trialPage(x.cid).then(function(r){paint(x,r.st);}).catch(function(){x.b.style.display='none';});});},Promise.resolve());
+  }
+  function paint(x,st){
+    var b=x.b;b.disabled=false;
+    if(st==='in'){var g=document.createElement('a');g.className='vc-try go';g.href=M.cfg.wwwroot+'/course/view.php?id='+x.cid;g.textContent='▶ Entrar al curso';b.replaceWith(g);x.b=g;}
+    else if(st==='used'){b.remove();var n=document.createElement('div');n.className='vc-try-note';n.innerHTML='Tu semana de prueba ya ha terminado. <b>Desbloquéalo con tu 75 % de descuento</b> y sigues donde lo dejaste.';x.a.parentNode.appendChild(n);}
+    else b.onclick=function(){start(x);};
+  }
+  function start(x){
+    var b=x.b;b.disabled=true;b.textContent='Abriendo tu prueba…';
+    trialPage(x.cid).then(function(r){
+      if(r.st==='in'){location.href=M.cfg.wwwroot+'/course/view.php?id='+x.cid;return;}
+      if(r.st!=='can'){paint(x,'used');return;}
+      var fd=new FormData(r.form);fd.set('enrolpassword',x.key);
+      var sb=r.form.querySelector('[type=submit][name]');if(sb)fd.set(sb.name,sb.value);
+      return fetch(new URL(r.form.getAttribute('action')||'/enrol/index.php',M.cfg.wwwroot+'/').href,{method:'POST',body:fd,credentials:'same-origin'}).then(function(){
+        return trialPage(x.cid).then(function(r2){
+          if(r2.st==='in')location.href=M.cfg.wwwroot+'/course/view.php?id='+x.cid;
+          else{b.disabled=false;b.textContent='🎁 Probar gratis 7 días';var n=document.createElement('div');n.className='vc-try-note';n.textContent='No hemos podido abrir la prueba. Escríbenos y te la activamos.';x.a.parentNode.appendChild(n);}
+        });
+      });
+    }).catch(function(){b.disabled=false;b.textContent='🎁 Probar gratis 7 días';});
+  }
+  if(det){if(det.open)check();det.addEventListener('toggle',function(){if(det.open)check();});}else check();
 }
 function run(){
   if(window.__vcRan)return;var cid=enabled();if(!cid)return;window.__vcRan=1;
