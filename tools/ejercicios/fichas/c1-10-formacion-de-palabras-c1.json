@@ -1,0 +1,42 @@
+{
+"slug":"formacion-de-palabras-c1","nivel":"C1","destreza":"Vocabulario","examenes":["C1 Advanced"],
+"h1":"Formación de palabras C1","gancho":"De strong a strength, de able a enable: entrena el word formation del examen.",
+"titulo":"Formación de palabras C1: ejercicios con soluciones",
+"desc":"Ejercicios de word formation para C1: prefijos, sufijos y cambios internos como en el Use of English, con corrección al instante y explicación en español.",
+"claves":"word formation prefixes suffixes prefijos sufijos use of english CAE part 3 derivadas",
+"intro":"Te dan una palabra y tú escribes su derivada. Antes de escribir, decide qué falta: ¿nombre, adjetivo, adverbio o verbo?",
+"reglas":[
+{"t":"Mira alrededor","d":"Entre artículo y nombre va un adjetivo: <i>a successful plan.</i> Entre artículo y <i>of</i>, un nombre: <i>the success of.</i>"},
+{"t":"Prefijos negativos","d":"<i>un-, in-, im-, il-, ir-, dis-: unfair, impatient, dishonest.</i> Y <i>mis-</i> significa «mal»: <i>misspell.</i>"},
+{"t":"Cambios internos","d":"Algunos nombres cambian la vocal: <i>long, length; high, height.</i>"},
+{"t":"Ojo","d":"Lee la frase entera: puede pedir una forma negativa o un plural, y nadie te lo avisa."}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige el prefijo correcto","instr":"Solo una opción lleva el prefijo correcto.","items":[
+{"p":"The doctor's handwriting was completely ___.","o":["unlegible","illegible","dislegible"],"a":1,"w":"Delante de l- suele ir <i>il-</i>: <i>illegible, illegal</i>."},
+{"p":"It would be ___ to drive in this fog.","o":["irresponsible","unresponsible","disresponsible"],"a":0,"w":"Delante de r- suele ir <i>ir-</i>: <i>irresponsible, irrelevant</i>."},
+{"p":"There's been a ___: I never said that.","o":["disunderstanding","ununderstanding","misunderstanding"],"a":2,"w":"<i>Mis-</i> añade la idea de «mal»: un malentendido."},
+{"p":"The advert was deliberately ___.","o":["misleading","unleading","disleading"],"a":0,"w":"<i>Mislead</i> es llevar por mal camino: engañoso."},
+{"p":"His argument was ___: it made no sense at all.","o":["dislogical","illogical","mislogical"],"a":1,"w":"<i>Logical</i> empieza por l-: <i>illogical</i>."},
+{"p":"These shoes are ___ for long walks.","o":["missuitable","dissuitable","unsuitable"],"a":2,"w":"<i>Suitable</i> forma su negativo con <i>un-</i>."}]},
+{"tipo":"huecos","titulo":"Forma el nombre","instr":"Escribe el nombre derivado de la palabra en mayúsculas.","items":[
+{"p":"Engineers tested the [[strength]] of the bridge. (STRONG)","w":"Cambio interno: <i>strong, strength</i>."},
+{"p":"Nobody has ever measured the exact [[depth]] of the lake. (DEEP)","w":"Cambio interno: <i>deep, depth</i>."},
+{"p":"There is a growing [[awareness]] of mental health issues. (AWARE)","w":"Adjetivo + <i>-ness</i>: conciencia."},
+{"p":"The [[scarcity|scarceness]] of water is a serious problem here. (SCARCE)","w":"<i>-ity</i> forma nombres a partir de adjetivos: escasez."},
+{"p":"Her sudden [[resignation]] surprised the whole team. (RESIGN)","w":"Verbo + <i>-ation</i>: dimisión."},
+{"p":"There is little [[likelihood|likeliness]] of rain today. (LIKELY)","w":"Nombre irregular con <i>-hood</i>: probabilidad."},
+{"p":"After years of [[perseverance]], he finally qualified as a pilot. (PERSEVERE)","w":"Verbo + <i>-ance</i>: perseverancia."},
+{"p":"The [[removal]] of the fallen tree took all day. (REMOVE)","w":"Verbo + <i>-al</i>, como <i>refusal</i> o <i>approval</i>."}]},
+{"tipo":"huecos","titulo":"Adjetivos, adverbios y verbos","instr":"Escribe la forma derivada de la palabra en mayúsculas. Decide si tiene que ser negativa.","items":[
+{"p":"The tickets were [[surprisingly]] cheap for such a famous band. (SURPRISE)","w":"Modifica a un adjetivo: hace falta un adverbio."},
+{"p":"This app will [[enable]] you to track your spending. (ABLE)","w":"<i>En-</i> forma verbos: <i>enable</i>, permitir."},
+{"p":"The exam is very [[comprehensive]]: it covers the whole course. (COMPREHEND)","w":"<i>Comprehensive</i> es «completo». «Comprensible» sería <i>comprehensible</i>."},
+{"p":"The council plans to [[widen]] the road next year. (WIDE)","w":"<i>-en</i> convierte adjetivos en verbos: ensanchar."},
+{"p":"His behaviour was [[inexcusable]], and he should be ashamed of himself. (EXCUSE)","w":"El contexto es negativo: <i>in-</i> + <i>-able</i>."},
+{"p":"The evidence was [[inconclusive]], so the case was dropped. (CONCLUDE)","w":"Si se archiva el caso, las pruebas no bastaban: negativo."},
+{"p":"He agreed to help us, but only [[reluctantly]]. (RELUCTANT)","w":"Dice cómo aceptó: adverbio en <i>-ly</i>."}]},
+{"tipo":"texto","titulo":"Como en el examen: texto con palabras derivadas","instr":"Completa cada hueco con una palabra derivada de la que va entre paréntesis.","texto":[
+"Sleep is one of the most [[effective]] (EFFECT) ways of staying healthy, yet many of us treat it as a luxury. Recent [[findings]] (FIND) suggest that even a slight [[reduction]] (REDUCE) in the number of hours we sleep can [[weaken]] (WEAK) our concentration.",
+"Going to bed at [[irregular]] (REGULAR) times is particularly [[harmful]] (HARM), since the body depends on routine. Experts also warn against the [[excessive]] (EXCESS) use of screens at night. Fortunately, small changes can be [[remarkably]] (REMARK) powerful: a dark room, a fixed timetable and no coffee after lunch."],
+"porque":["<i>The most</i> + adjetivo + nombre: <i>effective</i>.","El verbo <i>suggest</i> es plural: <i>findings</i>, conclusiones.","Detrás de <i>a slight</i> va un nombre.","Detrás de <i>can</i> va un verbo: <i>weaken</i>, debilitar.","Al cuerpo le gusta la rutina, así que lo malo es lo irregular.","Detrás de <i>is particularly</i> va un adjetivo: perjudicial.","Adjetivo delante de <i>use</i>: excesivo.","Modifica al adjetivo <i>powerful</i>: adverbio."]}
+]}

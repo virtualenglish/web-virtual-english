@@ -1,0 +1,46 @@
+{
+"slug":"oraciones-de-relativo","nivel":"B1","destreza":"Gramática","examenes":["B1 Preliminary","Aptis"],
+"h1":"Oraciones de relativo: who, which, that, where, whose","gancho":"Un solo «que» en español, varias opciones en inglés. Y a veces, ninguna.",
+"titulo":"Oraciones de relativo en inglés: ejercicios B1 resueltos",
+"desc":"Ejercicios B1 de oraciones de relativo en inglés: who, which, that, where y whose, y cuándo se pueden quitar, con corrección al instante y explicaciones.",
+"claves":"relative clauses pronombres relativos que cuyo donde defining non-defining",
+"intro":"Para elegir bien, mira dos cosas: de qué hablas (persona, cosa, lugar o posesión) y qué viene justo detrás del hueco.",
+"reglas":[
+{"t":"who · which · that","d":"<i>Who</i> para personas y <i>which</i> para cosas. <i>That</i> sirve para ambas si no hay comas."},
+{"t":"where · whose","d":"Lugar y posesión («cuyo»).<br><i>the shop where I work, a man whose car is red</i>"},
+{"t":"Cuándo se quita","d":"<i>Who, which</i> y <i>that</i>, si detrás va otro sujeto y no hay comas: <i>the film (that) I saw</i>. <i>Where</i> y <i>whose</i> no se quitan."},
+{"t":"Ojo","d":"Entre comas no uses <i>that</i>. Y «todo lo que» es <i>everything that</i>, nunca <i>everything what</i>."}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige la letra que completa cada definición.","opciones":["where you can borrow books.","whose house is near yours.","which you open when it rains.","who looks after sick animals."],"items":[
+{"p":"A vet is a person [[D]]","w":"Persona que hace algo: <i>who</i> + verbo."},
+{"p":"An umbrella is an object [[C]]","w":"Es una cosa: <i>which</i>."},
+{"p":"A neighbour is someone [[B]]","w":"«Alguien cuya casa está cerca»: <i>whose</i> + sustantivo."},
+{"p":"A library is a place [[A]]","w":"Es un lugar en el que haces algo: <i>where</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una de las tres opciones es correcta. Fíjate también en las comas.","items":[
+{"p":"The woman ___ lives upstairs is a nurse.","o":["which","who","whose"],"a":1,"w":"Es una persona y detrás va el verbo: <i>who</i>."},
+{"p":"I have a friend ___ mother is a pilot.","o":["who","that","whose"],"a":2,"w":"La madre de mi amigo: posesión, <i>whose</i> + sustantivo."},
+{"p":"My new laptop, ___ I bought online, is really fast.","o":["which","that","what"],"a":0,"w":"Entre comas no se usa <i>that</i>. Para cosas, <i>which</i>."},
+{"p":"That's the café ___ we had lunch last week.","o":["which","where","whose"],"a":1,"w":"Comimos en ese sitio: <i>where</i>. Con <i>which</i> haría falta <i>at</i>."},
+{"p":"Did you find the keys ___ were on the table?","o":["which","who","where"],"a":0,"w":"Las llaves son cosas y hacen de sujeto de <i>were</i>: <i>which</i>."},
+{"p":"Everything ___ she said was true.","o":["what","who","that"],"a":2,"w":"«Todo lo que» es <i>everything that</i>. <i>What</i> no va después de <i>everything</i>."},
+{"p":"Mr Harris, ___ teaches us maths, is from Scotland.","o":["that","who","which"],"a":1,"w":"Es una persona y va entre comas: <i>who</i>, no <i>that</i>."}]},
+{"tipo":"huecos","titulo":"¿Quién, qué, dónde o de quién?","instr":"Elige la palabra que completa cada frase. Cada una se usa dos veces.","banco":["who","which","where","whose"],"items":[
+{"p":"The boy [[whose]] bike was stolen is talking to the police.","w":"La bici es del chico: <i>whose bike</i>."},
+{"p":"I don't like films [[which]] are too long.","w":"Las películas son cosas: <i>which</i>."},
+{"p":"The hotel [[where]] we stayed had a beautiful garden.","w":"Nos alojamos en el hotel: <i>where</i>."},
+{"p":"The man [[who]] repaired our car was very kind.","w":"Una persona que hace algo: <i>who</i>."},
+{"p":"The shoes [[which]] I ordered are too small.","w":"Pedí los zapatos, que son cosas: <i>which</i>."},
+{"p":"This is the town [[where]] my grandparents met.","w":"Se conocieron en ese pueblo: <i>where</i>."},
+{"p":"She's the writer [[whose]] books are always on my desk.","w":"Los libros de la escritora: <i>whose books</i>."},
+{"p":"People [[who]] live near the airport complain about the noise.","w":"<i>People</i> son personas: <i>who</i>."}]},
+{"tipo":"opcion","titulo":"¿Se puede quitar?","instr":"Decide si la palabra en cursiva se puede quitar sin que la frase deje de ser correcta.","items":[
+{"p":"The pizza <i>that</i> we ordered was cold.","o":["Se puede quitar","Es necesaria"],"a":0,"w":"Detrás va otro sujeto, <i>we</i>: <i>The pizza we ordered was cold.</i>"},
+{"p":"The man <i>who</i> called you is my uncle.","o":["Se puede quitar","Es necesaria"],"a":1,"w":"<i>Who</i> es el sujeto de <i>called</i>. Sin él, la frase se queda coja."},
+{"p":"I need a bag <i>which</i> is big enough for my books.","o":["Se puede quitar","Es necesaria"],"a":1,"w":"Detrás va el verbo <i>is</i>: <i>which</i> es su sujeto."},
+{"p":"The girl <i>who</i> I met at the party is Danish.","o":["Se puede quitar","Es necesaria"],"a":0,"w":"Detrás va el sujeto <i>I</i>: <i>The girl I met at the party is Danish.</i>"},
+{"p":"My flat, <i>which</i> I love, is near the sea.","o":["Se puede quitar","Es necesaria"],"a":1,"w":"Entre comas el relativo nunca se quita, aunque detrás vaya otro sujeto."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe who, which, that, where o whose. En algunos huecos hay más de una respuesta correcta y todas cuentan como buenas.","texto":[
+"Last weekend I visited Nora, a friend [[who|that]] moved to a small village two years ago. She lives in an old house [[which|that]] belonged to her grandfather. There is a big garden [[where]] she grows tomatoes, and a kitchen [[which|that]] is always full of people.",
+"Her neighbour Tom, [[who]] is a baker, gave us some fresh bread. We also met a woman [[whose]] son plays in a famous band. On Sunday we had lunch in a restaurant [[where]] they cook everything on a wood fire. My visit, [[which]] was too short, finished on Sunday evening."],
+"porque":["Persona y sin coma justo delante del relativo: <i>who</i> o <i>that</i>.","Una casa es una cosa: <i>which</i> o <i>that</i>.","Cultiva tomates en el jardín: <i>where</i>.","La cocina es el sujeto de <i>is</i>: <i>which</i> o <i>that</i>.","Persona entre comas: solo <i>who</i>.","El hijo de la mujer: <i>whose son</i>.","Cocinan en ese restaurante: <i>where</i>.","Cosa entre comas: solo <i>which</i>."]}
+]}

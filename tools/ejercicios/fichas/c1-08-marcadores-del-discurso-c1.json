@@ -1,0 +1,49 @@
+{
+"slug":"marcadores-del-discurso-c1","nivel":"C1","destreza":"Gramática","examenes":["C1 Advanced"],
+"h1":"Marcadores del discurso formales","gancho":"Nevertheless, albeit, thereby: conectores para un essay de C1.",
+"titulo":"Marcadores del discurso C1: ejercicios con soluciones",
+"desc":"Practica conectores formales en inglés (nevertheless, albeit, insofar as, thereby, whereby) con ejercicios C1 corregidos y explicados en español.",
+"claves":"linking words connectors conectores discourse markers nevertheless nonetheless albeit insofar as thereby whereby hence notwithstanding whereas essay",
+"intro":"No basta con saber qué significa un conector. Lo que suele fallar es qué puede ir detrás: un nombre, un -ing o una oración.",
+"reglas":[
+{"t":"Contraste","d":"<i>Nevertheless</i> une dos frases. <i>Albeit</i> va con un adjetivo, adverbio o grupo corto: <i>a good, albeit short, book.</i>"},
+{"t":"Grado","d":"<i>Insofar as</i> + oración: en la medida en que."},
+{"t":"Resultado y medio","d":"<i>Thereby</i> + -ing: y de ese modo. <i>Hence</i> + nombre: de ahí. <i>Whereby</i> + oración: por el cual."},
+{"t":"Ojo","d":"<i>Notwithstanding</i> y <i>despite</i> van con nombre, no con una oración: <i>notwithstanding the rain.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"Busca el equivalente","instr":"Une cada conector formal con una expresión más corriente. Cada letra se usa una vez.","opciones":["by which","in spite of","to the extent that","and in this way","although it is (or was)"],"items":[
+{"p":"notwithstanding [[B]]","w":"<i>Notwithstanding</i> es un <i>in spite of</i> muy formal."},
+{"p":"albeit [[E]]","w":"Viene de <i>although it be</i>: «aunque sea»."},
+{"p":"whereby [[A]]","w":"Es un relativo: <i>a rule whereby</i> = <i>a rule by which</i>."},
+{"p":"insofar as [[C]]","w":"Limita una afirmación: en la medida en que."},
+{"p":"thereby [[D]]","w":"Señala el resultado de lo anterior: de ese modo."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Mira qué hay detrás del hueco: un nombre, un adjetivo, un -ing o una oración.","items":[
+{"p":"The plan is risky. ___, it is our only option.","o":["Nevertheless","Albeit","Whereas"],"a":0,"w":"Une dos frases separadas por un punto: <i>nevertheless</i> + coma."},
+{"p":"It was a useful, ___ rather long, meeting.","o":["despite","albeit","whereas"],"a":1,"w":"Delante de un adjetivo para matizar: <i>albeit</i>."},
+{"p":"They modernised the factory, ___ saving hundreds of jobs.","o":["whereby","albeit","thereby"],"a":2,"w":"<i>Thereby</i> + -ing: y así salvaron los empleos."},
+{"p":"I agree with you ___ the budget is concerned.","o":["insofar as","in terms of","regarding"],"a":0,"w":"Sigue una oración (<i>the budget is concerned</i>); las otras piden un nombre."},
+{"p":"___ the bad weather, the ceremony went ahead.","o":["Although","Nonetheless","Notwithstanding"],"a":2,"w":"Solo hay un nombre detrás; <i>although</i> necesita una oración."},
+{"p":"The north is mountainous, ___ the south is completely flat.","o":["despite","whereas","hence"],"a":1,"w":"<i>Whereas</i> compara dos hechos opuestos: mientras que."},
+{"p":"He was born on Christmas Day, ___ his name, Noel.","o":["hence","whereby","albeit"],"a":0,"w":"<i>Hence</i> + nombre: de ahí su nombre."}]},
+{"tipo":"huecos","titulo":"Completa con un conector formal","instr":"Elige un conector del banco. Cada uno se usa dos veces.","banco":["albeit","insofar as","nevertheless","thereby","whereby"],"items":[
+{"p":"She accepted the offer, [[albeit]] reluctantly.","w":"<i>Albeit</i> + adverbio: aunque a regañadientes."},
+{"p":"We've set up a system [[whereby]] staff can share cars.","w":"Un sistema «mediante el cual»: <i>whereby</i>."},
+{"p":"A theory is useful only [[insofar as]] it helps us predict results.","w":"Solo en la medida en que ayuda."},
+{"p":"The bridge collapsed, [[thereby]] cutting the village off from the outside world.","w":"<i>Thereby</i> + -ing: consecuencia del derrumbe."},
+{"p":"The critics hated the film; [[nevertheless]], it broke every box-office record.","w":"Contraste entre dos oraciones completas."},
+{"p":"There has been some progress, [[albeit]] at a very slow pace.","w":"Matiza con un grupo corto: aunque a un ritmo muy lento."},
+{"p":"The new filter removes plastic, [[thereby]] making the water safe to drink.","w":"El filtro quita el plástico y, de ese modo, la hace potable."},
+{"p":"The evidence was weak. The jury [[nevertheless]] found him guilty.","w":"Contraste inesperado; también puede ir entre sujeto y verbo."},
+{"p":"The two universities signed an agreement [[whereby]] they would share their data.","w":"Un acuerdo «por el cual»: <i>whereby</i> + oración."},
+{"p":"I will support you [[insofar as]] I am able to.","w":"En la medida en que pueda."}]},
+{"tipo":"huecos","titulo":"Escribe el conector","instr":"Te damos la primera letra. Escribe una sola palabra.","inicial":true,"items":[
+{"p":"We were delayed by fog; [[consequently]], we missed the opening ceremony.","w":"Introduce el resultado: por consiguiente."},
+{"p":"The flat is tiny. [[Moreover]], it is a long way from the station.","w":"Añade otro argumento en la misma línea: además."},
+{"p":"The instructions were confusing. [[Nonetheless|Nevertheless]], we managed to build the wardrobe in an hour.","w":"Introduce un contraste con la frase anterior: sin embargo, aun así."},
+{"p":"Some people love the cold, [[whereas|while|whilst]] others can't stand it.","w":"Opone dos grupos: mientras que."},
+{"p":"[[Despite]] her injury, she finished the race.","w":"Detrás solo hay un nombre: <i>despite</i>, sin <i>of</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"Working from home has clear advantages. It reduces commuting, [[thereby::whereby/thereby/albeit]] cutting pollution, and it gives employees more control over their day. [[Nevertheless::Nevertheless/Albeit/Whereas]], the picture is not entirely positive.",
+"Many workers report feeling isolated, [[albeit::despite/whereby/albeit]] to varying degrees. Others find it hard to switch off, [[hence::hence/whereas/thereby]] the growing demand for clear limits. Some firms have introduced a scheme [[whereby::thereby/whereby/whereas]] no emails are sent after six. Such measures are welcome [[insofar as::albeit/despite/insofar as]] they protect people's free time. [[Notwithstanding::Although/Notwithstanding/Nonetheless]] these efforts, the debate is far from over."],
+"porque":["<i>Thereby</i> + -ing: y así reduce la contaminación.","Empieza una frase nueva que contrasta con la anterior.","<i>Albeit</i> + grupo corto: aunque en distinto grado.","<i>Hence</i> + nombre: de ahí la demanda.","Un plan «por el cual»: <i>whereby</i> + oración.","En la medida en que protegen el tiempo libre.","Sigue un nombre, no una oración: <i>notwithstanding</i>."]}
+]}

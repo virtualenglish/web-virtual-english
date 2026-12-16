@@ -1,0 +1,48 @@
+{
+"slug":"voz-pasiva","nivel":"B1","destreza":"Gramática","examenes":["B1 Preliminary","Aptis"],
+"h1":"La voz pasiva en presente y pasado","gancho":"Is made, was built, are sold. Cuando importa qué pasa y no quién lo hace.",
+"titulo":"Voz pasiva en inglés: ejercicios B1 con soluciones",
+"desc":"Ejercicios B1 de voz pasiva en inglés, en presente y pasado simple: is made, was built, uso de by y paso de activa a pasiva, con explicaciones en español.",
+"claves":"passive voice pasiva activa participio by se hace se vende",
+"intro":"Usamos la pasiva cuando lo importante es qué se hace y no quién lo hace. En español solemos decirlo con «se»: «se vende», «se construyó».",
+"reglas":[
+{"t":"Presente","d":"Am, is o are + participio.<br><i>These cars are made in Japan.</i>"},
+{"t":"Pasado","d":"Was o were + participio.<br><i>The house was built in 1900.</i>"},
+{"t":"by","d":"Solo si interesa decir quién lo hizo: <i>The book was written by a doctor.</i>"},
+{"t":"Ojo","d":"No te dejes el verbo <i>be</i>: «se habla francés» es <i>French is spoken</i>, no <i>French speaks</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Is, are, was o were?","instr":"Fíjate en el sujeto y en si la frase habla de ahora o del pasado. Cada forma se usa dos veces.","banco":["is","are","was","were"],"items":[
+{"p":"Our school [[was]] built in 1995.","w":"<i>In 1995</i> es pasado y <i>our school</i> es singular: <i>was</i>."},
+{"p":"These days a lot of paper [[is]] made from old newspapers.","w":"Habla de ahora. <i>Paper</i> es incontable, así que va en singular: <i>is</i>."},
+{"p":"The windows [[were]] broken during last night's storm.","w":"Fue anoche y <i>windows</i> es plural: <i>were</i>."},
+{"p":"Nowadays millions of emails [[are]] sent every minute.","w":"<i>Nowadays</i> indica presente y <i>emails</i> es plural: <i>are</i>."},
+{"p":"Breakfast [[is]] served until ten every day, so you still have time.","w":"Es el horario actual y <i>breakfast</i> es singular: <i>is</i>."},
+{"p":"These photos [[were]] taken by my aunt last summer.","w":"<i>Last summer</i> es pasado y <i>photos</i> es plural: <i>were</i>."},
+{"p":"My sister [[was]] born in Valencia in 2004.","w":"«Nació» se dice en pasiva y en pasado: <i>was born</i>."},
+{"p":"Today most of our clothes [[are]] made in other countries.","w":"<i>Today</i> significa «hoy en día» y <i>clothes</i> es plural: <i>are</i>."}]},
+{"tipo":"opcion","titulo":"¿Activa o pasiva?","instr":"Piensa si el sujeto hace la acción o la recibe.","items":[
+{"p":"My phone ___ on the bus yesterday.","o":["stole","was stolen","is stolen"],"a":1,"w":"El móvil no roba, lo roban. Con <i>yesterday</i>, pasiva en pasado."},
+{"p":"Someone ___ my bike last week.","o":["was taken","is taken","took"],"a":2,"w":"<i>Someone</i> hace la acción: va en activa."},
+{"p":"Rice ___ in many countries.","o":["is eaten","eats","is eating"],"a":0,"w":"El arroz no come: «se come». Pasiva en presente."},
+{"p":"The letters ___ every morning at eight.","o":["deliver","is delivered","are delivered"],"a":2,"w":"Las cartas se reparten. Sujeto plural: <i>are</i> + participio."},
+{"p":"The film was directed ___ a young woman from Chile.","o":["from","by","of"],"a":1,"w":"La persona que hace la acción va con <i>by</i>, no con <i>of</i> ni <i>from</i>."},
+{"p":"The match ___ because of the rain.","o":["was cancelled","cancelled","were cancelled"],"a":0,"w":"El partido recibe la acción y es singular: <i>was cancelled</i>."},
+{"p":"Where ___ these shoes made?","o":["do","is","are"],"a":2,"w":"En la pregunta, <i>be</i> va delante del sujeto. <i>Shoes</i> es plural."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo en pasiva","instr":"Pon el verbo entre paréntesis en pasiva, en presente o en pasado simple.","items":[
+{"p":"This bridge [[was designed]] in 1890. (design)","w":"Fecha terminada: <i>was</i> + participio."},
+{"p":"Coffee [[is grown|'s grown]] in countries with a warm climate. (grow)","w":"Es una verdad general: presente. El participio de <i>grow</i> es <i>grown</i>."},
+{"p":"The thieves [[were caught]] by the police two days ago. (catch)","w":"<i>Ago</i> indica pasado y <i>thieves</i> es plural. Participio: <i>caught</i>."},
+{"p":"My office is very tidy now because the bins [[are emptied]] every evening. (empty)","w":"Se hace cada tarde: presente. <i>Bins</i> es plural."},
+{"p":"We [[weren't invited|were not invited]] to Olga's wedding last month. (not / invite)","w":"La negativa se hace con <i>be</i>, sin <i>did</i>: <i>weren't invited</i>."},
+{"p":"Where [[was the car found]] last night? (the car / find)","w":"Pregunta: <i>was</i> + sujeto + participio. <i>Find, found, found</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Pon el verbo entre paréntesis en presente o en pasado simple. Decide si va en activa o en pasiva.","texto":[
+"These days thousands of tourists [[visit]] (visit) the chocolate factory in our town every year. It [[was opened]] (open) in 1920 by two sisters, Rosa and Clara. At first, all the chocolate [[was made]] (make) by hand, and it [[was sold]] (sell) in a little shop next door.",
+"In 1960 the old building [[was destroyed]] (destroy) by a fire, but the family [[built]] (build) a new one a year later. Today most of the work [[is done]] (do) by modern machines, but every box [[is painted]] (paint) by hand. More than five thousand boxes [[are sent]] (send) to other countries every month."],
+"porque":["Los turistas hacen la acción: activa, en presente por <i>these days</i>.","La fábrica fue abierta <i>by two sisters</i>: pasiva en pasado.","<i>At first</i> habla de los comienzos: pasado.","El chocolate se vendía: pasiva en pasado.","<i>By a fire</i> indica quién o qué causó la acción.","La familia hace la acción: activa en pasado.","<i>Today</i> indica presente y <i>work</i> es singular.","<i>Every box</i> es singular: <i>is painted</i>.","Las cajas se envían <i>every month</i>: presente y plural."]},
+{"tipo":"huecos","titulo":"De activa a pasiva","instr":"Completa la segunda frase en pasiva para que signifique lo mismo. Mantén el tiempo de la primera.","items":[
+{"orig":"People speak Portuguese in Brazil.","p":"Portuguese [[is spoken|'s spoken]] in Brazil.","w":"«Se habla»: presente en pasiva. No hace falta <i>by people</i>."},
+{"orig":"A famous chef cooked our dinner.","p":"Our dinner [[was cooked by]] a famous chef.","w":"<i>Cooked</i> es pasado: <i>was cooked</i>. El cocinero va con <i>by</i>."},
+{"orig":"They clean the rooms every day.","p":"The rooms [[are cleaned]] every day.","w":"<i>Clean</i> es presente y <i>rooms</i> es plural: <i>are cleaned</i>."},
+{"orig":"Somebody left two bags on the train.","p":"Two bags [[were left]] on the train.","w":"<i>Left</i> es pasado y <i>bags</i> es plural. El participio también es <i>left</i>."},
+{"orig":"They don't sell tickets online.","p":"Tickets [[aren't sold|are not sold]] online.","w":"Presente en negativa: <i>aren't</i> + participio."}]}
+]}

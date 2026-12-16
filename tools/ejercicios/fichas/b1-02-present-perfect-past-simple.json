@@ -1,0 +1,48 @@
+{
+"slug":"present-perfect-past-simple","nivel":"B1","destreza":"Gramática","examenes":["B1 Preliminary","Aptis"],
+"h1":"Present perfect o past simple","gancho":"«He visto» no siempre es «I have seen». Aprende a decidir.",
+"titulo":"Present perfect o past simple: ejercicios B1 con soluciones",
+"desc":"Ejercicios B1 de present perfect y past simple con corrección al instante: yet, already, since, ago y los errores típicos de quien habla español.",
+"claves":"tiempos verbales pasado have been ago since yet already",
+"truco":"present-perfect-vs-past-simple",
+"intro":"La pregunta clave es si el momento ya ha terminado. Si dices o piensas en un «cuándo» acabado, usa el past simple.",
+"reglas":[
+{"t":"Past simple","d":"Momento terminado: <i>yesterday, last week, in 2019, two days ago.</i>"},
+{"t":"Present perfect","d":"Experiencias sin fecha o algo que llega hasta ahora: <i>ever, never, yet, so far, since.</i>"},
+{"t":"El truco","d":"¿Puedes responder a «when?» con un momento acabado? Past simple."},
+{"t":"Ojo","d":"«Vivo aquí desde 2020» no va en presente: <i>I have lived here since 2020.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Con qué tiempo va?","instr":"Elige el tiempo que suele acompañar a cada expresión.","banco":["past simple","present perfect"],"items":[
+{"p":"yesterday [[past simple]]","w":"Ayer ya terminó."},
+{"p":"so far [[present perfect]]","w":"«Hasta ahora»: llega al presente."},
+{"p":"two years ago [[past simple]]","w":"<i>Ago</i> señala un momento pasado concreto."},
+{"p":"not … yet [[present perfect]]","w":"«Todavía no»: conecta con ahora."},
+{"p":"in 2019 [[past simple]]","w":"Es una fecha terminada."},
+{"p":"since Monday [[present perfect]]","w":"Desde el lunes hasta ahora."},
+{"p":"last summer [[past simple]]","w":"El verano pasado ya terminó."},
+{"p":"never in my life [[present perfect]]","w":"Tu vida sigue: es una experiencia hasta hoy."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Fíjate en la expresión de tiempo.","items":[
+{"p":"I ___ Anna yesterday at the gym.","o":["have seen","saw"],"a":1,"w":"<i>Yesterday</i> es un momento terminado: past simple."},
+{"p":"This is the first time I ___ sushi.","o":["have tried","tried"],"a":0,"w":"<i>This is the first time</i> va con present perfect, aunque en español digamos «pruebo»."},
+{"p":"We ___ in Madrid since 2015.","o":["live","have lived"],"a":1,"w":"Empezó en 2015 y sigue: present perfect con <i>since</i>."},
+{"p":"When ___ your new phone?","o":["did you buy","have you bought"],"a":0,"w":"<i>When</i> pregunta por un momento concreto del pasado: past simple."},
+{"p":"My parents ___ to London three times so far.","o":["went","have been"],"a":1,"w":"<i>So far</i> (hasta ahora) pide present perfect. Han ido y vuelto: <i>been</i>."},
+{"p":"Shakespeare ___ <i>Hamlet</i> around 1600.","o":["has written","wrote"],"a":1,"w":"Fecha terminada: past simple."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Usa el verbo entre paréntesis en present perfect o past simple. Puedes usar contracciones.","items":[
+{"p":"I [[have never been|'ve never been]] to Ireland, but I'd love to go. (never / be)","w":"Experiencia sin fecha: present perfect, con <i>never</i> entre <i>have</i> y el participio."},
+{"p":"We [[went]] to the beach last Sunday. (go)","w":"<i>Last Sunday</i>: past simple."},
+{"p":"[[Have you finished]] your homework yet? (you / finish)","w":"<i>Yet</i> en preguntas es «ya»: present perfect."},
+{"p":"Tom [[broke]] his leg two weeks ago. (break)","w":"<i>Ago</i> siempre con past simple."},
+{"p":"My sister [[has worked|'s worked|has been working|'s been working]] in that shop since June. (work)","w":"Empezó en junio y sigue. También vale <i>has been working</i>."},
+{"p":"I [[didn't see|did not see]] you at school yesterday. (not / see)","w":"<i>Yesterday</i>: past simple. Con <i>didn't</i>, el verbo va en infinitivo."}]},
+{"tipo":"texto","titulo":"Completa el correo","instr":"Usa el verbo entre paréntesis en present perfect o past simple.","texto":[
+"Hi Ben,",
+"I [[have just arrived|'ve just arrived]] (just / arrive) home from Lisbon! We [[had|have had|'ve had]] (have) an amazing time. On the first day we [[visited]] (visit) the castle and [[ate]] (eat) some custard tarts. I [[have never tasted|'ve never tasted]] (never / taste) anything so good in my life!",
+"[[Have you ever been]] (you / ever / be) to Portugal? My aunt [[has lived|'s lived|has been living|'s been living]] (live) there since 2012, so last week we [[stayed]] (stay) at her house. I [[haven't unpacked|have not unpacked|'ve not unpacked]] (not / unpack) my suitcase yet, but I [[have already chosen|'ve already chosen]] (already / choose) the best photos to show you!"],
+"porque":["<i>Just</i> (acabar de): present perfect.","El viaje ya terminó: past simple. También vale <i>we've had</i>, porque acabas de volver.","<i>On the first day</i>: momento terminado.","Sigue contando lo que pasó ese día.","<i>Never… in my life</i>: experiencia hasta hoy.","<i>Have you ever been to…?</i> pregunta por una experiencia.","Vive allí desde 2012 y sigue.","<i>Last week</i>: past simple.","<i>Not… yet</i>: todavía no.","<i>Already</i> (ya): present perfect."]},
+{"tipo":"opcion","titulo":"Cuidado con la traducción","instr":"¿Cómo se dice en inglés?","items":[
+{"p":"Son las ocho de la tarde: «Esta mañana he desayunado tarde.»","o":["I had breakfast late this morning.","I have had breakfast late this morning."],"a":0,"w":"La mañana ya ha terminado, así que past simple aunque en español digas «he desayunado»."},
+{"p":"«Vivo aquí desde 2020.»","o":["I live here since 2020.","I have lived here since 2020."],"a":1,"w":"Con <i>since</i> y algo que sigue, present perfect, no presente."},
+{"p":"«¿Cuándo has llegado?»","o":["When have you arrived?","When did you arrive?"],"a":1,"w":"<i>When</i> pregunta por un momento concreto: past simple."},
+{"p":"«Todavía no he comido.»","o":["I haven't eaten yet.","I haven't eaten already."],"a":0,"w":"En negativa, «todavía» es <i>yet</i>, al final de la frase."}]}
+]}

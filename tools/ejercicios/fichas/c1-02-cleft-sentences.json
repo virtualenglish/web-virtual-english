@@ -1,0 +1,48 @@
+{
+"slug":"cleft-sentences","nivel":"C1","destreza":"Gramática","examenes":["C1 Advanced"],"truco":"cleft-sentences",
+"h1":"Cleft sentences","gancho":"What I need is… It was Ana who… Pon el foco justo donde quieres.",
+"titulo":"Cleft sentences en inglés: ejercicios C1 con soluciones",
+"desc":"Ejercicios de cleft sentences para C1: it was… who, what I need is, all I want, the reason why. Corrección al instante y explicaciones en español.",
+"claves":"oraciones hendidas enfasis it is that what all the reason emphasis",
+"intro":"Una cleft sentence parte una frase en dos para destacar una idea. En español haces algo parecido: «lo que necesito es…», «fue Ana quien…».",
+"reglas":[
+{"t":"It + be + foco","d":"Destaca una persona, cosa o momento: <i>It was Ana who paid. It was in May that we met.</i>"},
+{"t":"What… is / was","d":"«Lo que…»: <i>What I need is a holiday.</i> Para acciones: <i>What he did was resign.</i>"},
+{"t":"All, the thing, the reason","d":"<i>All I want is some peace. The reason I left was the noise.</i>"},
+{"t":"Ojo","d":"«Lo que» es <i>what</i>, no <i>that</i>. Y con <i>it</i> el verbo va en singular: <i>It was my parents who paid.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige la letra que completa cada frase. Cada letra se usa una vez.","opciones":["who found the leak, not the plumber.","is that nobody told us about the change.","is a good night's sleep.","was call the fire brigade.","that he passed his driving test."],"items":[
+{"p":"What I need right now [[C]]","w":"<i>What I need is</i> + sustantivo: lo que necesito es…"},
+{"p":"The first thing they did [[D]]","w":"Detrás de <i>the thing they did was</i> va el infinitivo, normalmente sin <i>to</i>."},
+{"p":"It was my neighbour [[A]]","w":"Destaca a la persona: <i>it was</i> + persona + <i>who</i>."},
+{"p":"What annoys me [[B]]","w":"Si destacas un hecho entero, usa <i>is that</i> + oración."},
+{"p":"It was only at the fourth attempt [[E]]","w":"Destaca el momento: <i>it was… that</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"It was Clara ___ came up with the idea.","o":["who","which","what"],"a":0,"w":"El foco es una persona: <i>who</i>."},
+{"p":"___ really surprised me was his reaction.","o":["That","What","Which"],"a":1,"w":"«Lo que me sorprendió» es <i>what surprised me</i>."},
+{"p":"It was in Lisbon ___ they first met.","o":["which","what","that"],"a":2,"w":"Si el foco es un lugar con preposición, sigue <i>that</i>."},
+{"p":"What he did was ___ the door and walk away.","o":["close","closing","closed"],"a":0,"w":"<i>What he did was</i> + infinitivo, igual que <i>walk</i>."},
+{"p":"It ___ my grandparents who raised me.","o":["were","are","was"],"a":2,"w":"El sujeto gramatical es <i>it</i>: singular, aunque el foco sea plural."},
+{"p":"What the company needs ___ more staff.","o":["it is","is","there is"],"a":1,"w":"<i>What the company needs</i> ya es el sujeto; no añadas <i>it</i>."},
+{"p":"The reason why I'm calling ___ I've lost my card.","o":["is that","it is that","that"],"a":0,"w":"<i>The reason… is that</i>: hace falta el verbo, pero no otro sujeto."}]},
+{"tipo":"huecos","titulo":"Completa con la palabra que falta","instr":"Elige una palabra. Cada una se usa dos veces. Para personas, usa who.","banco":["it","that","what","who"],"items":[
+{"p":"Don't blame me: [[it]] was Leo who left the gate open.","w":"La estructura es <i>it was… who</i>; el sujeto <i>it</i> es obligatorio."},
+{"p":"I don't mind the noise; [[what]] I can't stand is the smell.","w":"«Lo que no soporto»: <i>what I can't stand</i>."},
+{"p":"It's the small details [[that]] make this hotel special.","w":"El foco son cosas: <i>that</i>."},
+{"p":"It was Dr Patel [[who]] first noticed the pattern.","w":"El foco es una persona: <i>who</i>."},
+{"p":"After all that work, [[what]] they did was cancel the project.","w":"«Lo que hicieron fue…»: <i>what they did was</i>."},
+{"p":"Is [[it]] the price that worries you, or the quality?","w":"Pregunta con <i>it is… that</i>: se invierten <i>is</i> e <i>it</i>."},
+{"p":"It wasn't until the lights came on [[that]] we saw the mess.","w":"<i>It wasn't until… that</i>: no fue hasta que…"},
+{"p":"It's the head of year [[who]] you need to speak to.","w":"<i>The head of year</i> es una persona: <i>who</i>."}]},
+{"tipo":"huecos","titulo":"Cambia el foco","instr":"Completa la segunda frase para que signifique lo mismo. Faltan entre una y tres palabras.","items":[
+{"orig":"I love the silence in this place.","p":"What [[I love]] about this place is the silence.","w":"<i>What I love about…</i>: lo que me encanta de…"},
+{"orig":"Maya designed the logo, not Josh.","p":"It [[was Maya who|was Maya that]] designed the logo, not Josh.","w":"Verbo en pasado, así que <i>it was</i>; después <i>who</i> (o <i>that</i>)."},
+{"orig":"He only wants a bit of respect.","p":"All [[he wants is]] a bit of respect.","w":"<i>All he wants</i> ya incluye la idea de «solo»."},
+{"orig":"I didn't notice the mistake until I got home.","p":"It wasn't until I got home that [[I noticed]] the mistake.","w":"La negación pasa a <i>it wasn't</i>; el otro verbo va en afirmativo."},
+{"orig":"They moved the whole event online.","p":"What they did [[was move|was to move]] the whole event online.","w":"El pasado lo marca <i>did… was</i>; <i>move</i> va en infinitivo."},
+{"orig":"We postponed the trip because of the storm.","p":"The reason [[we postponed|why we postponed|that we postponed|for postponing]] the trip was the storm.","w":"<i>The reason (why)</i> + sujeto + verbo + <i>was</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"When people ask why I left the city, they expect a dramatic story. In fact, [[it::what/it/which]] was a broken lift that changed my life. I lived on the ninth floor, and [[what::that/which/what]] I hated most was carrying the shopping upstairs. One evening, it was my elderly neighbour [[who::who/which/what]] suggested looking for a house in the country.",
+"It was not until I visited a small village [[that::what/which/that]] I felt calm again. All I [[did::did/made/was]] that afternoon was sit by the river and listen. The reason I stayed [[was::it was/was/were]] not the price of the houses but the people. What I miss now [[is::it is/are/is]] the cinema, but I can live with that."],
+"porque":["<i>It was… that</i>: el foco es <i>a broken lift</i>.","«Lo que más odiaba»: <i>what I hated most</i>.","El foco es una persona: <i>who</i>.","<i>It was not until… that</i>.","<i>All I did was</i> + infinitivo: lo único que hice fue…","<i>The reason</i> es singular y ya es el sujeto: no añadas <i>it</i>.","<i>What I miss</i> es el sujeto, y <i>the cinema</i> es singular: <i>is</i>."]}
+]}

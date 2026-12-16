@@ -1,0 +1,43 @@
+{
+"slug":"tercer-condicional","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Tercer condicional","gancho":"¿If I would have known? No. Habla del pasado que no ocurrió sin tropezar con los verbos.",
+"titulo":"Tercer condicional en inglés: ejercicios B2 con soluciones",
+"desc":"Ejercicios del tercer condicional en inglés para B2: if + past perfect y would have + participio, con corrección al instante y explicaciones en español.",
+"claves":"third conditional condicionales if past perfect would have hipótesis pasado",
+"intro":"El tercer condicional imagina un pasado distinto: algo ocurrió (o no), ya no se puede cambiar y piensas en qué habría pasado.",
+"reglas":[
+{"t":"La forma","d":"If + past perfect, would have + participio.<br><i>If I had known, I would have called.</i>"},
+{"t":"Otros resultados","d":"Con <i>might have</i> o <i>could have</i> el resultado es solo posible: <i>If we'd run, we might have caught it.</i>"},
+{"t":"¿Qué es 'd?","d":"Delante de un participio es <i>had</i>: <i>I'd known.</i> Delante de <i>have</i> es <i>would</i>: <i>I'd have called.</i>"},
+{"t":"Ojo","d":"«Si hubiera sabido» no lleva <i>would</i> en inglés: <i>if I had known</i>, no <i>if I would have known</i>."}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige la letra que completa cada frase. Cada una se usa una vez.","opciones":["I would have brought a coat.","she wouldn't have burnt the rice.","we wouldn't have got lost.","I would have sent you a card.","he wouldn't have missed his flight."],"items":[
+{"p":"If I'd known it was your birthday, [[D]]","w":"No lo sabía y no mandé nada: imaginas el pasado contrario."},
+{"p":"If we'd checked the map, [[C]]","w":"No miramos el mapa y nos perdimos."},
+{"p":"If she hadn't been on the phone, [[B]]","w":"Estaba al teléfono y se le quemó el arroz."},
+{"p":"If he'd set his alarm, [[E]]","w":"No puso la alarma y perdió el vuelo."},
+{"p":"If I'd seen the weather forecast, [[A]]","w":"No vi el pronóstico y salí sin abrigo."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"If you ___ me, I would have helped you.","o":["would have asked","had asked","have asked"],"a":1,"w":"Detrás de <i>if</i> va el past perfect, sin <i>would</i>."},
+{"p":"We ___ the concert if the train hadn't been late.","o":["wouldn't have missed","hadn't missed","didn't miss"],"a":0,"w":"Es el resultado imaginario en el pasado: <i>wouldn't have</i> + participio."},
+{"p":"If Tom hadn't told me, I ___ out.","o":["had never found","will never find","would never have found"],"a":2,"w":"Resultado que no ocurrió: <i>would have</i> + participio. <i>Never</i> va en medio."},
+{"p":"She might ___ the job if she had prepared for the interview.","o":["have got","had got","got"],"a":0,"w":"Detrás de un modal va siempre <i>have</i>, nunca <i>had</i>."},
+{"p":"I'd have cooked more food if I ___ you were all coming.","o":["have known","would have known","had known"],"a":2,"w":"<i>If</i> va en medio, pero la regla no cambia: past perfect detrás."},
+{"p":"If she'd arrived on time, she'd have met my cousin. The second <i>'d</i> is short for ___.","o":["had","would","did"],"a":1,"w":"Le sigue <i>have met</i>, así que es <i>would</i>. El primero es <i>had</i>."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Forma el tercer condicional con el verbo entre paréntesis. En la parte del resultado usa would. Puedes usar contracciones.","items":[
+{"p":"If you [[had told|'d told]] me you were in town, I would have invited you to dinner. (tell)","w":"Condición en el pasado: <i>had</i> + participio."},
+{"p":"I [[wouldn't have bought|would not have bought|'d not have bought]] these shoes if I had known how uncomfortable they were. (not / buy)","w":"Sí los compré. El resultado contrario es <i>wouldn't have bought</i>."},
+{"p":"If they [[hadn't closed|had not closed|'d not closed]] the road, we would have arrived by six. (not / close)","w":"La cortaron. Lo imaginas al revés: <i>hadn't</i> + participio."},
+{"p":"If we had booked earlier, we [[would have paid|'d have paid]] less for the tickets. (pay)","w":"Resultado que no ocurrió: <i>would have</i> + participio."},
+{"p":"What [[would you have done]] if you had lost your passport? (you / do)","w":"En la pregunta, el sujeto va entre <i>would</i> y <i>have</i>."},
+{"p":"If the café [[had been|'d been]] open, we would have stopped for breakfast. (be)","w":"El café estaba cerrado: <i>had been</i> detrás de <i>if</i>."}]},
+{"tipo":"huecos","titulo":"Imagina el pasado contrario","instr":"Completa la segunda frase con el tercer condicional. Usa los verbos de la primera y would o wouldn't en el resultado.","items":[
+{"orig":"I didn't hear the phone, so I didn't answer it.","p":"If I [[had heard|'d heard]] the phone, I [[would have answered|'d have answered]] it.","w":"Dos negativas reales se convierten en dos afirmativas imaginarias."},
+{"orig":"The restaurant was full, so we ate at home.","p":"If the restaurant [[hadn't been|had not been|'d not been]] full, we [[wouldn't have eaten|would not have eaten|'d not have eaten]] at home.","w":"Dos afirmativas reales pasan a dos negativas imaginarias."},
+{"orig":"Nadia passed because you helped her.","p":"Nadia [[wouldn't have passed|would not have passed]] if you [[hadn't helped|had not helped|'d not helped]] her.","w":"Aquí el resultado va primero, pero el past perfect sigue junto a <i>if</i>."},
+{"orig":"Leo fell because he was running.","p":"If Leo [[hadn't been|had not been|'d not been]] running, he [[wouldn't have fallen|would not have fallen|'d not have fallen]].","w":"<i>Was running</i> retrocede a <i>had been running</i>, aquí en negativa."}]},
+{"tipo":"texto","titulo":"Completa el texto: The wrong train","instr":"Forma el tercer condicional con los verbos entre paréntesis. Usa would en el resultado.","texto":[
+"Two summers ago I got on the wrong train. If I [[had looked|'d looked]] (look) at the screen, I [[would have seen|'d have seen]] (see) that it was going to Leeds, not Bristol. I only noticed when we were already moving.",
+"Next to me sat a woman called Priya, who ran a small bakery. We started talking, and by the end of the journey she had offered me a job. If I [[hadn't made|had not made|'d not made]] (not / make) that mistake, I [[would never have met|'d never have met|never would have met]] (never / meet) her. And if my phone [[hadn't died|had not died|'d not died]] (not / die), I [[would have called|'d have called]] (call) a friend instead of talking to a stranger."],
+"porque":["No miró la pantalla: <i>if</i> + past perfect.","Resultado que no ocurrió: <i>would have</i> + participio.","Sí cometió el error. Lo contrario es <i>hadn't made</i>.","<i>Never</i> va entre <i>would</i> y <i>have</i>.","El móvil se apagó. Lo contrario es <i>hadn't died</i>.","Resultado imaginario: <i>would have called</i>."]}
+]}

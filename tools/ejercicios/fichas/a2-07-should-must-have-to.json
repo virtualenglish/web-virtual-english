@@ -1,0 +1,47 @@
+{
+"slug":"should-must-have-to","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Should, must y have to","gancho":"Mustn't y don't have to no son lo mismo: uno prohíbe y el otro no.",
+"titulo":"Should, must y have to: ejercicios A2 con soluciones",
+"desc":"Ejercicios de should, must, have to, mustn't y don't have to para A2: consejos, obligaciones y prohibiciones, con corrección al instante y explicaciones.",
+"claves":"modales modal verbs obligación consejo prohibición mustn't don't have to shouldn't deber tener que",
+"intro":"Con estos verbos das consejos, hablas de obligaciones y prohíbes cosas. Lo difícil llega con las negativas.",
+"reglas":[
+{"t":"should","d":"Consejo: es buena idea.<br><i>You should drink more water. You shouldn't drive so fast.</i>"},
+{"t":"must y have to","d":"Obligación: <i>You must stop at a red light. I have to wear a uniform.</i> Su pasado es <i>had to</i>."},
+{"t":"mustn't","d":"Prohibición: no se puede hacer.<br><i>You mustn't park here.</i>"},
+{"t":"Ojo","d":"<i>Don't have to</i> significa «no hace falta», no «no debes». Y detrás de <i>must</i> y <i>should</i> no va <i>to</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Prohibido o no hace falta?","instr":"Elige mustn't si está prohibido y don't have to si no es necesario. Cada uno se usa cuatro veces.","banco":["mustn't","don't have to"],"items":[
+{"p":"You [[mustn't]] use your phone during the exam. It's against the rules.","w":"Va contra las normas: está prohibido."},
+{"p":"You [[don't have to]] bring any food. We have lots.","w":"Hay comida de sobra, así que no hace falta."},
+{"p":"It's Sunday, so I [[don't have to]] get up early.","w":"Nadie te lo prohíbe: simplemente no es necesario."},
+{"p":"This is a hospital. You [[mustn't]] smoke here.","w":"En un hospital fumar está prohibido."},
+{"p":"The museum is free, so we [[don't have to]] pay.","w":"La entrada es gratis: no hay obligación de pagar."},
+{"p":"You [[mustn't]] tell Dad about the party! It's a surprise.","w":"Si lo cuentas, estropeas la sorpresa: no puedes hacerlo."},
+{"p":"You [[don't have to]] wear a tie, but you can if you want.","w":"<i>You can if you want</i> demuestra que es opcional."},
+{"p":"Stop! You [[mustn't]] touch that. It's dangerous.","w":"Hay peligro, así que se prohíbe."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Piensa en el significado y en la forma: solo una opción vale.","items":[
+{"p":"You look tired. You ___ go to bed early tonight.","o":["should","should to","don't have to"],"a":0,"w":"Es un consejo. Detrás de <i>should</i> no va <i>to</i>."},
+{"p":"You ___ wear a seat belt in the car. It's the law.","o":["shouldn't","must","don't have to"],"a":1,"w":"Es la ley, así que es una obligación: <i>must</i>."},
+{"p":"My sister ___ work on Saturdays. Her shop is open all week.","o":["must to","have to","has to"],"a":2,"w":"Con <i>my sister</i>, <i>has to</i>. <i>Must</i> nunca lleva <i>to</i>."},
+{"p":"___ to wear a uniform at your school?","o":["Must you","Do you have","Should you"],"a":1,"w":"El <i>to</i> te da la pista: <i>do you have to…?</i>"},
+{"p":"You have a headache? Then you ___ look at a screen all day.","o":["should","must","shouldn't"],"a":2,"w":"Aconsejas no hacerlo: <i>shouldn't</i>."},
+{"p":"What do you think I ___ buy for her birthday?","o":["should","have","ought"],"a":0,"w":"Pides consejo. <i>Have</i> y <i>ought</i> necesitarían <i>to</i>."}]},
+{"tipo":"huecos","titulo":"Escribe la forma de have to","instr":"Usa have to en afirmativa, negativa o pregunta, en presente o pasado. Si hay un sujeto entre paréntesis, inclúyelo.","items":[
+{"p":"Luis is a baker. He [[has to]] start work at five every morning.","w":"Con <i>he</i>, <i>have</i> cambia a <i>has</i>."},
+{"p":"We [[don't have to|do not have to]] go to school tomorrow. It's a holiday.","w":"Es festivo, así que no hay obligación. La negativa usa <i>don't</i>."},
+{"p":"[[Do you have to]] cook tonight, or is it Marco's turn? (you)","w":"La pregunta se forma con <i>do</i>: <i>do you have to…?</i>"},
+{"p":"Yesterday I [[had to]] walk home because there were no buses.","w":"<i>Yesterday</i> pide el pasado: <i>had to</i>."},
+{"p":"My grandmother stopped working last year, so now she [[doesn't have to|does not have to]] get up early.","w":"Ya no trabaja. Con <i>she</i>, <i>doesn't</i>, y <i>have</i> no lleva <i>-s</i>."},
+{"p":"[[Does Anna have to]] travel a lot for her job? (Anna)","w":"Con <i>Anna</i>, la pregunta lleva <i>does</i> y el verbo vuelve a <i>have</i>."}]},
+{"tipo":"texto","titulo":"Completa el mensaje","instr":"Nuria da consejos a Sam, que empieza a trabajar en una cafetería. Elige la opción correcta en cada hueco.","texto":[
+"Hi Sam! Congratulations on your new job at the café! You [[have to::has to/have to/must to]] be there at half past seven, because the café opens at eight. You [[mustn't::mustn't/don't have to/must]] be late: the boss gets really angry!",
+"You [[don't have to::mustn't/doesn't have to/don't have to]] buy a uniform, because they give you one. And you [[must::must/must to/don't have to]] wash your hands before you touch the food. It's the most important rule in the kitchen.",
+"If you have a problem, you [[should::shouldn't/should/ought]] talk to Rosa. She's very kind. You [[shouldn't::should/shouldn't to/shouldn't]] worry too much: the first day is always difficult. Good luck!"],
+"porque":["Es una obligación. Con <i>you</i>, <i>have to</i>.","El jefe se enfada: no puedes llegar tarde.","Te dan uno, así que no hace falta comprarlo.","Es una norma de la cocina. <i>Must</i> va sin <i>to</i>.","Es un consejo: hablar con Rosa es buena idea.","Aconseja no preocuparse: <i>shouldn't</i> + infinitivo."]},
+{"tipo":"parejas","titulo":"¿Qué significa cada cartel?","instr":"Une cada cartel con su explicación. Usa cada letra una vez.","opciones":["You don't have to pay.","You should walk carefully.","You mustn't make any noise.","You mustn't go in if you don't work here."],"items":[
+{"p":"STAFF ONLY [[D]]","w":"<i>Staff</i> es el personal: el resto tiene prohibido entrar."},
+{"p":"FREE ENTRY [[A]]","w":"La entrada es gratis: no hace falta pagar."},
+{"p":"SILENCE, PLEASE [[C]]","w":"Pide silencio: prohíbe hacer ruido."},
+{"p":"WET FLOOR [[B]]","w":"El suelo está mojado: es un consejo para no caerse."}]}
+]}

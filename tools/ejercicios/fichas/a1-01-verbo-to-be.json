@@ -1,0 +1,45 @@
+{
+"slug":"verbo-to-be","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"El verbo to be","gancho":"¿I am, she is o they are? El primer verbo que necesitas en inglés.",
+"titulo":"Verbo to be en inglés: ejercicios A1 con soluciones",
+"desc":"Practica el verbo to be en presente (am, is, are) en afirmativa, negativa y pregunta con ejercicios A1 corregidos al instante y explicados en español.",
+"claves":"ser estar am is are isn't aren't presente verb to be",
+"intro":"En inglés «ser» y «estar» son el mismo verbo: <i>to be</i>. Solo tienes que elegir entre tres formas en presente.",
+"reglas":[
+{"t":"am, is, are","d":"<i>I am, you are, he/she/it is, we are, they are.</i><br>Corto: <i>I'm, you're, she's.</i>"},
+{"t":"Negativa","d":"Añade <i>not</i>: <i>I'm not, he isn't, they aren't.</i>"},
+{"t":"Pregunta","d":"El verbo va delante del sujeto: <i>Are you ready? Is she at home?</i>"},
+{"t":"Ojo","d":"La edad, el hambre y el frío van con <i>be</i>: <i>I'm 20, I'm hungry, I'm cold.</i> Y no olvides el sujeto: <i>It is late.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Am, is o are?","instr":"Elige la forma correcta del verbo to be.","banco":["am","is","are"],"items":[
+{"p":"I [[am]] Spanish.","w":"Con <i>I</i> siempre va <i>am</i>."},
+{"p":"My sister [[is]] a nurse.","w":"<i>My sister</i> equivale a <i>she</i>: <i>is</i>."},
+{"p":"We [[are]] at home.","w":"Con <i>we</i> va <i>are</i>."},
+{"p":"It [[is]] cold today.","w":"Para hablar del tiempo usamos <i>it is</i>."},
+{"p":"You [[are]] late.","w":"Con <i>you</i> va <i>are</i>, tanto para «tú» como para «vosotros»."},
+{"p":"My keys [[are]] on the table.","w":"<i>My keys</i> es plural, igual que <i>they</i>: <i>are</i>."},
+{"p":"David and I [[are]] good friends.","w":"<i>David and I</i> equivale a <i>we</i>: <i>are</i>."},
+{"p":"The film [[is]] very long.","w":"<i>The film</i> equivale a <i>it</i>: <i>is</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"I ___ hungry. Let's eat!","o":["have","am","is"],"a":1,"w":"«Tener hambre» se dice con <i>be</i>: <i>I am hungry</i>."},
+{"p":"My brother ___ 20 years old.","o":["is","has","are"],"a":0,"w":"La edad va con <i>be</i>, no con <i>have</i>."},
+{"p":"“Where's Ana?” “___ at work.”","o":["Is","She","She's"],"a":2,"w":"En inglés hacen falta el sujeto y el verbo: <i>she's</i>."},
+{"p":"___ your parents at home?","o":["Is","Do","Are"],"a":2,"w":"<i>Your parents</i> es plural: <i>are</i>. Con <i>be</i> no se usa <i>do</i>."},
+{"p":"This bag ___ mine. It's Laura's.","o":["isn't","aren't","not"],"a":0,"w":"<i>This bag</i> es singular. <i>Not</i> necesita el verbo delante."},
+{"p":"“Are you tired?” “Yes, ___.”","o":["I'm","I am","am"],"a":1,"w":"En la respuesta corta afirmativa no se contrae: <i>Yes, I am</i>."}]},
+{"tipo":"huecos","titulo":"Escribe la negativa","instr":"Completa con el verbo to be en presente y en negativa. Puedes usar contracciones.","items":[
+{"p":"I [[am not|'m not]] English. I'm Spanish.","w":"Con <i>I</i>: <i>am not</i> o <i>'m not</i>. Aquí <i>not</i> no se contrae."},
+{"p":"Marta [[isn't|is not|'s not]] at school today. She's ill.","w":"<i>Marta</i> equivale a <i>she</i>: <i>isn't</i>."},
+{"p":"We [[aren't|are not|'re not]] ready. Wait a minute, please.","w":"Con <i>we</i>: <i>aren't</i>."},
+{"p":"It [[isn't|is not|'s not]] expensive. It's only two euros.","w":"Con <i>it</i>: <i>isn't</i>."},
+{"p":"“I like your shoes.” “Thanks, but they [[aren't|are not|'re not]] new.”","w":"Con <i>they</i>: <i>aren't</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe el verbo to be en presente y en afirmativa. Puedes usar contracciones.","texto":[
+"Hi! My name [[is|'s]] Pablo and I [[am|'m]] 25 years old. I [[am|'m]] from Seville, but now I live in Dublin. Dublin [[is|'s]] a great city, but it [[is|'s]] cold in winter!",
+"I live with Emma and Jack. They [[are|'re]] very nice. Emma [[is|'s]] a teacher and Jack [[is|'s]] a cook. Our flat [[is|'s]] small, but we [[are|'re]] happy here."],
+"porque":["<i>My name</i> equivale a <i>it</i>: <i>is</i>.","La edad va con <i>be</i>, y con <i>I</i> es <i>am</i>.","Para decir de dónde eres: <i>I am from…</i>","<i>Dublin</i> equivale a <i>it</i>: <i>is</i>.","El tiempo que hace se expresa con <i>it is</i>.","Con <i>they</i> va <i>are</i>.","<i>Emma</i> equivale a <i>she</i>: <i>is</i>.","<i>Jack</i> equivale a <i>he</i>: <i>is</i>.","<i>Our flat</i> es una sola cosa: <i>is</i>.","Con <i>we</i> va <i>are</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Elige la letra que corresponde.","opciones":["I'm 19.","Yes, they are.","No, she isn't. She's a doctor.","They're in my bag."],"items":[
+{"p":"Where are my glasses? [[D]]","w":"<i>Where</i> pregunta por un lugar: <i>in my bag</i>."},
+{"p":"How old are you? [[A]]","w":"<i>How old</i> pregunta la edad, que va con <i>be</i>."},
+{"p":"Is Sara a student? [[C]]","w":"<i>Sara</i> es <i>she</i>: la respuesta corta es <i>she isn't</i>."},
+{"p":"Are your friends Italian? [[B]]","w":"<i>Your friends</i> es <i>they</i>: <i>Yes, they are</i>."}]}
+]}

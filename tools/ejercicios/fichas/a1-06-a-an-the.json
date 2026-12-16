@@ -1,0 +1,44 @@
+{
+"slug":"a-an-the","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"Artículos: a, an, the","gancho":"¿A, an, the o nada? Dónde va cada artículo y dónde sobra.",
+"titulo":"A, an, the: ejercicios de artículos A1 con soluciones",
+"desc":"Practica los artículos a, an y the, y cuándo no hace falta artículo, con ejercicios de inglés A1 corregidos al instante y con explicaciones en español.",
+"claves":"artículos articles determinado indeterminado un una el la zero article",
+"intro":"El inglés usa menos artículos que el español en unos casos y más en otros. Aquí tienes los más frecuentes.",
+"reglas":[
+{"t":"A, an","d":"Una cosa cualquiera. <i>A</i> ante sonido de consonante; <i>an</i> ante sonido de vocal: <i>a car, an egg.</i>"},
+{"t":"The","d":"Algo concreto que los dos conocemos, o único: <i>Close the door. The sun is hot.</i>"},
+{"t":"Sin artículo","d":"Cosas en general, idiomas, comidas del día y <i>at home, at night, by bus.</i>"},
+{"t":"Ojo","d":"Las profesiones llevan <i>a/an</i>: <i>I'm a nurse.</i> Y «me gusta la música» es <i>I like music</i>, sin <i>the</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿A o an?","instr":"Fíjate en el sonido, no en la letra.","banco":["a","an"],"items":[
+{"p":"[[an]] apple","w":"<i>Apple</i> empieza por sonido de vocal."},
+{"p":"[[a]] banana","w":"<i>Banana</i> empieza por sonido de consonante."},
+{"p":"[[an]] hour","w":"La h de <i>hour</i> no suena, así que empieza por vocal."},
+{"p":"[[a]] university","w":"<i>University</i> suena «yu-», que cuenta como consonante."},
+{"p":"[[an]] old car","w":"Cuenta la palabra que va justo detrás: <i>old</i>, con sonido de vocal."},
+{"p":"[[a]] yellow umbrella","w":"Cuenta <i>yellow</i>, que empieza por sonido de consonante."},
+{"p":"[[an]] English teacher","w":"<i>English</i> empieza por sonido de vocal."},
+{"p":"[[a]] hotel","w":"La h de <i>hotel</i> sí suena."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"El guion (–) significa que no hace falta artículo.","items":[
+{"p":"What time do you have ___ breakfast?","o":["–","the","a"],"a":0,"w":"Las comidas del día van sin artículo: <i>have breakfast</i>."},
+{"p":"My favourite subject is ___ history.","o":["the","a","–"],"a":2,"w":"Las asignaturas van sin artículo en inglés."},
+{"p":"Nuria is at ___ home today.","o":["the","–","an"],"a":1,"w":"«En casa» es <i>at home</i>, sin artículo."},
+{"p":"We've got a dog and a cat. ___ dog is black.","o":["A","The","–"],"a":1,"w":"Ya sabemos de qué perro hablamos: <i>the</i>."},
+{"p":"___ sun is very hot today.","o":["A","–","The"],"a":2,"w":"Solo hay un sol: <i>the sun</i>."},
+{"p":"It's cold in here. Can you close ___ door, please?","o":["the","–","an"],"a":0,"w":"Los dos sabemos qué puerta es: <i>the</i>."},
+{"p":"We go to the mountains a lot because we love ___ nature.","o":["the","a","–"],"a":2,"w":"<i>Nature</i> en general va sin artículo, aunque digamos «la naturaleza»."}]},
+{"tipo":"huecos","titulo":"Completa con a, an, the o nada","instr":"El guion (–) significa que no hace falta artículo.","banco":["a","an","the","–"],"items":[
+{"p":"I've got [[a]] sister. Her name is Carla.","w":"La mencionas por primera vez: <i>a</i>."},
+{"p":"Can you pass me [[the]] salt, please?","w":"Es la sal concreta que hay en la mesa: <i>the</i>."},
+{"p":"My brother wants to be [[an]] engineer.","w":"Las profesiones llevan <i>a/an</i>, y <i>engineer</i> empieza por vocal."},
+{"p":"My flat is in [[the]] centre of the city.","w":"Cada ciudad tiene un centro: <i>the centre</i>."},
+{"p":"I go to work by [[–]] bus.","w":"<i>By</i> + transporte va sin artículo."},
+{"p":"Marcos speaks [[–]] Italian.","w":"Los idiomas van sin artículo."},
+{"p":"It's three o'clock in [[the]] morning!","w":"Las partes del día: <i>in the morning, in the afternoon</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige a, an, the o un guion (–) si no hace falta artículo.","banco":["a","an","the","–"],"texto":[
+"I live in [[a]] small flat with my friend Ruth. In [[the]] kitchen there's [[an]] old table, and we have [[–]] dinner there every day.",
+"Ruth is [[a]] nurse, like her mother. She works at [[–]] night, so she sleeps in [[the]] afternoon.",
+"Today is Sunday and we're at [[–]] home. There's [[a]] new film on TV, and Ruth always asks me the same question: “What's [[the]] name of that actor?”"],
+"porque":["Primera vez que hablas del piso: <i>a</i>.","Es la cocina de ese piso, ya sabemos cuál: <i>the</i>.","Primera mención, y <i>old</i> empieza por vocal: <i>an</i>.","Las comidas del día van sin artículo.","Las profesiones llevan <i>a/an</i>.","Se dice <i>at night</i>, sin artículo.","Se dice <i>in the afternoon</i>, con <i>the</i>.","Se dice <i>at home</i>, sin artículo.","Primera mención de la película: <i>a</i>.","Es el nombre concreto de ese actor: <i>the</i>."]}
+]}

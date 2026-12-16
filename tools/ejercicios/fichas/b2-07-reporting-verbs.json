@@ -1,0 +1,43 @@
+{
+"slug":"reporting-verbs","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Reporting verbs: deny, refuse, accuse, suggest","gancho":"He suggested me to go… no. Cada verbo pide su propia estructura.",
+"titulo":"Reporting verbs en inglés: ejercicios B2 con soluciones",
+"desc":"Ejercicios B2 de reporting verbs: deny doing, refuse to do, accuse someone of, suggest y más, con corrección al instante y explicaciones en español.",
+"claves":"reported speech estilo indirecto verbos gerundio infinitivo admit apologise advise offer promise",
+"intro":"En vez de repetir <i>said</i> y <i>told</i>, un buen verbo resume lo que alguien dijo. El truco está en saber qué va detrás.",
+"reglas":[
+{"t":"+ to + infinitivo","d":"<i>offer, promise, refuse to do</i>. Con persona: <i>advise, remind, persuade, warn someone to do.</i>"},
+{"t":"+ -ing","d":"<i>deny, admit, suggest, recommend doing.</i><br><i>She denied taking it.</i>"},
+{"t":"+ preposición + -ing","d":"<i>accuse someone of, blame someone for, apologise for, insist on, congratulate someone on.</i>"},
+{"t":"Ojo","d":"<i>Suggest</i> nunca lleva persona + <i>to</i>. Di <i>He suggested going</i> o <i>He suggested that I go.</i>"}],
+"actividades":[
+{"tipo":"opcion","titulo":"¿Qué va detrás?","instr":"Elige la única opción correcta.","items":[
+{"p":"Marco denied ___ the window.","o":["to break","breaking","break"],"a":1,"w":"<i>Deny</i> + -ing: negar haber hecho algo."},
+{"p":"The manager refused ___ us a refund.","o":["to give","giving","give"],"a":0,"w":"<i>Refuse</i> + <i>to</i> + infinitivo: negarse a."},
+{"p":"She accused him ___ lying.","o":["for","about","of"],"a":2,"w":"<i>Accuse someone of</i> + -ing."},
+{"p":"My sister suggested ___ a taxi.","o":["me to take","taking","to take"],"a":1,"w":"<i>Suggest</i> + -ing. Nunca lleva persona + <i>to</i>."},
+{"p":"The doctor advised ___ more water.","o":["to drink","me drink","me to drink"],"a":2,"w":"<i>Advise</i> + persona + <i>to</i> + infinitivo."},
+{"p":"He apologised ___ being late.","o":["for","of","to"],"a":0,"w":"<i>Apologise for</i> + -ing. <i>To</i> iría con la persona."},
+{"p":"They insisted ___ paying for dinner.","o":["in","on","to"],"a":1,"w":"<i>Insist on</i>, aunque en español sea «insistir en»."},
+{"p":"Nora reminded me ___ the tickets.","o":["to print","printing","for print"],"a":0,"w":"<i>Remind</i> + persona + <i>to</i> + infinitivo."}]},
+{"tipo":"huecos","titulo":"¿To o -ing?","instr":"Pon el verbo entre paréntesis en -ing o en to + infinitivo.","items":[
+{"p":"He admitted [[taking|having taken]] the money. (take)","w":"<i>Admit</i> + -ing. <i>Having taken</i> también es correcto."},
+{"p":"She offered [[to drive]] us to the station. (drive)","w":"<i>Offer</i> + <i>to</i>: ofrecerse a."},
+{"p":"The teacher warned them [[not to touch]] the equipment. (not / touch)","w":"En negativa, <i>not</i> va delante de <i>to</i>."},
+{"p":"My friends persuaded me [[to join]] the choir. (join)","w":"<i>Persuade</i> + persona + <i>to</i>."},
+{"p":"I recommend [[visiting]] the castle early in the morning. (visit)","w":"<i>Recommend</i> + -ing cuando no mencionas a nadie."},
+{"p":"Carla promised [[not to tell]] anyone. (not / tell)","w":"<i>Promise</i> + <i>to</i>; en negativa, <i>not to</i>."},
+{"p":"They blamed me for [[losing|having lost]] the map. (lose)","w":"Detrás de una preposición va siempre -ing."}]},
+{"tipo":"huecos","titulo":"Cuenta lo que dijo","instr":"Resume cada frase con el verbo entre paréntesis en pasado. Añade las palabras que falten, sin usar that.","items":[
+{"orig":"“I didn't eat your sandwich,” said Raúl.","p":"Raúl [[denied eating|denied having eaten|denied he had eaten|denied he'd eaten]] my sandwich. (deny)","w":"<i>Deny</i> ya es negativo: no añadas <i>not</i>."},
+{"orig":"“I'll help you with the boxes,” said Inés.","p":"Inés [[offered to help]] me with the boxes. (offer)","w":"Se ofreció: <i>offer to</i> + infinitivo."},
+{"orig":"“I won't sign the letter,” said the director.","p":"The director [[refused to sign]] the letter. (refuse)","w":"Se negó: <i>refuse to</i> + infinitivo."},
+{"orig":"“Well done on getting the job,” Paul told me.","p":"Paul [[congratulated me on getting|congratulated me on|congratulated me on having got|congratulated me for getting|congratulated me for having got]] the job. (congratulate)","w":"<i>Congratulate someone on</i> + -ing."},
+{"orig":"“Let's have lunch outside,” said Mia.","p":"Mia [[suggested having|suggested we have|suggested we had|suggested we should have]] lunch outside. (suggest)","w":"<i>Let's</i> se resume con <i>suggest</i> + -ing."},
+{"orig":"“Don't forget to lock the door,” Dad told me.","p":"Dad [[reminded me to lock]] the door. (remind)","w":"<i>Remind someone to</i>: recordarle a alguien que haga algo."},
+{"orig":"“I'm sorry I broke the glass,” said Theo.","p":"Theo [[apologised for breaking|apologized for breaking|apologised for having broken|apologized for having broken]] the glass. (apologise)","w":"<i>Apologise for</i> + -ing."}]},
+{"tipo":"texto","titulo":"Completa el texto: Rubbish on the stairs","instr":"Elige el verbo que encaja por significado y por estructura. Cada uno se usa una vez.","banco":["accused","admitted","apologised","denied","promised","refused","suggested"],"texto":[
+"Last night there was a meeting in our building because someone had left rubbish on the stairs. Mrs Dean [[accused]] the students on the third floor of doing it. They [[denied]] leaving anything there and [[refused]] to pay a single euro for the cleaning.",
+"Then Mr Khan, from the first floor, stood up. He [[admitted]] putting the bags there himself because he had hurt his leg. He [[apologised]] for not telling anyone and [[promised]] to find another solution. In the end, one of the students [[suggested]] taking turns to carry his rubbish down, and everybody agreed."],
+"porque":["<i>Accuse someone of</i> + -ing: mira el <i>of</i> de después.","<i>Deny</i> + -ing. <i>Anything</i> encaja con su sentido negativo.","<i>Refuse to</i>: se negaron a pagar.","<i>Admit</i> + -ing: reconoció que había sido él.","<i>Apologise for</i> + -ing.","<i>Promise to</i> + infinitivo.","<i>Suggest</i> + -ing: propuso turnarse."]}
+]}

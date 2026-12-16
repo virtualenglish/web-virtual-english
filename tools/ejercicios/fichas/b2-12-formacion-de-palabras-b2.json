@@ -1,0 +1,44 @@
+{
+"slug":"formacion-de-palabras-b2","nivel":"B2","destreza":"Vocabulario","examenes":["B2 First","Aptis"],
+"h1":"Formación de palabras B2","gancho":"De decide a decision y de fair a unfair: prefijos y sufijos que dan puntos.",
+"titulo":"Formación de palabras en inglés B2: ejercicios resueltos",
+"desc":"Ejercicios de formación de palabras B2 (word formation): prefijos, sufijos y un texto con huecos, con corrección al instante y explicaciones en español.",
+"claves":"word formation use of english prefijos sufijos prefixes suffixes derivadas First",
+"intro":"Primero decide qué tipo de palabra falta: sustantivo, adjetivo o adverbio. Después piensa en la terminación y en si el sentido es negativo.",
+"reglas":[
+{"t":"Sustantivos","d":"<i>-tion, -ment, -ness, -ity</i>: <i>education, movement, happiness, reality.</i>"},
+{"t":"Adjetivos y adverbios","d":"<i>-ful, -less, -able, -ous, -al</i>: <i>helpful, careless, famous.</i> Con <i>-ly</i>, adverbio: <i>slowly.</i>"},
+{"t":"Prefijos negativos","d":"<i>un-, im-, ir-, dis-</i>: <i>unhappy, impolite, irrelevant, dislike.</i>"},
+{"t":"Ojo","d":"Lee la frase entera: a veces la gramática pide un sustantivo, pero el sentido pide además un plural o un negativo."}],
+"actividades":[
+{"tipo":"huecos","titulo":"Forma el contrario","instr":"Elige el prefijo negativo. Cada uno se usa dos veces.","banco":["dis","im","ir","un"],"items":[
+{"p":"[[un]]reliable","w":"<i>Unreliable</i>: poco fiable. <i>Un-</i> es el prefijo más frecuente."},
+{"p":"[[im]]patient","w":"<i>Impatient</i>: muchos adjetivos que empiezan por <i>p</i> llevan <i>im-</i>."},
+{"p":"[[ir]]responsible","w":"<i>Irresponsible</i>: delante de <i>r</i> suele ir <i>ir-</i>, y se escribe doble <i>r</i>."},
+{"p":"[[dis]]honest","w":"<i>Dishonest</i>: aquí el español «deshonesto» te ayuda."},
+{"p":"[[im]]perfect","w":"<i>Imperfect</i>: otro adjetivo con <i>p</i> y prefijo <i>im-</i>."},
+{"p":"[[dis]]agree","w":"<i>Disagree</i>: no estar de acuerdo. <i>Dis-</i> también va con verbos."},
+{"p":"[[un]]expected","w":"<i>Unexpected</i>: inesperado. Muchos adjetivos en <i>-ed</i> llevan <i>un-</i>."},
+{"p":"[[ir]]regular","w":"<i>Irregular</i>: de nuevo, <i>ir-</i> delante de <i>r</i>."}]},
+{"tipo":"opcion","titulo":"¿Qué tipo de palabra falta?","instr":"Decide si el hueco pide sustantivo, adjetivo o adverbio.","items":[
+{"p":"Thank you for your ___.","o":["kind","kindness","kindly"],"a":1,"w":"Detrás de <i>your</i> va un sustantivo: <i>kindness</i>."},
+{"p":"He drives very ___. He has never had an accident.","o":["careful","care","carefully"],"a":2,"w":"Dice cómo conduce: adverbio en <i>-ly</i>."},
+{"p":"Her ___ to stay calm surprised everyone.","o":["ability","able","ably"],"a":0,"w":"Detrás de <i>her</i> hace falta un sustantivo: <i>ability</i>."},
+{"p":"The film was so ___ that I fell asleep.","o":["bored","boredom","boring"],"a":2,"w":"La película causa el aburrimiento: adjetivo en <i>-ing</i>."},
+{"p":"Nobody believed his ___.","o":["explanation","explain","explanatory"],"a":0,"w":"Sustantivo de <i>explain</i>. Ojo: pierde la <i>i</i>."},
+{"p":"It's ___ to swim here when the flag is red.","o":["danger","dangerous","dangerously"],"a":1,"w":"Detrás de <i>it's</i> va el adjetivo: <i>dangerous</i>."}]},
+{"tipo":"huecos","titulo":"Transforma la palabra","instr":"Forma una palabra nueva a partir de la que está en mayúsculas.","items":[
+{"p":"We have to make a [[decision]] before Friday. (DECIDE)","w":"Detrás de <i>a</i>, sustantivo: <i>decide</i> da <i>decision</i>."},
+{"p":"The instructions were completely [[useless|unusable]], so I watched a video instead. (USE)","w":"No sirvieron de nada: sentido negativo con <i>-less</i>."},
+{"p":"There is a big [[difference]] between the two phones. (DIFFER)","w":"Sustantivo en <i>-ence</i>: <i>difference</i>."},
+{"p":"Her [[knowledge]] of history is impressive. (KNOW)","w":"Sustantivo irregular de <i>know</i>: hay que memorizarlo."},
+{"p":"It was [[unfair]] of him to blame you for his own mistake. (FAIR)","w":"El sentido es negativo: <i>unfair</i>, injusto."},
+{"p":"The [[length]] of the bridge is almost two kilometres. (LONG)","w":"<i>Long</i> cambia la vocal: <i>length</i>, como <i>strong</i> y <i>strength</i>."},
+{"p":"The museum was [[unfortunately]] closed when we got there. (FORTUNE)","w":"Adverbio y además negativo: <i>un-</i> + <i>fortunate</i> + <i>-ly</i>."},
+{"p":"The company has more than fifty [[employees]]. (EMPLOY)","w":"Persona empleada: <i>employee</i>, en plural. <i>Employer</i> es quien contrata."}]},
+{"tipo":"texto","titulo":"Completa el texto: A workshop without money","instr":"Escribe una palabra derivada de la que está en mayúsculas.","texto":[
+"When Marta opened her bike workshop, her friends thought the idea was [[impossible]] (POSSIBLE). Customers would not pay with money but with time: one hour of work for each repair. “People need advice and [[encouragement]] (ENCOURAGE), not just a bill,” she explains.",
+"The [[popularity]] (POPULAR) of the project has grown very [[quickly]] (QUICK), and last year it won a prize for its [[creativity|creativeness]] (CREATE). Two retired [[engineers]] (ENGINE) teach local teenagers how to repair bikes, and the teenagers look after the website.",
+"The workshop also has a positive [[environmental]] (ENVIRONMENT) effect, because hundreds of bikes are no longer thrown away. Marta's only [[disappointment]] (DISAPPOINT) is that she has less time to go cycling herself."],
+"porque":["Sentido negativo: sus amigos no creían en la idea.","Va unido a <i>advice</i>, otro sustantivo: <i>-ment</i>.","Entre <i>the</i> y <i>of</i> va un sustantivo: <i>-ity</i>.","Modifica a <i>has grown</i>: adverbio.","Detrás de <i>its</i>, sustantivo: <i>creativity</i>.","Persona que hace el trabajo, y en plural por <i>two</i>.","Describe a <i>effect</i>: adjetivo en <i>-al</i>.","Detrás de <i>only</i> y antes de <i>is</i>: sustantivo en <i>-ment</i>."]}
+]}

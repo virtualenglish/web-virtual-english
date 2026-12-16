@@ -135,7 +135,7 @@ NREV = len(REVIEWS)
 
 # ---------------------------------------------------------------- plantilla
 NAV = [('', 'Inicio'), ('cursos-online/', 'Cursos online'), ('clases/', 'Clases'), ('examenes/', 'Exámenes'),
-       ('apoyo-escolar/', 'Apoyo escolar'), ('trucos/', 'Trucos'), ('opiniones/', 'Opiniones'), ('contacto/', 'Contacto')]
+       ('apoyo-escolar/', 'Apoyo escolar'), ('trucos/', 'Trucos'), ('ejercicios/', 'Ejercicios'), ('opiniones/', 'Opiniones'), ('contacto/', 'Contacto')]
 
 WA_SVG = '<svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>'
 
@@ -173,7 +173,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 <p style="margin-top:12px">Tu academia de inglés, 100 % online. Sin matrícula ni permanencia.</p>
 <p class="small">Lunes a viernes, de 10:00 a 22:00<br><a href="{WA}" style="display:inline">+34 650 35 62 86</a> · <a href="mailto:admin@virtual-english.com" style="display:inline">admin@virtual-english.com</a></p></div>
 <div><h2>Aprende</h2><a href="{r}cursos-online/">Cursos online</a><a href="{r}clases/">Clases con profesor</a><a href="{r}examenes/">Exámenes oficiales</a><a href="{r}apoyo-escolar/">Apoyo escolar y PAU</a><a href="{r}empresas/">Empresas</a></div>
-<div><h2>Gratis</h2><a href="{r}test-de-nivel/">Test de nivel</a><a href="{r}trucos/">Trucos de inglés</a><a href="{r}regala-ingles/">Regala inglés</a><a href="{CAMPUS}">Campus virtual</a></div>
+<div><h2>Gratis</h2><a href="{r}test-de-nivel/">Test de nivel</a><a href="{r}trucos/">Trucos de inglés</a><a href="{r}ejercicios/">Ejercicios de inglés</a><a href="{r}regala-ingles/">Regala inglés</a><a href="{CAMPUS}">Campus virtual</a></div>
 <div><h2>Síguenos</h2><a href="{TIKTOK}">TikTok</a><a href="{INSTA}">Instagram</a><a href="{WA}">WhatsApp</a><a href="{r}opiniones/">Opiniones</a></div>
 </div>
 <div class="legalrow"><span>© {date.today().year} Virtual English · Óscar Besoy</span><a href="{r}aviso-legal/">Aviso legal</a><a href="{r}politica-de-privacidad/">Política de privacidad</a><a href="{r}politica-de-privacidad/#cookies">Cookies</a></div>
@@ -620,6 +620,12 @@ def trick_page(t):
 for t in LIVE:
     trick_page(t)
 
+# ---------------------------------------------------------------- ejercicios
+for p in json.load(open(os.path.join(ROOT, 'tools', 'ejercicios_paginas.json'), encoding='utf-8')):
+    page(p['path'], p['title'], p['desc'],
+         p['body'].replace('assets/ejercicios.css"', f'assets/ejercicios.css?v={_ver("ejercicios.css")}"'),
+         nav='ejercicios/', scripts=[f'assets/ejercicios.js?v={_ver("ejercicios.js")}'])
+
 # ---------------------------------------------------------------- OPINIONES
 counts = {k: sum(1 for r in REVIEWS if kind(r[2]) == k) for k in KINDS}
 rf = f'<button data-k="all" class="on">Todas ({NREV})</button>' + ''.join(f'<button data-k="{k}">{v} ({counts[k]})</button>' for k, v in KINDS.items())
@@ -648,7 +654,8 @@ page('regala-ingles/', 'Regala un curso de inglés online: vale regalo de 12 mes
 <section class="band"><div class="wrap grid2" style="align-items:center">
 <div class="card"><label for="gname" style="margin-top:0">Para</label><input type="text" id="gname" value="Lucía" maxlength="28">
 <label for="gcourse">Curso</label><select id="gcourse">{gopts}</select>
-<label for="gmsg">Tu mensaje (para imaginar el vale)</label><input type="text" id="gmsg" value="¡Este año, por fin, el B2!" maxlength="48">
+<label for="gmsg">Mensaje de ejemplo</label><input type="text" id="gmsg" value="¡Este año, por fin, el B2!" maxlength="48">
+<p class="small muted" style="margin:6px 0 0">Es solo una vista previa: este mensaje no se incluye en el vale.</p>
 <div class="row" style="margin-top:16px"><b class="price" style="font-size:34px" id="gprice"></b><a class="btn n" id="gbuy" href="{PACK2}">Regalar este curso</a></div>
 <p class="small muted" style="margin-top:12px">El pago se hace en la página segura de Stripe. El código PROPOSITO2027 también vale para regalos.</p></div>
 <div class="gift" id="gcard" aria-live="polite"><div class="small" style="color:var(--mint)">Vale regalo · Virtual English</div><div><div class="to" id="gto"></div><div id="gm" style="margin-top:8px"></div></div><div class="small" id="gc"></div></div>
@@ -774,7 +781,7 @@ page('politica-de-privacidad/', 'Política de privacidad · Virtual English', 'P
 <p>Algunos de estos proveedores pueden tratar datos fuera del Espacio Económico Europeo, por ejemplo en EE. UU. Lo hacen con las garantías del RGPD: Marco de Privacidad de Datos UE-EE. UU. o cláusulas contractuales tipo de la Comisión Europea.</p>
 <h2>5. Sus derechos</h2><p>Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar su consentimiento en cualquier momento, escribiendo a admin@virtual-english.com e indicando qué derecho ejerce. Si considera que no hemos atendido correctamente su solicitud, puede reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
 <h2>6. Seguridad</h2><p>Aplicamos medidas técnicas y organizativas adecuadas: acceso con contraseñas seguras, roles restringidos en Moodle, comunicaciones cifradas y copias de seguridad. Las clases no se graban salvo que se le informe previamente.</p>
-<h2 id="cookies">7. Cookies</h2><p>Esta web no instala cookies propias ni de terceros con fines de análisis o publicidad, por eso no le mostramos ningún aviso de cookies. La tipografía se sirve desde nuestro propio servidor. Si pulsa un enlace externo (Stripe, el test de nivel, WhatsApp, el campus o las redes sociales), esos servicios aplican sus propias políticas.</p>
+<h2 id="cookies">7. Cookies</h2><p>Esta web no instala cookies propias ni de terceros con fines de análisis o publicidad, por eso no le mostramos ningún aviso de cookies. La tipografía se sirve desde nuestro propio servidor. Si pulsa un enlace externo (Stripe, el test de nivel, WhatsApp, el campus o las redes sociales), esos servicios aplican sus propias políticas.</p><p>En la sección de ejercicios guardamos su mejor nota solo en su navegador, para mostrársela cuando vuelva. No la recibimos ni la compartimos, y puede borrarla desde los ajustes del navegador.</p>
 <p class="small muted">Última actualización: 13 de diciembre de 2026.</p>
 </div></section>
 ''')

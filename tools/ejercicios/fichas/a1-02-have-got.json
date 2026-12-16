@@ -1,0 +1,47 @@
+{
+"slug":"have-got","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"Have got","gancho":"¿Have you got o do you have? Las dos valen, pero no se mezclan.",
+"titulo":"Have got y has got: ejercicios A1 con soluciones",
+"desc":"Practica have got y has got en afirmativa, negativa y pregunta con ejercicios de inglés A1 corregidos al instante y con explicaciones en español.",
+"claves":"tener has got haven't got hasn't got posesión have",
+"intro":"<i>Have got</i> significa «tener» y es muy común en el inglés británico. Sirve para hablar de cosas, familia y aspecto físico.",
+"reglas":[
+{"t":"Afirmativa","d":"<i>I/you/we/they have got</i> ('ve got).<br><i>He/she/it has got</i> ('s got)."},
+{"t":"Negativa","d":"<i>I haven't got a car.<br>She hasn't got a car.</i>"},
+{"t":"Pregunta","d":"<i>Have you got a car? Yes, I have.<br>Has he got a car? No, he hasn't.</i>"},
+{"t":"Ojo","d":"Con <i>got</i> no uses <i>do</i>: di <i>Have you got…?</i> o <i>Do you have…?</i>, pero no <i>Do you got…?</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Have o has?","instr":"Elige la forma correcta.","banco":["have","has"],"items":[
+{"p":"I [[have]] got two brothers.","w":"Con <i>I</i> va <i>have got</i>."},
+{"p":"Nora [[has]] got a new phone.","w":"<i>Nora</i> equivale a <i>she</i>: <i>has got</i>."},
+{"p":"My parents [[have]] got a small car.","w":"<i>My parents</i> equivale a <i>they</i>: <i>have got</i>."},
+{"p":"This house [[has]] got a big garden.","w":"<i>This house</i> equivale a <i>it</i>: <i>has got</i>."},
+{"p":"You [[have]] got green eyes.","w":"Con <i>you</i> va <i>have got</i>."},
+{"p":"We [[have]] got a problem.","w":"Con <i>we</i> va <i>have got</i>."},
+{"p":"The dog [[has]] got long ears.","w":"<i>The dog</i> es uno solo, en tercera persona: <i>has got</i>."},
+{"p":"Tom and Eva [[have]] got three children.","w":"<i>Tom and Eva</i> son dos, igual que <i>they</i>: <i>have got</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"___ you got a pen?","o":["Do","Have","Has"],"a":1,"w":"Si la pregunta lleva <i>got</i>, empieza con <i>have</i>, no con <i>do</i>."},
+{"p":"Lidia ___ got a bike. She always walks.","o":["don't","haven't","hasn't"],"a":2,"w":"Con <i>she</i>, la negativa es <i>hasn't got</i>."},
+{"p":"“Have you got any pets?” “Yes, I ___.”","o":["have","got","'ve"],"a":0,"w":"En la respuesta corta no se pone <i>got</i> ni se contrae: <i>Yes, I have</i>."},
+{"p":"Does Hugo ___ a computer?","o":["has got","got","have"],"a":2,"w":"La pregunta empieza con <i>does</i>, así que va <i>have</i> sin <i>got</i>."},
+{"p":"My cat ___ got blue eyes.","o":["is","has","have"],"a":1,"w":"<i>My cat</i> equivale a <i>it</i>: <i>has got</i>."},
+{"p":"I ___ a sister.","o":["have got","am got","has got"],"a":0,"w":"Con <i>I</i> va <i>have got</i>. <i>Got</i> no se combina con <i>am</i>."}]},
+{"tipo":"huecos","titulo":"Escribe have got","instr":"Completa con have got o has got en la forma que se pide: (+) afirmativa, (–) negativa, (?) pregunta. Puedes usar contracciones. En las preguntas, escribe una palabra por hueco.","items":[
+{"p":"I [[have got|'ve got]] a question. (+)","w":"Con <i>I</i>: <i>have got</i> o <i>'ve got</i>."},
+{"p":"My sister [[has got|'s got]] a new job. (+)","w":"<i>My sister</i> es <i>she</i>: <i>has got</i> o <i>'s got</i>."},
+{"p":"We [[haven't got|have not got|'ve not got]] any milk. (–)","w":"La negativa de <i>have got</i> es <i>haven't got</i>, sin <i>don't</i>."},
+{"p":"Leo [[hasn't got|has not got|'s not got]] a passport. (–)","w":"Con <i>he</i>: <i>hasn't got</i>."},
+{"p":"[[Have]] you [[got]] a minute? (?)","w":"En la pregunta, <i>have</i> va delante del sujeto y <i>got</i> detrás."},
+{"p":"[[Has]] your flat [[got]] a balcony? (?)","w":"<i>Your flat</i> equivale a <i>it</i>: <i>has … got</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"My friend Carla [[has::have/has/is]] got a flat in the city centre. It [[hasn't::haven't/don't/hasn't]] got a garden, but it [[has::has/have/does]] got a lovely balcony.",
+"Carla lives with her brother Luis. They [[have::has/are/have]] got two cats, Mia and Leo. Mia [[has::have/has/is]] got beautiful green eyes. Leo is very old and he [[hasn't::hasn't/haven't/isn't]] got many teeth!",
+"I live next door. I [[haven't::hasn't/haven't/don't]] got a pet, but Carla's cats are often on my sofa. [[Have::Do/Has/Have]] you got a pet too?"],
+"porque":["<i>My friend Carla</i> es <i>she</i>: <i>has got</i>.","<i>It</i> con negativa: <i>hasn't got</i>.","<i>It</i> con afirmativa: <i>has got</i>.","Con <i>they</i>: <i>have got</i>.","<i>Mia</i> es una sola gata: <i>has got</i>.","Con <i>he</i>, la negativa es <i>hasn't got</i>.","Con <i>I</i>: <i>haven't got</i>. <i>Don't</i> no va con <i>got</i>.","La pregunta con <i>got</i> empieza con <i>have</i>, no con <i>do</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Elige la letra que corresponde.","opciones":["No, I haven't. I always look at my phone.","Yes, it has. The password is on the table.","Yes, two sisters.","No, he hasn't. He goes to work by train."],"items":[
+{"p":"Have you got any brothers or sisters? [[C]]","w":"Pregunta por hermanos: <i>two sisters</i>."},
+{"p":"Has Dan got a car? [[D]]","w":"<i>Dan</i> es <i>he</i>: <i>No, he hasn't</i>."},
+{"p":"Has this café got wifi? [[B]]","w":"<i>This café</i> es <i>it</i>: <i>Yes, it has</i>."},
+{"p":"Have you got a watch? [[A]]","w":"A <i>Have you…?</i> se responde con <i>I have</i> o <i>I haven't</i>."}]}
+]}

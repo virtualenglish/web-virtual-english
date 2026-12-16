@@ -1,0 +1,48 @@
+{
+"slug":"rutina-diaria","nivel":"A1","destreza":"Vocabulario","examenes":[],
+"h1":"Rutina diaria y la hora","gancho":"Get up, have a shower, go home: cuenta tu día y di a qué hora.",
+"titulo":"Rutina diaria y la hora en inglés: ejercicios A1",
+"desc":"Aprende a contar tu rutina diaria en inglés y a decir la hora (half past, quarter to) con ejercicios A1 corregidos al instante y explicados en español.",
+"claves":"daily routine telling the time horas get up have breakfast go to bed past to",
+"intro":"Para contar tu día necesitas dos cosas: las combinaciones de verbos más comunes y la hora.",
+"reglas":[
+{"t":"La hora","d":"Primero los minutos: <i>ten past six</i> (6.10), <i>half past six</i> (6.30), <i>quarter to seven</i> (6.45)."},
+{"t":"Por la mañana","d":"<i>wake up</i> (despertarse), <i>get up</i> (levantarse), <i>get dressed</i> (vestirse), <i>have a shower, have breakfast.</i>"},
+{"t":"El resto del día","d":"<i>go to work, have lunch, finish work, get home</i> (llegar a casa), <i>go to bed.</i>"},
+{"t":"Ojo","d":"«Ir a casa» es <i>go home</i>, sin <i>to</i>. Y en <i>half past seven</i> se dice la hora que ya ha pasado: 7.30."}],
+"actividades":[
+{"tipo":"parejas","titulo":"¿Qué hora es?","instr":"Elige la letra de la hora correcta.","opciones":["7.15","7.30","6.45","7.10","6.30","6.50"],"items":[
+{"p":"It's quarter past seven. [[A]]","w":"<i>Quarter past</i> es «y cuarto»."},
+{"p":"It's half past six. [[E]]","w":"<i>Half past six</i> es las seis y media."},
+{"p":"It's ten to seven. [[F]]","w":"Faltan diez para las siete: son las 6.50."},
+{"p":"It's half past seven. [[B]]","w":"<i>Half past seven</i> es las siete y media."},
+{"p":"It's quarter to seven. [[C]]","w":"<i>Quarter to</i> es «menos cuarto»: son las 6.45."},
+{"p":"It's ten past seven. [[D]]","w":"<i>Past</i> indica los minutos que ya han pasado: 7.10."}]},
+{"tipo":"huecos","titulo":"¿Qué verbo va con cada expresión?","instr":"Elige el verbo. Cada uno se usa dos veces.","banco":["do","get","go","have"],"items":[
+{"p":"[[get]] dressed (vestirse)","w":"«Vestirse» es <i>get dressed</i>."},
+{"p":"[[have]] a shower (ducharse)","w":"«Ducharse» es <i>have a shower</i> en inglés británico."},
+{"p":"[[go]] to work (ir a trabajar)","w":"«Ir» a un sitio es <i>go to</i>."},
+{"p":"[[do]] your homework (hacer los deberes)","w":"Las tareas van con <i>do</i>: <i>do your homework</i>."},
+{"p":"[[have]] breakfast (desayunar)","w":"Las comidas del día van con <i>have</i>."},
+{"p":"[[get]] up (levantarse)","w":"«Levantarse» de la cama es <i>get up</i>."},
+{"p":"[[do]] the washing-up (fregar los platos)","w":"Las tareas de casa van con <i>do</i>."},
+{"p":"[[go]] for a run (salir a correr)","w":"<i>Go for a run</i>, como <i>go for a walk</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"I finish work at five and then I ___.","o":["go home","go to home","go at home"],"a":0,"w":"<i>Home</i> no lleva preposición detrás de <i>go</i>."},
+{"p":"I ___ up at seven, but I stay in bed for ten minutes.","o":["get","wake","stand"],"a":1,"w":"Si sigues en la cama, solo te has despertado: <i>wake up</i>."},
+{"p":"It's 8.45. It's ___.","o":["quarter past eight","quarter to eight","quarter to nine"],"a":2,"w":"Falta un cuarto para las nueve: <i>quarter to nine</i>."},
+{"p":"What time do you ___ lunch?","o":["have","go","are"],"a":0,"w":"«Comer» a mediodía es <i>have lunch</i>."},
+{"p":"My son ___ to school by bus.","o":["go","going","goes"],"a":2,"w":"<i>My son</i> es <i>he</i>: en una rutina, <i>goes</i>."},
+{"p":"It's 1.00. It's ___.","o":["one hour","one o'clock","the one"],"a":1,"w":"La hora en punto se dice con <i>o'clock</i> y sin artículo."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la palabra correcta para cada hueco. Cada una se usa una vez.","banco":["bed","breakfast","dinner","dressed","home","shower","teeth","up","work"],"texto":[
+"My alarm rings at half past six and I get [[up]] at twenty to seven. First I have a [[shower]], and then I put on my clothes: I get [[dressed]] in five minutes. I have [[breakfast]] in the kitchen: coffee and toast. Then I brush my [[teeth]] and leave the house. I start [[work]] at eight.",
+"In the evening I get [[home]] at about six. I'm always hungry, so I cook [[dinner]]. I go to [[bed]] at eleven and read for ten minutes."],
+"porque":["<i>Get up</i>: levantarse de la cama.","<i>Have a shower</i>: ducharse.","Se pone la ropa: <i>get dressed</i>.","Café y tostadas por la mañana: <i>have breakfast</i>.","<i>Brush my teeth</i>: cepillarse los dientes.","<i>Start work</i>: empezar a trabajar, sin artículo.","<i>Get home</i>: llegar a casa, sin <i>to</i>.","Es por la tarde-noche: <i>cook dinner</i>.","<i>Go to bed</i>: acostarse."]},
+{"tipo":"huecos","titulo":"Escribe la hora","instr":"Completa la hora con una palabra: un número (en letras), half, past o to.","items":[
+{"p":"8.30 → It's [[half]] past eight.","w":"«Y media» es <i>half past</i>."},
+{"p":"4.15 → It's quarter [[past]] four.","w":"«Y cuarto» es <i>quarter past</i>."},
+{"p":"9.50 → It's ten [[to]] ten.","w":"Faltan diez minutos para las diez: <i>to</i>."},
+{"p":"3.20 → It's [[twenty]] past three.","w":"Han pasado veinte minutos: <i>twenty past</i>."},
+{"p":"11.45 → It's quarter to [[twelve]].","w":"Con <i>to</i> dices la hora que viene: <i>twelve</i>."},
+{"p":"2.35 → It's twenty-five to [[three]].","w":"Faltan veinticinco minutos para las tres."}]}
+]}

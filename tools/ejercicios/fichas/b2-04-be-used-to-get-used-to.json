@@ -1,0 +1,49 @@
+{
+"slug":"be-used-to-get-used-to","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],"truco":"used-to-be-used-to-get-used-to",
+"h1":"Used to, be used to y get used to","gancho":"Solía, estoy acostumbrado, me acostumbro: casi iguales, pero no significan lo mismo.",
+"titulo":"Used to, be used to, get used to: ejercicios B2",
+"desc":"Diferencia used to, be used to y get used to con ejercicios B2: infinitivo o -ing, transformaciones y un texto, con soluciones explicadas en español.",
+"claves":"soler acostumbrarse estar acostumbrado costumbre usually would habits",
+"intro":"Las tres llevan <i>used to</i>, pero solo una habla de costumbres pasadas. Fíjate en si hay un <i>be</i> o un <i>get</i> delante.",
+"reglas":[
+{"t":"used to + infinitivo","d":"Algo que antes pasaba y ahora no.<br><i>I used to smoke.</i>"},
+{"t":"be used to + -ing","d":"Estar acostumbrado. También con sustantivo.<br><i>I'm used to working at night. I'm used to the noise.</i>"},
+{"t":"get used to + -ing","d":"Acostumbrarse: el proceso.<br><i>You'll get used to living here.</i>"},
+{"t":"Ojo","d":"No existe en presente: «suelo ir» es <i>I usually go</i>, no <i>I use to go</i>. En negativa se escribe <i>didn't use to</i>."}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Mira qué hay antes y después del hueco.","items":[
+{"p":"I ___ have long hair when I was at school.","o":["used to","was used to","got used to"],"a":0,"w":"Algo que ya no es así: <i>used to</i> + infinitivo."},
+{"p":"She's a nurse, so she ___ working at night.","o":["used to","use to","is used to"],"a":2,"w":"Está acostumbrada: <i>be used to</i> + -ing."},
+{"p":"It took me months to ___ living alone.","o":["used to","get used to","getting used to"],"a":1,"w":"Habla del proceso de acostumbrarse: <i>get used to</i>."},
+{"p":"Did you ___ play outside when you were a child?","o":["use to","be used to","get used to"],"a":0,"w":"Con <i>did</i> se escribe <i>use to</i>, sin la <i>d</i>."},
+{"p":"Don't worry about the noise. You ___ it.","o":["used to","'ll used to","'ll get used to"],"a":2,"w":"Te acostumbrarás: <i>will get used to</i> + pronombre."},
+{"p":"I'm not used to ___ up so early.","o":["get","getting","got"],"a":1,"w":"Aquí <i>to</i> es preposición, así que pide -ing."},
+{"p":"There ___ a cinema here, but it closed years ago.","o":["used to be","was used to be","used to being"],"a":0,"w":"«Antes había» es <i>there used to be</i>."},
+{"p":"These days I ___ go to the gym on Mondays.","o":["use to","am used to","usually"],"a":2,"w":"«Suelo ir» en presente es <i>I usually go</i>."}]},
+{"tipo":"huecos","titulo":"¿Infinitivo o -ing?","instr":"Pon el verbo entre paréntesis en infinitivo (sin to) o en -ing. Una palabra por hueco.","items":[
+{"p":"My grandad used to [[work]] in a shoe factory. (work)","w":"Sin <i>be</i> ni <i>get</i> delante: infinitivo."},
+{"p":"After a year in Norway, we are used to [[wearing]] several layers of clothes. (wear)","w":"<i>Are used to</i>: estar acostumbrado, con -ing."},
+{"p":"I can't get used to [[driving]] on the left. (drive)","w":"<i>Get used to</i> siempre pide -ing o un sustantivo."},
+{"p":"My sister didn't use to [[like]] olives, but now she loves them. (like)","w":"Es la negativa de <i>used to</i>: infinitivo."},
+{"p":"Are you used to [[speaking]] in front of large groups? (speak)","w":"Pregunta con <i>are</i>: es <i>be used to</i> + -ing."},
+{"p":"This building used to [[be]] a hospital. (be)","w":"Antes era un hospital: <i>used to</i> + infinitivo."},
+{"p":"He's slowly getting used to [[sharing]] a flat. (share)","w":"Se está acostumbrando: <i>getting used to</i> + -ing."}]},
+{"tipo":"huecos","titulo":"¿Be o get?","instr":"Escribe be o get en la forma correcta. Donde veas (not), escríbelo en negativa.","items":[
+{"p":"At first the heat was terrible, but I soon [[got]] used to it.","w":"Hubo un cambio: te acostumbraste. En pasado, <i>got</i>."},
+{"p":"My uncle is a lorry driver, so he [[is|'s|has got|'s got]] used to long journeys.","w":"Ya está acostumbrado, es un estado: <i>be</i>. También vale <i>has got used to</i>."},
+{"p":"Give the new glasses some time. You'll gradually [[get]] used to them.","w":"<i>Gradually</i> indica un proceso: <i>get</i>."},
+{"p":"I'm [[getting]] used to my new keyboard little by little.","w":"Proceso en marcha: <i>I'm getting used to</i>."},
+{"p":"It's my first night in a tent, so I [[am not|'m not|haven't got|have not got|'ve not got]] used to sleeping outside. (not)","w":"Es tu primera vez: lo más natural es el estado, con <i>be</i>. También vale <i>haven't got used to</i>."},
+{"p":"Have you [[got]] used to the new timetable yet?","w":"Con <i>have</i>, participio. <i>Yet</i> pregunta si el proceso ha terminado."}]},
+{"tipo":"huecos","titulo":"Di lo mismo de otra forma","instr":"Completa la segunda frase con used to, be used to o get used to y el verbo entre paréntesis.","items":[
+{"orig":"I lived in Valencia as a child, but I don't live there now.","p":"I [[used to live]] in Valencia. (live)","w":"Situación pasada que ha cambiado: <i>used to</i> + infinitivo."},
+{"orig":"Early starts are normal for me.","p":"I [[am used to starting|'m used to starting]] early. (start)","w":"Es normal para ti: <i>be used to</i> + -ing."},
+{"orig":"Driving in the snow is still strange for Dan.","p":"Dan [[isn't used to driving|is not used to driving|'s not used to driving|hasn't got used to driving|has not got used to driving|'s not got used to driving|still isn't used to driving|still is not used to driving|still hasn't got used to driving|still has not got used to driving|can't get used to driving|cannot get used to driving|still can't get used to driving|still cannot get used to driving]] in the snow. (drive)","w":"Todavía le resulta raro: no está acostumbrado."},
+{"orig":"Nina wasn't interested in football before, but now she is.","p":"Nina [[didn't use to be|did not use to be|didn't used to be|did not used to be|never used to be|used not to be]] interested in football. (be)","w":"Negativa de <i>used to</i>: en examen escribe <i>didn't use to</i>."},
+{"orig":"At first, living with a dog was hard, but now it's normal for us.","p":"We [[have got used to living|'ve got used to living|are used to living|'re used to living|got used to living]] with a dog. (live)","w":"Os habéis acostumbrado: <i>get used to</i> + -ing. También vale <i>are used to</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto: From Seville to Edinburgh","instr":"Elige la opción correcta para cada hueco.","texto":[
+"When I moved from Seville to Edinburgh, everything felt strange. In Seville I [[used to::was used to/used to/use to]] have dinner at ten, but here my flatmates eat at six. At first I was hungry again by nine, because I [[wasn't used to::didn't use to/not used to/wasn't used to]] eating so early.",
+"The weather was the hardest part. Years ago I [[used to::used to/am used to/got used to]] complain about the heat; now I miss it. Slowly, though, I'm [[getting::being/getting/doing]] used to the rain. These days I [[usually::use to/used to/usually]] walk to work, even when it pours.",
+"Last month my mother visited me. “How can anyone get used to [[living::live/living/lived]] without sun?” she asked. I just gave her an umbrella."],
+"porque":["Costumbre pasada: <i>used to</i> + infinitivo (<i>have</i>).","No estaba acostumbrado: <i>wasn't used to</i> + -ing.","Antes se quejaba y ahora no: <i>used to</i> + infinitivo.","<i>Slowly</i> indica un proceso: <i>getting used to</i>.","Costumbre actual: <i>usually</i>, porque <i>use to</i> no existe en presente.","<i>Get used to</i> + -ing."]}
+]}

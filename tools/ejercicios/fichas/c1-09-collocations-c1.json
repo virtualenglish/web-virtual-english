@@ -1,0 +1,49 @@
+{
+"slug":"collocations-c1","nivel":"C1","destreza":"Vocabulario","examenes":["C1 Advanced"],
+"h1":"Collocations C1","gancho":"Bitterly disappointed, pose a threat: las parejas que suenan a nativo.",
+"titulo":"Collocations C1 en inglés: ejercicios con soluciones",
+"desc":"Practica collocations de nivel C1 (highly unlikely, pose a threat, meet a deadline) con ejercicios corregidos al instante y explicados en español.",
+"claves":"combinaciones de palabras adverb adjective verb noun use of english vocabulary advanced CAE",
+"intro":"Cada palabra tiene sus compañeras habituales. Aprende la pareja entera, porque traducirla por partes casi nunca funciona.",
+"reglas":[
+{"t":"Adverbio + adjetivo","d":"<i>deeply concerned, fully aware, ridiculously cheap.</i>"},
+{"t":"Verbo + nombre","d":"<i>reach an agreement, run a risk, keep a promise.</i>"},
+{"t":"Adjetivo + nombre","d":"<i>heavy traffic, a close friend, a steep learning curve.</i>"},
+{"t":"Ojo","d":"Evita los calcos: «prestar atención» es <i>pay attention</i> y «tomar una decisión» es <i>make a decision.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une el verbo con su pareja","instr":"Elige la letra que corresponde. Cada letra se usa una vez.","opciones":["awareness","the gap","a threat","light on the matter","a grudge","a compromise"],"items":[
+{"p":"pose [[C]]","w":"<i>Pose a threat</i>: suponer una amenaza."},
+{"p":"shed [[D]]","w":"<i>Shed light on</i>: arrojar luz sobre algo."},
+{"p":"raise [[A]]","w":"<i>Raise awareness</i>: concienciar."},
+{"p":"reach [[F]]","w":"<i>Reach a compromise</i>: llegar a un acuerdo en el que ambos ceden."},
+{"p":"bear [[E]]","w":"<i>Bear a grudge</i>: guardar rencor."},
+{"p":"bridge [[B]]","w":"<i>Bridge the gap</i>: acortar las diferencias, como un puente."}]},
+{"tipo":"opcion","titulo":"Elige el adverbio","instr":"Solo un adverbio combina de forma natural.","items":[
+{"p":"It's ___ unlikely that they'll change their minds.","o":["densely","highly","heavily"],"a":1,"w":"<i>Highly</i> acompaña a <i>likely</i> y <i>unlikely</i>: muy improbable."},
+{"p":"We were ___ disappointed by the result.","o":["bitterly","heavily","steeply"],"a":0,"w":"<i>Bitterly disappointed</i>: muy decepcionado, con amargura."},
+{"p":"The two methods are ___ different.","o":["sorely","bitterly","radically"],"a":2,"w":"<i>Radically different</i>: distintos de raíz."},
+{"p":"The area is ___ populated: there are only a few farms.","o":["densely","sparsely","heavily"],"a":1,"w":"<i>Sparsely populated</i>: con poca población. Lo contrario es <i>densely</i>."},
+{"p":"She was ___ aware that everyone was watching her.","o":["acutely","densely","heavily"],"a":0,"w":"<i>Acutely aware</i>: muy consciente, hasta la incomodidad."},
+{"p":"He's ___ opposed to the new law.","o":["densely","steeply","strongly"],"a":2,"w":"<i>Strongly</i> va con opiniones: <i>strongly opposed, strongly agree</i>."},
+{"p":"The two events are ___ linked.","o":["closely","keenly","bitterly"],"a":0,"w":"<i>Closely linked</i>: estrechamente relacionados."}]},
+{"tipo":"huecos","titulo":"¿Qué verbo falta?","instr":"Elige un verbo del banco. Cada uno se usa una vez.","banco":["bear","draw","exert","gain","grant","lodge","meet","take"],"items":[
+{"p":"Please [[bear]] in mind that the shops close early on Sundays.","w":"<i>Bear in mind</i>: tener en cuenta."},
+{"p":"If you're unhappy with the service, you can [[lodge]] a complaint.","w":"<i>Lodge a complaint</i>: presentar una queja formal."},
+{"p":"It's too early to [[draw]] any conclusions from these figures.","w":"«Sacar conclusiones» es <i>draw conclusions</i>."},
+{"p":"She did a summer job to [[gain]] experience in marketing.","w":"<i>Gain experience</i>: adquirir experiencia."},
+{"p":"They worked all weekend to [[meet]] the deadline.","w":"<i>Meet a deadline</i>: cumplir un plazo."},
+{"p":"Parents often [[exert]] pressure on their children without realising it.","w":"<i>Exert pressure on</i>: ejercer presión sobre."},
+{"p":"The judge refused to [[grant]] him permission to travel.","w":"<i>Grant permission</i>: conceder permiso."},
+{"p":"You shouldn't [[take]] your health for granted.","w":"<i>Take something for granted</i>: dar algo por hecho."}]},
+{"tipo":"huecos","titulo":"Completa la pareja","instr":"Escribe el adjetivo que falta. Te damos la primera letra.","inicial":true,"items":[
+{"p":"They were ten goals ahead, so victory was a [[foregone]] conclusion.","w":"<i>A foregone conclusion</i>: un resultado cantado."},
+{"p":"I was only two, so I just have a [[vague]] memory of that house.","w":"<i>A vague memory</i>: un recuerdo borroso."},
+{"p":"My niece has a [[keen]] interest in astronomy.","w":"<i>A keen interest in</i>: un gran interés por."},
+{"p":"It was a [[narrow|near]] escape: the tree fell seconds after we drove past.","w":"<i>A narrow escape</i>: salvarse por los pelos."},
+{"p":"He's always had a [[vivid]] imagination and invents the wildest stories.","w":"<i>A vivid imagination</i>: mucha imaginación."},
+{"p":"The storm caused [[widespread]] damage across the whole region.","w":"<i>Widespread damage</i>: daños generalizados."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la palabra que combina con las de alrededor.","texto":[
+"Our town has finally decided to [[tackle::struggle/tackle/hit]] the problem of noise. For years, residents had [[voiced::voiced/said/told]] their concerns at every meeting, but nobody [[paid::put/made/paid]] much attention to them. The turning [[point::moment/point/spot]] came when a local doctor published a report on sleep.",
+"Her findings were [[widely::widely/highly/steeply]] reported in the press, and they [[had::did/gave/had]] a profound effect on public opinion. The council has now [[imposed::imposed/forced/obliged]] strict limits on night-time traffic. It remains to be seen whether these measures will [[stand::hold/resist/stand]] the test of time."],
+"porque":["<i>Tackle a problem</i>: abordar un problema.","<i>Voice concerns</i>: expresar preocupaciones.","«Prestar atención» es <i>pay attention</i>.","<i>The turning point</i>: el punto de inflexión.","<i>Widely reported</i>: muy difundido.","<i>Have an effect on</i>: tener un efecto en.","<i>Impose limits on</i>: imponer límites a.","<i>Stand the test of time</i>: resistir el paso del tiempo."]}
+]}

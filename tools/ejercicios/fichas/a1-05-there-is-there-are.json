@@ -1,0 +1,47 @@
+{
+"slug":"there-is-there-are","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"There is y there are","gancho":"«Hay» tiene dos formas en inglés. Practícalas con some y any.",
+"titulo":"There is y there are: ejercicios A1 con soluciones",
+"desc":"Practica there is y there are con some y any en ejercicios de inglés A1: afirmativa, negativa y pregunta, corregidos al instante y explicados en español.",
+"claves":"hay some any there isn't there aren't is there are there",
+"intro":"En español «hay» sirve para todo. En inglés cambia según hables de una cosa o de varias.",
+"reglas":[
+{"t":"There is","d":"Una cosa, o algo que no se cuenta: <i>There is a bank. There is some milk.</i>"},
+{"t":"There are","d":"Varias cosas: <i>There are two banks. There are some eggs.</i>"},
+{"t":"Some y any","d":"<i>Some</i> en afirmativa; <i>any</i> en negativa y, normalmente, en pregunta: <i>There aren't any eggs. Is there any milk?</i>"},
+{"t":"Ojo","d":"«Hay» no se traduce con <i>have</i>. En la pregunta se cambia el orden: <i>Is there a bank near here?</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Is o are?","instr":"Elige la forma correcta.","banco":["is","are"],"items":[
+{"p":"There [[is]] a cat in the garden.","w":"<i>A cat</i> es singular: <i>there is</i>."},
+{"p":"There [[are]] three bedrooms in my flat.","w":"<i>Three bedrooms</i> es plural: <i>there are</i>."},
+{"p":"There [[is]] some water in the fridge.","w":"<i>Water</i> no se cuenta, así que va en singular."},
+{"p":"There [[are]] a lot of people in the street.","w":"<i>People</i> es plural en inglés: <i>there are</i>."},
+{"p":"There [[is]] a bank near here.","w":"<i>A bank</i> es singular: <i>there is</i>."},
+{"p":"There [[are]] two windows in the kitchen.","w":"<i>Two windows</i> es plural: <i>there are</i>."},
+{"p":"There [[is]] an email for you.","w":"<i>An email</i> es singular: <i>there is</i>."},
+{"p":"There [[are]] some eggs on the table.","w":"<i>Some eggs</i> es plural: <i>there are</i>."}]},
+{"tipo":"huecos","titulo":"¿A, some o any?","instr":"Fíjate en si la frase es afirmativa o negativa, y en si el nombre se puede contar.","banco":["a","some","any"],"items":[
+{"p":"There are [[some]] apples in the bag.","w":"Plural en afirmativa: <i>some</i>."},
+{"p":"There aren't [[any]] chairs in this room.","w":"La frase es negativa: <i>any</i>."},
+{"p":"There's [[a]] clock on the wall.","w":"<i>Clock</i> se puede contar y hay uno: <i>a</i>."},
+{"p":"There isn't [[any]] milk.","w":"Negativa con algo que no se cuenta: <i>any</i>."},
+{"p":"There's [[some]] bread in the kitchen.","w":"<i>Bread</i> no se cuenta en inglés: <i>some</i>, no <i>a</i>."},
+{"p":"There's [[a]] small lamp next to the bed.","w":"Es una sola lámpara: <i>a</i>."},
+{"p":"There isn't [[any]] sugar in my coffee.","w":"Negativa con algo que no se cuenta: <i>any</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"___ a pharmacy near here?","o":["Is there","Are there","Has"],"a":0,"w":"Pregunta en singular: <i>Is there a…?</i>"},
+{"p":"Are there ___ shops in your village?","o":["a","any","much"],"a":1,"w":"En preguntas con un plural se usa <i>any</i>."},
+{"p":"“Is there a park near your house?” “Yes, ___.”","o":["there's","it is","there is"],"a":2,"w":"Se repite <i>there is</i>, y en la respuesta corta no se contrae."},
+{"p":"___ two cars outside.","o":["Have","There are","There is"],"a":1,"w":"<i>Two cars</i> es plural. «Hay» nunca es <i>have</i>."},
+{"p":"How many students ___ in your class?","o":["are there","there are","is there"],"a":0,"w":"Es una pregunta: <i>are</i> va delante de <i>there</i>."},
+{"p":"There ___ any buses on Sunday.","o":["are","isn't","aren't"],"a":2,"w":"<i>Any buses</i> con sentido negativo y en plural: <i>aren't</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe is, are, isn't o aren't. También puedes usar otras contracciones.","texto":[
+"I live in a small village. There [[is|'s]] one shop and there [[are|'re]] two cafés. There [[isn't|is not|'s not]] a cinema, so we watch films at home.",
+"There [[are|'re]] some beautiful old houses, but there [[aren't|are not|'re not]] any tall buildings. There [[is|'s]] a river too, and we swim there in summer. [[Is]] there a swimming pool? No, there [[isn't|is not|'s not]], but we're happy with the river!"],
+"porque":["<i>One shop</i> es singular.","<i>Two cafés</i> es plural.","No hay cine, por eso ven las películas en casa: negativa singular.","<i>Some … houses</i> es plural y afirmativo.","<i>Any</i> y <i>but</i> indican negativa, y <i>buildings</i> es plural.","<i>A river</i> es singular.","Pregunta en singular: <i>Is there…?</i>","Respuesta corta negativa: <i>No, there isn't</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Elige la letra que corresponde.","opciones":["Yes, there are two in the bathroom.","No, there isn't. We can buy some.","Yes, there is one at nine.","There are twenty-five."],"items":[
+{"p":"Is there any coffee? [[B]]","w":"<i>Is there…?</i> se responde con <i>there isn't</i>. <i>Some</i> es «un poco de café»."},
+{"p":"How many people are there in your office? [[D]]","w":"<i>How many</i> pregunta por un número."},
+{"p":"Are there any clean towels? [[A]]","w":"<i>Are there…?</i> se responde con <i>there are</i>."},
+{"p":"Is there a bus this evening? [[C]]","w":"<i>One at nine</i> es un autobús a las nueve."}]}
+]}

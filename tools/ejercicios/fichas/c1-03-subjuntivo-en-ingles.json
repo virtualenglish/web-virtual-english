@@ -1,0 +1,49 @@
+{
+"slug":"subjuntivo-en-ingles","nivel":"C1","destreza":"Gramática","examenes":["C1 Advanced"],"truco":"subjuntivo-en-ingles",
+"h1":"El subjuntivo en inglés","gancho":"It is vital that he be told. Sí, be: el subjuntivo inglés existe.",
+"titulo":"Subjuntivo en inglés: ejercicios C1 con soluciones",
+"desc":"Practica el subjuntivo en inglés (suggest that he go, it is vital that she be, if I were) con ejercicios C1 corregidos al instante y explicados en español.",
+"claves":"subjunctive suggest insist recommend demand essential vital were should mandative",
+"intro":"El subjuntivo inglés es más fácil de formar que el español: es el infinitivo sin to para todas las personas.",
+"reglas":[
+{"t":"Peticiones y consejos","d":"<i>Suggest, recommend, insist, demand</i> + <i>that</i> + infinitivo sin <i>to</i>: <i>They insisted that he stay.</i>"},
+{"t":"Adjetivos de importancia","d":"<i>It is vital / essential / important that she be told.</i>"},
+{"t":"Were","d":"Para lo imaginario, en todas las personas: <i>If I were you… He acts as if he were the boss.</i>"},
+{"t":"Ojo","d":"Sin -s y sin <i>don't</i>: <i>that he not go.</i> En inglés británico también es muy común <i>should</i>: <i>that he should stay.</i>"}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige la forma correcta","instr":"Elige la forma de subjuntivo, la propia de un texto formal.","items":[
+{"p":"The doctor recommended that he ___ less salt.","o":["eat","to eat","eating"],"a":0,"w":"<i>Recommend that</i> + sujeto + infinitivo sin <i>to</i>, también con <i>he</i>."},
+{"p":"It is essential that every patient ___ informed.","o":["been","be","to be"],"a":1,"w":"El subjuntivo de <i>be</i> es <i>be</i> para todas las personas."},
+{"p":"They insisted that she ___ the bill.","o":["to pay","paying","pay"],"a":2,"w":"<i>Insist that</i> pide subjuntivo; el tiempo de <i>insisted</i> no lo cambia."},
+{"p":"The committee proposed that the meeting ___ postponed.","o":["be","to be","been"],"a":0,"w":"Subjuntivo en pasiva: <i>be</i> + participio."},
+{"p":"I suggest that he ___ alone.","o":["to not travel","not travel","not travelling"],"a":1,"w":"La negativa es <i>not</i> + infinitivo, sin <i>do</i> ni <i>to</i>."},
+{"p":"If I ___ in your position, I'd ask for advice.","o":["am","be","were"],"a":2,"w":"Situación imaginaria: <i>were</i> para todas las personas."},
+{"p":"It's vital that the witness ___ the truth.","o":["telling","tell","to tell"],"a":1,"w":"<i>Vital that</i> + infinitivo sin <i>to</i>, y sin -s."}]},
+{"tipo":"parejas","titulo":"Expresiones fijas con subjuntivo","instr":"Une cada expresión con su significado. Cada letra se usa una vez.","opciones":["por así decirlo","basta con decir que…","pase lo que pase","si hace falta","lejos de mí la intención de…","puede que sea así, pero…"],"items":[
+{"p":"come what may [[C]]","w":"Literalmente, «venga lo que venga»."},
+{"p":"if need be [[D]]","w":"<i>Be</i> es aquí un subjuntivo antiguo: «si fuera necesario»."},
+{"p":"as it were [[A]]","w":"Suaviza una comparación o una palabra poco exacta."},
+{"p":"be that as it may [[F]]","w":"Aceptas lo dicho y añades un contraste. Es formal."},
+{"p":"suffice it to say [[B]]","w":"Resume sin entrar en detalles."},
+{"p":"far be it from me to [[E]]","w":"Introduce con cortesía una crítica o un consejo."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo en subjuntivo","instr":"Usa el verbo entre paréntesis. La versión británica con should también se acepta.","items":[
+{"p":"The coach demanded that every player [[arrive|should arrive]] by seven. (arrive)","w":"<i>Demand that</i> + infinitivo sin -s, aunque el sujeto sea singular."},
+{"p":"It is important that she [[be|should be]] present when the results are announced. (be)","w":"<i>Important that</i> + <i>be</i>, no <i>is</i>, en un texto formal."},
+{"p":"Our lawyer advised that he [[not sign|should not sign|shouldn't sign]] anything. (not / sign)","w":"Negativa del subjuntivo: <i>not</i> delante del verbo."},
+{"p":"The school insists that each pupil [[wear|should wear]] a helmet on the climbing wall. (wear)","w":"Es una exigencia, no un hecho: subjuntivo sin -s."},
+{"p":"The residents requested that the road [[be|should be]] closed to traffic. (be)","w":"<i>Request that</i> + pasiva en subjuntivo: <i>be closed</i>."},
+{"p":"Her only condition was that the money [[go|should go]] to charity. (go)","w":"También los sustantivos de exigencia, como <i>condition</i>, piden subjuntivo."},
+{"p":"He's my age, but he talks to me as if I [[were|was]] a child. (be)","w":"No lo soy: <i>were</i> es lo formal; <i>was</i> es habitual al hablar."}]},
+{"tipo":"huecos","titulo":"Di lo mismo con un subjuntivo","instr":"Completa la segunda frase para que signifique lo mismo. Usa el verbo de la primera.","items":[
+{"orig":"“You should see a specialist,” the nurse told him.","p":"The nurse recommended that he [[see|should see]] a specialist.","w":"El consejo pasa a <i>recommend that</i> + infinitivo."},
+{"orig":"Everyone must be treated fairly.","p":"It is vital that everyone [[be treated|should be treated]] fairly.","w":"Pasiva en subjuntivo: <i>be</i> + participio."},
+{"orig":"“Please don't post the photos, Nora,” he said.","p":"He asked that Nora [[not post|should not post|shouldn't post]] the photos.","w":"<i>Ask that</i> es una petición: negativa con <i>not</i> + infinitivo."},
+{"orig":"“Apologise at once, Mr Grey!” they said.","p":"They demanded that Mr Grey [[apologise|apologize|should apologise|should apologize]] at once.","w":"Exigencia con <i>demand that</i>: verbo sin -s ni pasado."},
+{"orig":"“Let's sell the building,” said the board.","p":"The board proposed that the building [[be sold|should be sold]].","w":"El edificio no vende, lo venden: pasiva en subjuntivo."},
+{"orig":"You aren't the manager, so you can't decide.","p":"If you [[were]] the manager, you could decide.","w":"Imaginas lo contrario de la realidad: <i>were</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"Dear residents,",
+"Following last month's incident, the safety inspector has recommended that the lift [[be::being/be/to be]] replaced. Until then, it is essential that nobody [[use::use/using/to use]] it without permission and that children not [[be left::be left/to be left/being left]] alone near the machinery.",
+"We also ask that each household [[keep::keeping/to keep/keep]] the stairs clear and that bicycles [[be stored::to be stored/be stored/storing]] in the garage. If this building [[were::were/be/being]] newer, the repairs would be simple. The company has suggested that the project not [[exceed::exceeding/to exceed/exceed]] six weeks."],
+"porque":["<i>Recommend that</i> + pasiva en subjuntivo: <i>be replaced</i>.","<i>Essential that</i> + infinitivo sin <i>to</i>.","Negativa en pasiva: <i>not</i> + <i>be</i> + participio.","<i>Ask that</i> + subjuntivo: <i>keep</i>, sin -s.","Pasiva en subjuntivo: alguien guarda las bicicletas.","Situación irreal en el presente: <i>were</i>.","<i>Suggest that</i> + <i>not</i> + infinitivo."]}
+]}

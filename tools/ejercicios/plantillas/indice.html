@@ -1,0 +1,15 @@
+<section class="band" id="indice"><div class="wrap">
+<nav class="crumbs" aria-label="Migas de pan"><a href="{{site}}">Inicio</a> / <span>Ejercicios</span></nav>
+<h1>Ejercicios de inglés con corrección al instante</h1>
+<p class="muted entrada">Elige una ficha, escribe tus respuestas y descubre al momento qué has fallado y por qué. Gratis y sin registro.</p>
+<label for="buscar">Busca un tema</label>
+<input type="text" id="buscar" placeholder="Por ejemplo: condicionales, make, viajes" autocomplete="off">
+<div class="grupos">
+<div><b id="g-nivel">Nivel</b><div class="filters" role="group" aria-labelledby="g-nivel" data-grupo="nivel">{{fnivel}}</div></div>
+<div><b id="g-destreza">Destreza</b><div class="filters" role="group" aria-labelledby="g-destreza" data-grupo="destreza">{{fdestreza}}</div></div>
+<div><b id="g-examen">Examen</b><div class="filters" role="group" aria-labelledby="g-examen" data-grupo="examen">{{fexamen}}</div></div>
+</div>
+<p id="cuenta" role="status" class="muted"></p>
+<div class="tgrid" id="lista">{{tarjetas}}</div>
+<div class="card" id="vacio" hidden><p>No hay fichas con esos filtros.</p><button type="button" class="btn n sm" id="limpiar">Quitar filtros</button></div>
+</div></section>

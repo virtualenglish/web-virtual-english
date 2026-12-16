@@ -1,0 +1,46 @@
+{
+"slug":"be-en-lugar-de-tener","nivel":"A2","destreza":"Vocabulario","truco":"la-edad-en-ingles","examenes":["A2 Key","Aptis"],
+"h1":"Be en lugar de «tener»","gancho":"No tienes 30 años: eres 30 años viejo. Edad, hambre, frío, suerte y más.",
+"titulo":"Be en lugar de tener: edad, hambre y frío (ejercicios A2)",
+"desc":"I'm 30, I'm hungry, you're right: expresiones con be que en español llevan «tener». Ejercicios A2 con corrección al instante y explicaciones claras.",
+"claves":"edad years old hungry thirsty cold hot right wrong lucky afraid tener hambre frío calor sueño razón suerte miedo",
+"intro":"En español «tenemos» años, hambre o razón. En inglés eso no se tiene: se es o se está, con <i>be</i> y un adjetivo.",
+"reglas":[
+{"t":"La edad","d":"<i>I'm 30</i> o <i>I'm 30 years old.</i> Nunca <i>I have 30 years.</i>"},
+{"t":"Lo que sientes","d":"<i>be hungry</i> (hambre), <i>thirsty</i> (sed), <i>cold</i> (frío), <i>hot</i> (calor), <i>sleepy</i> (sueño)."},
+{"t":"Otras con be","d":"<i>be right</i> (razón), <i>be lucky</i> (suerte), <i>be afraid of</i> (miedo), <i>be careful</i> (cuidado), <i>be in a hurry</i> (prisa)."},
+{"t":"Ojo","d":"<i>I'm cold</i> es «tengo frío», pero <i>I have a cold</i> es «estoy resfriado»."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Qué te pasa?","instr":"Completa con un adjetivo del recuadro. Usa cada uno una vez.","banco":["afraid","cold","hot","hungry","lucky","right","sleepy","thirsty"],"items":[
+{"p":"My mouth is dry and I need some water. I'm really [[thirsty]].","w":"La boca seca es la pista de que tienes sed: <i>be thirsty</i>."},
+{"p":"Can you close the window and give me a blanket? I'm [[cold]].","w":"La manta es la pista: <i>be cold</i> es tener frío."},
+{"p":"Is there anything to eat? I'm very [[hungry]].","w":"«Tener hambre» es <i>be hungry</i>."},
+{"p":"It's 38 degrees in here! Aren't you [[hot]]?","w":"Con 38 grados tienes calor: <i>be hot</i>."},
+{"p":"She found fifty euros in the street. She was very [[lucky]].","w":"«Tener suerte» es <i>be lucky</i>."},
+{"p":"My little brother is [[afraid]] of the dark.","w":"«Tener miedo de» es <i>be afraid of</i>."},
+{"p":"Yes, you're [[right]]. The answer is 36, not 35.","w":"«Tener razón» es <i>be right</i>."},
+{"p":"I can't keep my eyes open. I'm so [[sleepy]]!","w":"Se te cierran los ojos: <i>be sleepy</i> es tener sueño."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"No traduzcas «tener» palabra por palabra.","items":[
+{"p":"My grandfather ___ eighty years old.","o":["has","is","have"],"a":1,"w":"La edad va con <i>be</i>: <i>he is eighty</i>."},
+{"p":"___ you in a hurry?","o":["Do","Have","Are"],"a":2,"w":"«Tener prisa» es <i>be in a hurry</i>, y la pregunta empieza por <i>are</i>."},
+{"p":"I ___ hungry this morning, so I only had a coffee.","o":["wasn't","hadn't","didn't"],"a":0,"w":"<i>Be hungry</i> en pasado negativo: <i>wasn't</i>."},
+{"p":"Sorry, it was my mistake. I ___ wrong.","o":["had","was","have"],"a":1,"w":"<i>Be wrong</i> es estar equivocado, lo contrario de <i>be right</i>."},
+{"p":"___ careful! The floor is wet.","o":["Have","Do","Be"],"a":2,"w":"«Ten cuidado» es <i>be careful</i>."},
+{"p":"I can't go swimming today because I ___ a cold.","o":["have","am","do"],"a":0,"w":"Aquí sí va <i>have</i>: <i>have a cold</i> es estar resfriado."}]},
+{"tipo":"huecos","titulo":"Corrige la traducción literal","instr":"La primera frase tiene un error calcado del español. Completa la versión correcta, con una palabra por hueco.","items":[
+{"orig":"My cousin has fifteen years.","p":"My cousin [[is|'s]] fifteen years [[old]].","w":"Edad: <i>be</i> + número + <i>years old</i>."},
+{"orig":"I have cold. Where's my jumper?","p":"I [[am|'m]] cold. Where's my jumper?","w":"Es una sensación: <i>be cold</i>. <i>Have a cold</i> es otra cosa."},
+{"orig":"She doesn't have fear of dogs.","p":"She [[isn't|is not|'s not]] [[afraid|scared|frightened]] of dogs.","w":"«Tener miedo de» es <i>be afraid of</i>, en negativa con <i>isn't</i>."},
+{"orig":"How many years do you have?","p":"How [[old]] [[are]] you?","w":"La edad se pregunta con <i>how old</i> y <i>be</i>."},
+{"orig":"The children had much hunger after the match.","p":"The children [[were]] very hungry after the match.","w":"<i>Be hungry</i> en pasado. <i>Children</i> es plural: <i>were</i>."}]},
+{"tipo":"texto","titulo":"¿Be o have?","instr":"Escribe la forma correcta de be o have. Una palabra por hueco.","texto":[
+"Yesterday [[was]] my grandmother's birthday. She [[is|'s]] ninety years old now, but she still [[has]] a lot of energy!",
+"We [[had]] lunch together in the garden. After lunch my grandmother [[was]] cold, so I gave her my jacket. My little cousins [[were]] very thirsty and they drank all the lemonade.",
+"My uncle says that we [[are|'re]] lucky, and I think he [[is|'s]] right: we [[have]] a wonderful family."],
+"porque":["<i>Yesterday</i> pide el pasado de <i>be</i>: <i>was</i>.","La edad va con <i>be</i>, en presente por <i>now</i>.","La energía sí se tiene: <i>have</i>. Con <i>she</i>, <i>has</i>.","<i>Have lunch</i> es comer, en pasado.","«Tener frío» es <i>be cold</i>, en pasado.","«Tener sed» es <i>be thirsty</i>. <i>Cousins</i> es plural.","«Tener suerte» es <i>be lucky</i>.","«Tener razón» es <i>be right</i>.","Una familia sí se tiene: <i>have</i>."]},
+{"tipo":"parejas","titulo":"Une cada frase con su respuesta","instr":"Elige la respuesta más lógica. Usa cada letra una vez.","opciones":["We can go by train.","Oh dear. Do you need a tissue?","There are some sandwiches in the kitchen.","Take off your jumper, then."],"items":[
+{"p":"I'm hungry. [[C]]","w":"Si tiene hambre, le ofreces comida."},
+{"p":"I have a cold. [[B]]","w":"Está resfriado, así que le ofreces un pañuelo."},
+{"p":"I'm hot. [[D]]","w":"Si tiene calor, le sobra el jersey."},
+{"p":"I'm afraid of flying. [[A]]","w":"Le da miedo volar: el tren es la alternativa."}]}
+]}

@@ -1,0 +1,42 @@
+{
+"slug":"present-continuous","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"Present continuous","gancho":"What do you do o what are you doing? Habla de lo que pasa ahora.",
+"titulo":"Present continuous: ejercicios A1 con soluciones",
+"desc":"Ejercicios de present continuous para A1: am, is, are + -ing, negativas, preguntas y diferencia con el present simple, con explicaciones en español.",
+"claves":"presente continuo ing now at the moment gerundio",
+"intro":"Usa el <i>present continuous</i> para contar lo que está pasando ahora mismo o estos días.",
+"reglas":[
+{"t":"Forma","d":"<i>am, is, are</i> + verbo en -ing.<br><i>I'm reading. She's working.</i>"},
+{"t":"Negativa y pregunta","d":"<i>He isn't working.<br>Are you listening?</i>"},
+{"t":"La -ing","d":"<i>make, making</i> (sin la e).<br><i>sit, sitting</i> (doble consonante).<br><i>play, playing.</i>"},
+{"t":"Ojo","d":"«¿Qué haces?» ahora mismo es <i>What are you doing?</i> Para rutinas (<i>every day, usually</i>) usa el <i>present simple</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"Escribe la forma en -ing","instr":"Pon el verbo entre paréntesis en -ing. Cuidado con la ortografía.","items":[
+{"p":"I'm [[making]] coffee. (make)","w":"<i>Make</i> pierde la e final: <i>making</i>."},
+{"p":"She's [[running]] in the park. (run)","w":"Una vocal y una consonante al final: se dobla la n."},
+{"p":"They're [[waiting]] outside. (wait)","w":"Hay dos vocales delante de la t, así que no se dobla."},
+{"p":"We're [[having]] lunch. (have)","w":"<i>Have</i> pierde la e final: <i>having</i>."},
+{"p":"He's [[swimming]] in the sea. (swim)","w":"Una vocal y una consonante al final: se dobla la m."},
+{"p":"Lola is [[studying]] for her exam. (study)","w":"La y se mantiene delante de -ing: <i>studying</i>."},
+{"p":"It's [[raining]] again. (rain)","w":"Solo añades -ing: <i>raining</i>."},
+{"p":"I'm [[writing]] an email. (write)","w":"<i>Write</i> pierde la e final y lleva una sola t: <i>writing</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Fíjate en si pasa ahora o es una rutina.","items":[
+{"p":"Be quiet, please. The baby ___ now.","o":["sleeps","is sleeping","sleeping"],"a":1,"w":"Pasa ahora: <i>is</i> + -ing. Sin <i>is</i> la frase está incompleta."},
+{"p":"“What ___?” “I'm cooking dinner.”","o":["are you doing","you are doing","do you do"],"a":0,"w":"La respuesta habla de ahora, y en la pregunta <i>are</i> va delante de <i>you</i>."},
+{"p":"Look! It ___.","o":["snows","snowing","is snowing"],"a":2,"w":"<i>Look!</i> señala algo que ocurre ahora: <i>is snowing</i>."},
+{"p":"“Where's Raúl?” “He ___ a shower.”","o":["is having","has","having"],"a":0,"w":"Se está duchando ahora: <i>is having</i>."},
+{"p":"I usually ___ to work by bus.","o":["am going","going","go"],"a":2,"w":"<i>Usually</i> indica rutina: <i>present simple</i>."},
+{"p":"“Are you working?” “No, I ___.”","o":["don't","'m not","not"],"a":1,"w":"La pregunta lleva <i>are</i>, así que respondes con <i>be</i>: <i>I'm not</i>."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo completo","instr":"Pon el verbo entre paréntesis en present continuous. Puedes usar contracciones. En las preguntas, escribe una palabra por hueco.","items":[
+{"p":"Shh! I [[am trying|'m trying]] to read. (try)","w":"Con <i>I</i>: <i>am</i> + <i>trying</i>."},
+{"p":"We [[aren't watching|are not watching|'re not watching]] TV now. You can turn it off. (not / watch)","w":"Negativa con <i>we</i>: <i>aren't</i> + -ing."},
+{"p":"[[Are]] you [[listening]] to me? (listen)","w":"En la pregunta, <i>are</i> va delante de <i>you</i>."},
+{"p":"Marc [[is talking|'s talking]] on the phone at the moment. (talk)","w":"<i>Marc</i> es <i>he</i>: <i>is</i> + -ing."},
+{"p":"The children [[are playing|'re playing]] in the garden now. (play)","w":"<i>The children</i> es plural: <i>are</i> + -ing."},
+{"p":"My computer [[isn't working|is not working|'s not working]] today. (not / work)","w":"<i>My computer</i> es <i>it</i>: <i>isn't</i> + -ing."},
+{"p":"What [[is|'s]] Eva [[cooking]]? It smells great! (cook)","w":"Pregunta con <i>she</i>: <i>is</i> va delante del sujeto."}]},
+{"tipo":"texto","titulo":"Completa el mensaje","instr":"Elige la forma correcta. Algunas frases hablan de ahora y otras de rutinas.","texto":[
+"Hi Claudia! I [[am sitting::sit/am sitting/sitting]] on the beach right now. It's one o'clock and the sun [[is shining::is shining/shining/are shining]]. At the moment Paco [[is reading::reads/reading/is reading]] a book and the children [[are eating::eat/are eating/is eating]] ice cream.",
+"We [[come::come/are coming/comes]] here every summer. We usually [[stay::staying/are staying/stay]] in a small hotel, but this week we [[are staying::is staying/are staying/staying]] with my aunt. Oh, the children [[are calling::are calling/calling/calls]] me. Bye!"],
+"porque":["<i>Right now</i> indica que pasa ahora: <i>am sitting</i>.","<i>The sun</i> es singular: <i>is shining</i>.","<i>At the moment</i> pide <i>is</i> + -ing.","<i>The children</i> es plural: <i>are eating</i>.","<i>Every summer</i> es una costumbre: <i>present simple</i>.","<i>Usually</i> indica rutina: <i>present simple</i>.","Es algo temporal, solo esta semana: <i>are staying</i>.","Lo hacen ahora, y son varios: <i>are calling</i>."]}
+]}

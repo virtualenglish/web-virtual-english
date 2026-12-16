@@ -1,0 +1,47 @@
+{
+"slug":"used-to","nivel":"B1","destreza":"Gramática","examenes":["B1 Preliminary","Aptis"],
+"h1":"Used to: costumbres del pasado","gancho":"Lo que hacías antes y ya no haces. Y cuándo basta con el past simple.",
+"titulo":"Used to y past simple: ejercicios B1 con soluciones",
+"desc":"Ejercicios B1 de used to para hablar de hábitos del pasado: afirmativa, negativa, preguntas y diferencia con el past simple, con explicaciones en español.",
+"claves":"solia soler habitos costumbres pasado didn't use to past habits usually",
+"intro":"<i>Used to</i> habla de algo que antes era habitual o cierto y ahora ya no. Para algo que pasó una sola vez, usa el past simple.",
+"reglas":[
+{"t":"used to + infinitivo","d":"Costumbres o situaciones que han cambiado.<br><i>I used to have long hair.</i>"},
+{"t":"Negativa y pregunta","d":"Con <i>did</i>, se escribe <i>use</i>, sin -d.<br><i>I didn't use to cook. Did you use to cook?</i>"},
+{"t":"Past simple","d":"Hechos que pasaron una vez o un número concreto de veces: <i>I went to Rome twice.</i>"},
+{"t":"Ojo","d":"<i>Used to</i> es solo pasado. «Suelo cenar tarde» es <i>I usually have dinner late.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Antes sí o antes no?","instr":"Elige used to o didn't use to según el sentido. Cada opción se usa tres veces.","banco":["used to","didn't use to"],"items":[
+{"p":"I [[used to]] be very shy, but now I talk to everybody.","w":"Antes era tímido y ahora no: <i>used to</i> también vale para estados."},
+{"p":"My grandmother [[didn't use to]] have a mobile phone, but now she sends me messages every day.","w":"Antes no tenía móvil y ahora sí: negativa."},
+{"p":"We [[used to]] live in a village, but we moved to the city in 2018.","w":"Antes vivíamos en un pueblo y ya no."},
+{"p":"Leo [[didn't use to]] like vegetables, but now he eats them all the time.","w":"Ahora le gustan, así que antes no le gustaban."},
+{"p":"I [[didn't use to]] drink coffee. I only started when I got my first job.","w":"Empezó a tomar café después: antes no lo hacía."},
+{"p":"There [[used to]] be a cinema here, but they closed it and built a supermarket.","w":"<i>There used to be</i>: antes había y ya no hay."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Decide si es una costumbre que ya no existe, un hecho puntual o algo del presente.","items":[
+{"p":"I ___ my leg when I was ten.","o":["used to break","broke","use to break"],"a":1,"w":"Pasó una sola vez, no era una costumbre: past simple."},
+{"p":"My dad ___ a beard, but he doesn't have one any more.","o":["used to have","is used to have","use to have"],"a":0,"w":"Es una situación que ha cambiado: <i>used to</i> + infinitivo, sin <i>is</i> delante."},
+{"p":"Last Saturday we ___ to a concert.","o":["used to go","have gone","went"],"a":2,"w":"<i>Last Saturday</i> señala un día concreto: past simple."},
+{"p":"These days I ___ to work by bike.","o":["used to go","usually go","use to go"],"a":1,"w":"Habla de ahora (<i>these days</i>). «Suelo ir» es <i>I usually go</i>."},
+{"p":"___ you use to wear glasses at school?","o":["Did","Were","Do"],"a":0,"w":"La pregunta se hace con <i>did</i>, como en cualquier past simple."},
+{"p":"Marta ___ her driving test in 2021.","o":["used to pass","has passed","passed"],"a":2,"w":"Aprobó una vez y en una fecha terminada: past simple."},
+{"p":"When we were kids, we ___ football in the park every day.","o":["were used to play","used to play","use to play"],"a":1,"w":"Costumbre del pasado: <i>used to</i> + infinitivo, con -d en afirmativa."},
+{"p":"I ___ to Paris three times when I was a student.","o":["went","used to go","have been"],"a":0,"w":"Si dices cuántas veces pasó, usa el past simple, no <i>used to</i>."}]},
+{"tipo":"huecos","titulo":"Escribe la forma de used to","instr":"Completa con la forma correcta de used to (afirmativa, negativa o pregunta) y las palabras entre paréntesis.","items":[
+{"p":"I [[used to collect]] coins, but I gave them all to my cousin. (collect)","w":"Ya no colecciona monedas: <i>used to</i> + infinitivo."},
+{"p":"She [[didn't use to eat|did not use to eat]] fish, but now she loves it. (not / eat)","w":"Con <i>didn't</i> se escribe <i>use</i>, porque el pasado ya está en <i>did</i>."},
+{"p":"[[Did you use to share]] a room with your brother when you were little? (you / share)","w":"Pregunta: <i>did</i> + sujeto + <i>use to</i>, sin -d."},
+{"p":"My parents [[used to work]] together, but now my mum has her own shop. (work)","w":"Antes trabajaban juntos y ya no."},
+{"p":"There [[didn't use to be|did not use to be]] a bus to our village. Now there's one every hour. (not / be)","w":"«Antes no había»: <i>there didn't use to be</i>."},
+{"p":"What games [[did you use to play]] when you were a child? (you / play)","w":"Después de <i>what games</i> sigue el orden de pregunta: <i>did you use to</i>."}]},
+{"tipo":"texto","titulo":"Completa la historia","instr":"Escribe used to o didn't use to con el verbo si era una costumbre o una situación que duraba. Usa el past simple si pasó una sola vez.","texto":[
+"When my dad was a child, his life was very different. He [[used to live]] (live) on a farm, and he [[used to walk]] (walk) five kilometres to school every morning. His family [[didn't use to have|did not use to have]] (not / have) a television, so in the evenings they [[used to tell]] (tell) stories by the fire.",
+"One winter afternoon in 1985, he [[got]] (get) lost in the snow on his way home. A neighbour [[found]] (find) him two hours later and [[took]] (take) him back to the farm on her horse. That same night, his parents [[decided]] (decide) to move to the city."],
+"porque":["Situación que duraba y ya no es así: <i>used to live</i>.","Lo hacía <i>every morning</i>: una costumbre.","Situación en negativa: <i>didn't use to</i>, sin -d.","Era su costumbre <i>in the evenings</i>.","Pasó una tarde concreta: past simple de <i>get</i>.","Hecho puntual: <i>find, found</i>.","Hecho puntual: <i>take, took</i>.","Lo decidieron una vez, esa noche: past simple."]},
+{"tipo":"huecos","titulo":"Di lo mismo con used to","instr":"Completa la segunda frase con una forma de used to y el verbo de la primera, para que signifique lo mismo que la primera.","items":[
+{"orig":"I was a waiter, but I'm not any more.","p":"I [[used to be]] a waiter.","w":"<i>Not any more</i> indica que ha cambiado: <i>used to be</i>."},
+{"orig":"Eva smoked for years, but she doesn't smoke now.","p":"Eva [[used to smoke]].","w":"Hábito del pasado que ya dejó."},
+{"orig":"In the past we didn't travel much, but now we do.","p":"We [[didn't use to travel|did not use to travel]] much.","w":"Antes no y ahora sí: <i>didn't use to</i> + infinitivo."},
+{"orig":"Is it true that you had a motorbike years ago?","p":"[[Did you use to have]] a motorbike?","w":"Pregunta por una situación pasada: <i>did you use to have</i>."},
+{"orig":"This building was a hospital in the past.","p":"This building [[used to be]] a hospital.","w":"Antes lo era y ya no: <i>used to be</i>."}]}
+]}

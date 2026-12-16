@@ -1,0 +1,43 @@
+{
+"slug":"condicionales-mixtos","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Condicionales mixtos","gancho":"Cuando una mitad de la frase habla del pasado y la otra, de ahora.",
+"titulo":"Condicionales mixtos en inglés: ejercicios B2 con soluciones",
+"desc":"Practica los condicionales mixtos en inglés (mixed conditionals) con ejercicios B2 de pasado y presente, corrección al instante y explicaciones en español.",
+"claves":"mixed conditionals conditional segundo tercero if would would have past perfect",
+"intro":"Un condicional mixto une dos momentos distintos. Pregúntate cuándo ocurre cada mitad y tendrás los dos verbos.",
+"reglas":[
+{"t":"De pasado a presente","d":"If + past perfect, would + infinitivo.<br><i>If I had studied medicine, I'd be a doctor now.</i>"},
+{"t":"De presente a pasado","d":"If + past simple, would have + participio.<br><i>If I weren't so shy, I would have spoken to her.</i>"},
+{"t":"Busca las pistas","d":"<i>Now, today, still</i> señalan el presente. <i>Yesterday, last week, in 2010</i>, el pasado."},
+{"t":"Ojo","d":"Si las dos mitades son pasadas, no es mixto, es tercero: <i>If I'd studied, I'd have passed.</i>"}],
+"actividades":[
+{"tipo":"opcion","titulo":"¿De cuándo es el resultado?","instr":"Fíjate en la mitad que no lleva if: ¿habla del presente o del pasado?","items":[
+{"p":"If I'd had breakfast, I wouldn't be so hungry. → ___","o":["presente","pasado"],"a":0,"w":"<i>Wouldn't be</i>: tiene hambre ahora. Es un condicional mixto."},
+{"p":"If we'd taken a taxi, we'd have arrived on time. → ___","o":["presente","pasado"],"a":1,"w":"<i>We'd have arrived</i> es pasado, igual que la condición: tercer condicional."},
+{"p":"If she weren't so stubborn, she'd have apologised. → ___","o":["presente","pasado"],"a":1,"w":"Es terca siempre, pero no pidió perdón en un momento pasado: mixto."},
+{"p":"If they hadn't moved to Chile, they'd still live next door. → ___","o":["presente","pasado"],"a":0,"w":"<i>Still</i> señala el presente: seguirían viviendo al lado."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Busca la palabra que indica el momento de cada mitad.","items":[
+{"p":"If I had saved more money last year, I ___ able to buy a car now.","o":["had been","am","would be"],"a":2,"w":"Condición pasada y resultado de ahora: <i>would</i> + infinitivo."},
+{"p":"If Ben weren't afraid of flying, he ___ with us to Japan last spring.","o":["would have come","would come","came"],"a":0,"w":"<i>Last spring</i> sitúa el resultado en el pasado: <i>would have come</i>."},
+{"p":"You wouldn't feel sick now if you ___ all that cake.","o":["wouldn't have eaten","hadn't eaten","haven't eaten"],"a":1,"w":"Comerse la tarta es anterior: <i>if</i> + past perfect."},
+{"p":"If I ___ better at maths, I would have chosen engineering.","o":["were","would be","am"],"a":0,"w":"Se te dan mal siempre, también ahora: <i>if I were</i>."},
+{"p":"We ___ lost now if you had charged your phone.","o":["weren't","hadn't been","wouldn't be"],"a":2,"w":"El resultado es de ahora: <i>wouldn't be</i>."},
+{"p":"If Eva spoke German, the company ___ her to Berlin last month.","o":["would send","would have sent","had sent"],"a":1,"w":"No habla alemán (ahora) y no la enviaron (el mes pasado)."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Todas las frases son mixtas: una mitad es pasada y la otra habla de ahora o de siempre. Usa would en el resultado.","items":[
+{"p":"If you [[had listened|'d listened]] to me yesterday, you wouldn't be in this situation now. (listen)","w":"<i>Yesterday</i>: condición pasada, past perfect."},
+{"p":"If I had taken that job in Dublin, I [[would be living|'d be living|would live|'d live]] in Ireland now. (live)","w":"<i>Now</i>: resultado presente. También vale <i>would live</i>."},
+{"p":"If he [[weren't|wasn't|were not|was not]] such a forgetful person, he wouldn't have left his laptop on the bus. (not / be)","w":"Es despistado siempre, así que la condición va en past simple."},
+{"p":"If they hadn't missed the ferry this morning, they [[would be|'d be]] on the island right now. (be)","w":"<i>Right now</i> pide un resultado presente: <i>would be</i>."},
+{"p":"I [[would have lent|'d have lent]] you the money last week if I had a proper salary. (lend)","w":"No tienes un buen sueldo (ahora) y no lo prestaste (la semana pasada)."},
+{"p":"If my grandparents [[hadn't met|had not met|'d not met]] in 1962, I wouldn't be here today. (not / meet)","w":"La condición es de 1962: past perfect."}]},
+{"tipo":"huecos","titulo":"Di lo contrario con un condicional mixto","instr":"Completa la segunda frase con los mismos verbos de la primera.","items":[
+{"orig":"I broke my arm last week, so I can't play today.","p":"If I [[hadn't broken|had not broken|'d not broken]] my arm last week, I [[could play|would be able to play|'d be able to play|would play|'d play|might play|would be playing|'d be playing|could be playing|might be playing]] today.","w":"La rotura es pasada; no poder jugar es de hoy: <i>could play</i>."},
+{"orig":"Sara doesn't like crowds, so she didn't go to the festival last weekend.","p":"If Sara [[liked]] crowds, she [[would have gone|'d have gone|might have gone|could have gone]] to the festival last weekend.","w":"Su gusto es permanente (past simple); el festival ya pasó (<i>would have gone</i>)."},
+{"orig":"You didn't water the plants in July, so they are dead now.","p":"If you [[had watered|'d watered]] the plants in July, they [[wouldn't be|would not be|'d not be|might not be|mightn't be]] dead now.","w":"<i>In July</i> pide past perfect; <i>now</i>, <i>wouldn't be</i>."},
+{"orig":"I don't have a car, so I didn't drive you to the airport yesterday.","p":"If I [[had]] a car, I [[would have driven|'d have driven|could have driven|might have driven]] you to the airport yesterday.","w":"No tienes coche (ahora) y no lo llevaste (ayer)."}]},
+{"tipo":"texto","titulo":"Completa el texto: Two sisters","instr":"Elige la opción correcta para cada hueco.","texto":[
+"Ten years ago, my sister Irene and I were both offered places at a music school. She said yes and I said no. If I [[had accepted::would accept/had accepted/have accepted]], I [[might be::might be/was/had been]] a professional musician today. Instead, I work in a hospital, and I love it.",
+"Irene plays in an orchestra in Vienna. If she [[weren't::isn't/wouldn't be/weren't]] such a determined person, she [[would have given::would give/would have given/gave]] up years ago, because the beginning was very hard.",
+"We often joke about it. If I [[had::had/have/would have]] her talent, I [[would have said::had said/would say/would have said]] yes back then. And if she [[had chosen::had chosen/has chosen/would choose]] medicine like me, our parents [[wouldn't have::hadn't/wouldn't have/don't have]] free concert tickets now."],
+"porque":["La decisión fue hace diez años: past perfect.","<i>Today</i> sitúa el resultado en el presente: <i>might be</i>.","Es así siempre: past simple, <i>weren't</i>.","<i>Years ago</i> sitúa el resultado en el pasado.","No tiene ese talento, ni antes ni ahora: past simple.","<i>Back then</i> es pasado: <i>would have said</i>.","Elegir la carrera ocurrió en el pasado: past perfect.","<i>Now</i>: resultado presente con <i>wouldn't have</i> (no tendrían)."]}
+]}

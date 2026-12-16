@@ -1,0 +1,47 @@
+{
+"slug":"present-simple-o-continuous","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Present simple o present continuous","gancho":"¿I work o I'm working? Lo que haces siempre y lo que haces ahora.",
+"titulo":"Present simple o continuous: ejercicios A2 con soluciones",
+"desc":"Ejercicios de present simple y present continuous para A2: rutinas, acciones de ahora y verbos de estado, con corrección al instante y explicaciones.",
+"claves":"presente simple presente continuo now usually every day stative verbs verbos de estado rutinas",
+"intro":"En español «llueve» sirve para ahora y para siempre. En inglés tienes que elegir: <i>it rains</i> es la costumbre, <i>it's raining</i> es ahora.",
+"reglas":[
+{"t":"Present simple","d":"Rutinas y cosas que siempre son así: <i>I work in a bank. She plays tennis every Friday.</i>"},
+{"t":"Present continuous","d":"Lo que pasa ahora: am, is, are + -ing.<br><i>I'm cooking at the moment.</i>"},
+{"t":"Verbos de estado","d":"<i>Know, like, want, need, understand</i> van en present simple, aunque hables de ahora."},
+{"t":"Ojo","d":"No olvides el verbo <i>be</i>: <i>she is working</i>, no <i>she working</i>. Y la -s: <i>she works</i>."}],
+"actividades":[
+{"tipo":"opcion","titulo":"¿Siempre o ahora?","instr":"Busca la pista de cada frase y elige la forma correcta.","items":[
+{"p":"My dad ___ coffee every morning before work.","o":["drinks","is drinking"],"a":0,"w":"<i>Every morning</i> indica una rutina: present simple, con -s por <i>my dad</i>."},
+{"p":"Be quiet, please. The baby ___.","o":["sleeps","is sleeping"],"a":1,"w":"Pides silencio porque duerme en este momento: present continuous."},
+{"p":"Look! It ___.","o":["snows","is snowing"],"a":1,"w":"<i>Look!</i> señala algo que está pasando ahora mismo."},
+{"p":"We ___ to the cinema about once a month.","o":["go","are going"],"a":0,"w":"<i>Once a month</i> dice con qué frecuencia lo haces: es una costumbre."},
+{"p":"This shop ___ at nine every day.","o":["opens","is opening"],"a":0,"w":"Los horarios fijos van en present simple."},
+{"p":"“Where's Nora?” “She's in the garden. She ___ the plants.”","o":["waters","is watering"],"a":1,"w":"Explicas qué hace Nora en este momento."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Pon el verbo entre paréntesis en present simple o present continuous. Puedes usar contracciones.","items":[
+{"p":"Emma [[is wearing|'s wearing]] a red coat today. (wear)","w":"Describes la ropa que lleva hoy, no la que lleva siempre."},
+{"p":"My brother [[washes]] his car every Sunday. (wash)","w":"Es una rutina. Los verbos en <i>-sh</i> añaden <i>-es</i>."},
+{"p":"Sorry, I [[don't understand|do not understand]] this exercise. (not / understand)","w":"<i>Understand</i> es un verbo de estado: present simple, aunque hables de ahora."},
+{"p":"Please turn the TV down. I [[am trying|'m trying]] to study. (try)","w":"La tele te molesta ahora, mientras intentas estudiar."},
+{"p":"Carlos [[doesn't eat|does not eat]] meat. He's a vegetarian. (not / eat)","w":"Es vegetariano, así que no la come nunca: <i>doesn't</i> + infinitivo."},
+{"p":"Take your umbrella. It [[is raining|'s raining]]. (rain)","w":"Necesitas el paraguas porque llueve en este momento."},
+{"p":"My bus [[leaves]] at 7.30 every morning. (leave)","w":"Es un horario fijo: present simple, con -s por <i>my bus</i>."},
+{"p":"Listen! The neighbours [[are having]] a party again. (have)","w":"<i>Listen!</i> indica que ocurre ahora. <i>Have</i> pierde la <i>-e</i>: <i>having</i>."}]},
+{"tipo":"opcion","titulo":"Cuidado con la forma","instr":"Solo una opción es correcta. Fíjate en los verbos de estado.","items":[
+{"p":"I ___ the answer! It's number four.","o":["am knowing","know","knowing"],"a":1,"w":"<i>Know</i> es un verbo de estado y no se usa en -ing."},
+{"p":"This soup ___ fantastic! What's in it?","o":["is tasting","taste","tastes"],"a":2,"w":"<i>Taste</i> (saber a) es un estado. <i>This soup</i> lleva -s."},
+{"p":"What kind of music ___?","o":["do you like","are you liking","are you like"],"a":0,"w":"Con <i>like</i> preguntas por gustos: present simple con <i>do</i>."},
+{"p":"We ___ any milk. Can you buy some?","o":["aren't having","not have","don't have"],"a":2,"w":"<i>Have</i> con el sentido de «tener» es un estado: <i>don't have</i>."},
+{"p":"My cousin usually works in a shop, but this week she ___ in an office.","o":["work","is working","working"],"a":1,"w":"Es algo temporal, solo esta semana. No olvides <i>is</i>."},
+{"p":"I ___ a new phone, but they're very expensive.","o":["want","am wanting","wanting"],"a":0,"w":"<i>Want</i> es un verbo de estado: present simple."}]},
+{"tipo":"texto","titulo":"Completa el mensaje","instr":"Escribe el verbo entre paréntesis en present simple o present continuous. Puedes usar contracciones.","texto":[
+"Hi Leo! I [[am writing|'m writing]] (write) this message from a campsite in Scotland. It's seven in the evening and my parents [[are cooking]] (cook) dinner outside. My little sister isn't helping: she [[is playing|'s playing]] (play) with a dog right now.",
+"We [[come]] (come) here every summer because my mum [[loves]] (love) the mountains. We usually [[get up]] (get up) early and go for a walk. My dad [[doesn't like|does not like]] (not / like) camping very much, but he [[is smiling|'s smiling]] (smile) at the moment, so I think he's happy.",
+"And you? What [[are you doing]] (you / do) right now?"],
+"porque":["Escribes el mensaje en este momento.","Cuentas qué hacen a esa hora, mientras escribes.","<i>Right now</i> indica que ocurre ahora.","<i>Every summer</i>: lo hacéis todos los años.","<i>Love</i> es un estado. <i>My mum</i> lleva -s.","<i>Usually</i> indica una costumbre.","<i>Like</i> es un estado. Con <i>my dad</i>, <i>doesn't</i>.","<i>At the moment</i> indica que ocurre ahora.","<i>Right now</i>: pregunta en present continuous, con <i>are</i> delante de <i>you</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Estas preguntas se parecen mucho, pero no significan lo mismo. Usa cada letra una vez.","opciones":["I'm a nurse.","I'm looking for my keys.","She's tall and very friendly.","Football and video games."],"items":[
+{"p":"What is she like? [[C]]","w":"<i>What is she like?</i> pregunta cómo es: aquí <i>like</i> no es «gustar»."},
+{"p":"What are you doing? [[B]]","w":"Pregunta qué haces ahora mismo."},
+{"p":"What does she like? [[D]]","w":"Con <i>does</i>, <i>like</i> es un verbo: preguntas qué le gusta."},
+{"p":"What do you do? [[A]]","w":"<i>What do you do?</i> es la forma normal de preguntar por el trabajo."}]}
+]}

@@ -1,0 +1,41 @@
+{
+"slug":"future-continuous-y-perfect","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Future continuous y future perfect","gancho":"Estaré haciendo o habré hecho: sitúate en el futuro y mira alrededor.",
+"titulo":"Future continuous y future perfect: ejercicios B2",
+"desc":"Ejercicios de future continuous y future perfect para B2: will be doing o will have done, con by, by the time y soluciones explicadas en español.",
+"claves":"futuro continuo futuro perfecto will be doing will have done by the time this time tomorrow",
+"intro":"Imagina un momento del futuro. Si la acción está en marcha, usa el continuous; si ya ha terminado, el perfect.",
+"reglas":[
+{"t":"Future continuous","d":"Will be + -ing: acción en marcha.<br><i>At ten I'll be working.</i>"},
+{"t":"Future perfect","d":"Will have + participio: acción terminada antes.<br><i>By ten I'll have finished.</i>"},
+{"t":"Pistas","d":"<i>This time tomorrow</i> pide continuous. <i>By Friday, by the time…</i>, con acciones completas, perfect."},
+{"t":"Ojo","d":"Detrás de <i>when</i> y <i>by the time</i> va presente, no <i>will</i>: <i>By the time you arrive, we'll have left.</i>"}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Pregúntate si la acción estará en marcha o ya terminada.","items":[
+{"p":"Don't call me at nine. I ___ dinner with my boss then.","o":["'ll have had","'ll be having","have had"],"a":1,"w":"A las nueve la cena estará en marcha: <i>will be</i> + -ing."},
+{"p":"By Friday, we ___ all our exams, so we can celebrate that night.","o":["will have finished","will be finishing","finish"],"a":0,"w":"El viernes ya estarán hechos: <i>will have</i> + participio."},
+{"p":"This time next week, I ___ on a beach in Cádiz.","o":["will have lain","lie","will be lying"],"a":2,"w":"<i>This time next week</i> señala una acción en marcha."},
+{"p":"By the time you ___ home, the film will have finished.","o":["will get","get","will have got"],"a":1,"w":"Detrás de <i>by the time</i> va presente, aunque hables del futuro."},
+{"p":"She ___ her degree by next summer.","o":["has completed","completes","will have completed"],"a":2,"w":"<i>By next summer</i>: terminado antes de ese momento."},
+{"p":"In ten years' time, more people ___ from home.","o":["will be working","have worked","worked"],"a":0,"w":"Describes una situación en marcha en ese futuro."},
+{"p":"___ the car this afternoon? I need it if you don't.","o":["Will you have used","Will you be using","Have you used"],"a":1,"w":"El future continuous sirve para preguntar planes con educación."},
+{"p":"The shop ___ by the time we get there, so let's go tomorrow.","o":["will have closed","has closed","closed"],"a":0,"w":"Cuando lleguéis, ya estará cerrada: future perfect."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Usa el future continuous o el future perfect del verbo entre paréntesis. Puedes usar contracciones.","items":[
+{"p":"At this time tomorrow, we [[will be flying|'ll be flying]] over the Atlantic. (fly)","w":"En ese momento el vuelo estará en marcha."},
+{"p":"I [[will have read|'ll have read]] the whole report by six o'clock. (read)","w":"<i>The whole report</i> y <i>by six</i>: la tarea estará terminada."},
+{"p":"Don't phone between two and three, because the baby [[will be sleeping|'ll be sleeping]]. (sleep)","w":"Acción en marcha durante ese rato: continuous."},
+{"p":"By the end of the year, they [[will have saved|'ll have saved]] enough for a new boiler. (save)","w":"Habrán reunido la cantidad antes de esa fecha: perfect."},
+{"p":"How many countries [[will you have visited]] by the time you're thirty? (you / visit)","w":"Cuentas cosas completas hasta un momento futuro: perfect."},
+{"p":"The builders started late, so when we move in on Monday, they [[won't have finished|will not have finished|'ll not have finished]] the kitchen yet. (not / finish)","w":"El lunes no habrán terminado: <i>won't have</i> + participio."},
+{"p":"You'll recognise me at the station because I [[will be wearing|'ll be wearing]] a red scarf. (wear)","w":"Lo llevarás puesto en ese momento: continuous."}]},
+{"tipo":"huecos","titulo":"Sitúate en el futuro","instr":"Completa la segunda frase con el verbo entre paréntesis en future continuous o future perfect.","items":[
+{"orig":"I'm going to finish the book before Sunday.","p":"By Sunday, I [[will have finished|'ll have finished]] the book. (finish)","w":"<i>By Sunday</i>: antes de ese día, ya terminado."},
+{"orig":"Our train leaves at seven tomorrow and arrives at nine.","p":"At eight o'clock tomorrow, we [[will be travelling|'ll be travelling]] on the train. (travel)","w":"A las ocho estaréis en pleno viaje: continuous."},
+{"orig":"The match starts at eight tonight and ends at about ten.","p":"At nine o'clock tonight, they [[will still be playing|'ll still be playing|will be still playing|'ll be still playing]]. (still / play)","w":"El partido seguirá en marcha. <i>Still</i> va detrás de <i>will</i>."},
+{"orig":"They got married in June 2000.","p":"In June 2030, they [[will have been|'ll have been]] married for thirty years. (be)","w":"Duración acumulada hasta un momento futuro: perfect."},
+{"orig":"The concert ends at eleven, and we'll get there at half past eleven.","p":"By the time we get there, the concert [[will have ended|'ll have ended]]. (end)","w":"Acaba antes de vuestra llegada: perfect."}]},
+{"tipo":"texto","titulo":"Completa el texto: A year on a farm","instr":"Pon los verbos entre paréntesis en future continuous o future perfect.","texto":[
+"Next Monday I start work on a farm in Ireland. At this time next week, I [[will be feeding|'ll be feeding]] (feed) sheep instead of answering emails. My sister is sure that I [[will have given|'ll have given]] (give) up by Christmas, but she's wrong.",
+"I'm going to keep a diary. By the end of the first month, I [[will have learnt|'ll have learnt|will have learned|'ll have learned]] (learn) hundreds of new words, and by the spring I [[will have met|'ll have met]] (meet) everyone in the village. My parents are coming in May. When they walk out of the airport, I [[will be waiting|'ll be waiting]] (wait) for them with a big sign. By then, I hope, they [[will have forgotten|'ll have forgotten]] (forget) how messy my bedroom was. And by the time the year ends, I [[will have spent|'ll have spent]] (spend) twelve months without a single meeting."],
+"porque":["<i>At this time next week</i>: acción en marcha.","<i>By Christmas</i>: ya habrá ocurrido antes de esa fecha.","<i>By the end of</i>: resultado completo hasta ese momento.","<i>By the spring</i>: para entonces ya habrá conocido a todos.","Estará esperando cuando ellos salgan: continuous.","<i>By then</i>: ocurrido antes de ese momento.","Doce meses completos: future perfect."]}
+]}

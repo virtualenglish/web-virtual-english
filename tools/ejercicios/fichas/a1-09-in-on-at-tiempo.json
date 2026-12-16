@@ -1,0 +1,44 @@
+{
+"slug":"in-on-at-tiempo","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"In, on, at con el tiempo","gancho":"¿In Monday, on Monday o at Monday? Horas, días y meses sin dudas.",
+"titulo":"In, on, at (tiempo): ejercicios A1 con soluciones",
+"desc":"Practica las preposiciones de tiempo in, on y at con horas, días, fechas, meses y años en ejercicios A1 corregidos y explicados en español.",
+"claves":"preposiciones de tiempo prepositions of time horas días meses fechas",
+"intro":"Para decir cuándo pasa algo, el inglés usa tres preposiciones. Piensa de lo más preciso (<i>at</i>) a lo más amplio (<i>in</i>).",
+"reglas":[
+{"t":"At: horas","d":"<i>at five o'clock, at midnight, at night.</i><br>En inglés británico, también <i>at the weekend.</i>"},
+{"t":"On: días y fechas","d":"<i>on Monday, on 3 June, on Monday morning.</i>"},
+{"t":"In: periodos","d":"Meses, años, estaciones y partes del día: <i>in May, in 2020, in summer, in the evening.</i>"},
+{"t":"Ojo","d":"«El lunes» es <i>on Monday</i>, no <i>the Monday</i>. Con <i>next, last, this</i> y <i>every</i> no pongas preposición."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿In, on o at?","instr":"Elige la preposición que va con cada expresión de tiempo.","banco":["in","on","at"],"items":[
+{"p":"[[at]] six o'clock","w":"Las horas van con <i>at</i>."},
+{"p":"[[on]] Monday","w":"Los días van con <i>on</i>."},
+{"p":"[[in]] July","w":"Los meses van con <i>in</i>."},
+{"p":"[[in]] the afternoon","w":"Las partes del día van con <i>in the</i>."},
+{"p":"[[at]] night","w":"Es la excepción: <i>at night</i>, sin <i>the</i>."},
+{"p":"[[on]] 5 May","w":"Las fechas con día van con <i>on</i>."},
+{"p":"[[in]] 2010","w":"Los años van con <i>in</i>."},
+{"p":"[[in]] winter","w":"Las estaciones van con <i>in</i>."},
+{"p":"[[on]] Friday evening","w":"Si aparece el día, manda el día: <i>on</i>."},
+{"p":"[[at]] midnight","w":"Es una hora exacta: <i>at</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"My birthday is ___ 14 March.","o":["in","at","on"],"a":2,"w":"Es una fecha con día: <i>on</i>."},
+{"p":"The class starts ___ half past nine.","o":["at","on","in"],"a":0,"w":"Es una hora: <i>at</i>."},
+{"p":"It's very hot here ___ August.","o":["on","in","at"],"a":1,"w":"<i>August</i> es un mes: <i>in</i>."},
+{"p":"See you ___!","o":["on next Tuesday","next Tuesday","in next Tuesday"],"a":1,"w":"Con <i>next</i> no se pone preposición."},
+{"p":"I drink coffee ___ the morning.","o":["at","on","in"],"a":2,"w":"Parte del día: <i>in the morning</i>."},
+{"p":"What do you do ___ Sundays?","o":["on","in","at"],"a":0,"w":"Los días van con <i>on</i>. En plural significa «los domingos»."}]},
+{"tipo":"huecos","titulo":"Escribe la preposición","instr":"Completa con in, on o at.","items":[
+{"p":"The shop opens [[at]] 10 a.m.","w":"Es una hora: <i>at</i>."},
+{"p":"My sister was born [[in]] 1998.","w":"Es un año: <i>in</i>."},
+{"p":"We have a big party [[on]] 31 December.","w":"Es una fecha con día: <i>on</i>."},
+{"p":"It often rains here [[in]] spring.","w":"Es una estación: <i>in</i>."},
+{"p":"We have lunch [[at]] midday.","w":"<i>Midday</i> es un momento exacto: <i>at</i>."},
+{"p":"Let's meet [[on]] Thursday morning.","w":"Dice qué día es, así que va <i>on</i>, no <i>in</i>."},
+{"p":"The street is very quiet [[at]] night.","w":"Se dice <i>at night</i>, aunque digamos <i>in the morning</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige in, on o at para cada hueco.","banco":["in","on","at"],"texto":[
+"My week is very busy. I start work [[at]] eight and finish [[at]] four. I have English lessons [[on]] Tuesdays, and [[on]] Friday afternoons I play basketball. I usually study [[in]] the evening and go to bed [[at]] eleven.",
+"My next holiday is [[in]] September. My flight is [[on]] 12 September, very early: [[at]] six o'clock!"],
+"porque":["<i>Eight</i> es una hora: <i>at</i>.","<i>Four</i> también es una hora: <i>at</i>.","<i>Tuesdays</i> son días: <i>on</i>.","Aparece el día (<i>Friday</i>): <i>on</i>.","Parte del día: <i>in the evening</i>.","<i>Eleven</i> es una hora: <i>at</i>.","Solo dice el mes: <i>in</i>.","Ahora dice el día y el mes: <i>on</i>.","Es una hora: <i>at</i>."]}
+]}

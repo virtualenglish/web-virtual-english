@@ -1,0 +1,47 @@
+{
+"slug":"modales-de-deduccion","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Modales de deducción","gancho":"Debe de ser, no puede ser, quizá fue: saca conclusiones como un detective.",
+"titulo":"Modales de deducción en inglés: ejercicios B2 resueltos",
+"desc":"Ejercicios B2 de modales de deducción en presente y pasado: must be, can't have been, might have gone, con soluciones al instante y explicadas en español.",
+"claves":"modal verbs deduction speculation must can't might may could have been probabilidad",
+"intro":"Elige el modal según lo seguro que estés. Después mira si hablas de ahora o del pasado.",
+"reglas":[
+{"t":"Seguro que sí: must","d":"<i>She must be tired.</i><br>Debe de estar cansada."},
+{"t":"Seguro que no: can't","d":"<i>It can't be true.</i><br>No puede ser verdad. También <i>couldn't</i>."},
+{"t":"Quizá: might, may, could","d":"<i>He might be at home.</i><br>Los tres valen. En negativa: <i>might not, may not.</i>"},
+{"t":"Ojo","d":"En pasado, modal + <i>have</i> + participio: <i>It must have rained.</i> Y lo contrario de <i>must</i> aquí es <i>can't</i>, no <i>mustn't</i>."}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une la situación y la deducción","instr":"Elige la letra que corresponde. Cada una se usa una vez.","opciones":["They can't have had breakfast.","She must have passed.","It might be the postman.","He must be a fan.","Somebody must have moved it."],"items":[
+{"p":"Lola came out of the exam office with a huge smile. [[B]]","w":"La sonrisa es la prueba: seguro que ha aprobado."},
+{"p":"There's someone at the door, but I'm not expecting anyone. [[C]]","w":"No lo sabes: <i>might</i> expresa una posibilidad."},
+{"p":"The children are asking for lunch at ten in the morning. [[A]]","w":"Tienen mucha hambre: seguro que no han desayunado."},
+{"p":"My bag isn't where I left it. [[E]]","w":"No se mueve sola: seguro que alguien la ha movido."},
+{"p":"He has posters of that singer all over his room. [[D]]","w":"Deducción sobre el presente: <i>must be</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Busca la pista que te dice si es seguro, imposible o solo posible.","items":[
+{"p":"You've been driving for ten hours. You ___ be exhausted.","o":["can't","must","mustn't"],"a":1,"w":"Diez horas al volante: es casi seguro, <i>must</i>."},
+{"p":"That ___ be Julia. She's in Canada this week.","o":["can't","must","might"],"a":0,"w":"Está en Canadá, así que es imposible: <i>can't</i>."},
+{"p":"I'm not sure where Leo is. He ___ be in the garden.","o":["must","can't","might"],"a":2,"w":"<i>I'm not sure</i>: es solo una posibilidad."},
+{"p":"The ground is wet. It ___ during the night.","o":["must rain","must have rained","can't have rained"],"a":1,"w":"Deduces algo pasado por una prueba: <i>must have</i> + participio."},
+{"p":"I'm certain she ___ have got my message, because she would have answered.","o":["must","might","can't"],"a":2,"w":"No contestó, así que es imposible que lo recibiera."},
+{"p":"I can't find my keys. I ___ them at the office, but I'm not sure.","o":["might have left","might leave","must leave"],"a":0,"w":"Posibilidad sobre el pasado: <i>might have</i> + participio."},
+{"p":"All the lights are off, so they ___ to bed already.","o":["must go","can't have gone","must have gone"],"a":2,"w":"<i>Already</i> y las luces apagadas apuntan a algo que ya ha ocurrido."},
+{"p":"He only started the book an hour ago. He ___ have finished all 600 pages. It's impossible.","o":["must","can't","might"],"a":1,"w":"Es imposible: <i>can't have</i> + participio."}]},
+{"tipo":"huecos","titulo":"¿Cómo de seguro estás?","instr":"Escribe un modal y el verbo entre paréntesis. La pista te dice si es seguro que sí, seguro que no o quizá. Decide tú si es presente o pasado.","items":[
+{"p":"Ana isn't answering her phone. She [[might be|may be|could be]] in a meeting. (be / quizá)","w":"Posibilidad ahora: <i>might</i>, <i>may</i> o <i>could</i> + infinitivo."},
+{"p":"He eats there every day. He [[must love]] the food. (love / seguro que sí)","w":"Deducción casi segura sobre el presente: <i>must</i> + infinitivo."},
+{"p":"You [[can't be|cannot be|can not be|couldn't be|could not be]] hungry again. We've just eaten. (be / seguro que no)","w":"Imposible en el presente: <i>can't be</i>."},
+{"p":"The sausages have disappeared. The dog [[must have eaten|must've eaten]] them. (eat / seguro que sí)","w":"Ya ha ocurrido: <i>must have</i> + participio."},
+{"p":"They [[can't have seen|cannot have seen|can not have seen|couldn't have seen|could not have seen|can't've seen|couldn't've seen]] us last night. It was too dark. (see / seguro que no)","w":"Imposible en el pasado: <i>can't have</i> o <i>couldn't have</i> + participio."},
+{"p":"I don't know why Omar was late yesterday. He [[might have missed|may have missed|could have missed|might've missed|may've missed|could've missed]] the train. (miss / quizá)","w":"Posibilidad en el pasado: <i>might have</i> + participio."}]},
+{"tipo":"huecos","titulo":"Di lo mismo con un modal","instr":"Completa la segunda frase con un modal para que signifique lo mismo que la primera.","items":[
+{"orig":"I'm sure she is at home.","p":"She [[must be]] at home.","w":"Seguro y presente: <i>must be</i>."},
+{"orig":"I'm sure it wasn't expensive.","p":"It [[can't have been|cannot have been|can not have been|couldn't have been|could not have been|can't've been|couldn't've been]] expensive.","w":"Seguro que no y pasado: <i>can't have been</i>."},
+{"orig":"Perhaps they got lost.","p":"They [[might have got|may have got|could have got|might've got|may've got|could've got]] lost.","w":"<i>Perhaps</i> y pasado: <i>might have</i> + participio."},
+{"orig":"It's possible that he isn't well.","p":"He [[might not be|may not be|mightn't be]] well.","w":"Quizá no: <i>might not</i>. <i>Can't</i> sería «seguro que no»."},
+{"orig":"I'm sure you left it in the taxi.","p":"You [[must have left|must've left]] it in the taxi.","w":"Seguro y pasado: <i>must have left</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto: Nobody at home","instr":"Elige la opción correcta para cada hueco.","texto":[
+"When we arrived at my aunt's house, nobody opened the door. “She [[can't be::must be/can't be/can't have been]] at home,” said my brother Carlos. “Her car isn't here.” “But listen, the radio is on,” I said. “She [[must have::can't have/must/must have]] forgotten to turn it off.”",
+"We waited for twenty minutes. “She [[might have gone::might have gone/might go/can't have gone]] to the supermarket,” said Carlos, “or to the gym. I really don't know.” Then we saw that the garden table was ready for a party. “She [[must be::can't be/must have/must be]] expecting visitors,” I said. “Well, it [[can't be::might be/can't be/must be]] us. She doesn't know we're here.”",
+"At that moment my aunt appeared with a huge cake. “Your mother told me everything,” she laughed. “Carlos, you [[must have::must have/must/should]] forgotten that it's your birthday.”"],
+"porque":["El coche no está: es imposible que esté en casa ahora.","La radio está encendida: deducción sobre algo pasado, <i>must have</i> + participio.","<i>I really don't know</i>: posibilidad sobre algo que ya ha ocurrido.","La mesa puesta es la prueba: <i>must be</i> + -ing.","Ella no sabe que están allí, así que es imposible.","Delante del participio <i>forgotten</i> hace falta <i>have</i>."]}
+]}

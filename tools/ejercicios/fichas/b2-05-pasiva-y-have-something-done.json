@@ -1,0 +1,47 @@
+{
+"slug":"pasiva-y-have-something-done","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Pasiva avanzada y have something done","gancho":"«Me corté el pelo»: ¿lo hiciste tú o fuiste a la peluquería?",
+"titulo":"Pasiva y have something done: ejercicios B2",
+"desc":"Ejercicios B2 de voz pasiva en todos los tiempos, he is said to y have something done, con corrección al instante y cada respuesta explicada en español.",
+"claves":"passive voice voz pasiva causative causativo impersonal is said to get something done",
+"intro":"La pasiva pone el foco en lo que ocurre, no en quién lo hace. Y cuando pagas a alguien para que lo haga, usas <i>have something done</i>.",
+"reglas":[
+{"t":"Pasiva","d":"<i>Be</i> en el tiempo que toque + participio: <i>It is being repaired. It has been sold. It must be done.</i>"},
+{"t":"Pasiva impersonal","d":"«Se dice que…»: <i>It is said that he is rich</i> o <i>He is said to be rich.</i>"},
+{"t":"have something done","d":"Otra persona lo hace por ti.<br><i>I had my car washed.</i>"},
+{"t":"Ojo","d":"<i>I cut my hair</i> significa que te lo cortaste tú. Si fuiste a la peluquería: <i>I had my hair cut.</i>"}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"The bridge ___ at the moment, so take another route.","o":["is repairing","is being repaired","has repaired"],"a":1,"w":"El puente no repara nada: pasiva en presente continuo, <i>is being</i> + participio."},
+{"p":"The results ___ yet.","o":["haven't been published","haven't published","aren't publishing"],"a":0,"w":"Alguien los publica: pasiva. <i>Yet</i> pide present perfect."},
+{"p":"He is said ___ three houses.","o":["that he has","having","to have"],"a":2,"w":"Con la persona como sujeto: <i>is said to</i> + infinitivo."},
+{"p":"It ___ that the museum will open next spring.","o":["expects","is expected","is expecting"],"a":1,"w":"«Se espera que» es <i>it is expected that</i>."},
+{"p":"I ___ yesterday, and now my neck is cold.","o":["had my hair cut","had my hair cutting","was cut my hair"],"a":0,"w":"Te lo cortó otra persona: <i>have</i> + objeto + participio."},
+{"p":"We should ___ about the change last week. Nobody said a word.","o":["be told","have told","have been told"],"a":2,"w":"Modal en pasado y pasiva: <i>should have been</i> + participio."},
+{"p":"Where can I ___ my phone repaired?","o":["do","have","be"],"a":1,"w":"<i>Have something repaired</i>: que te lo arreglen."}]},
+{"tipo":"huecos","titulo":"Pasa la frase a pasiva","instr":"Completa la segunda frase con el verbo en pasiva, en el mismo tiempo. No digas quién hace la acción.","items":[
+{"orig":"They are building a new library.","p":"A new library [[is being built|'s being built]].","w":"<i>Are building</i> pasa a <i>is being built</i>."},
+{"orig":"Somebody has stolen my bike.","p":"My bike [[has been stolen|'s been stolen]].","w":"Present perfect: <i>has been</i> + participio."},
+{"orig":"They will announce the winner on Friday.","p":"The winner [[will be announced|'ll be announced]] on Friday.","w":"Futuro: <i>will be</i> + participio."},
+{"orig":"Someone was following us.","p":"We [[were being followed]].","w":"Pasado continuo: <i>were being</i> + participio."},
+{"orig":"You must wear a helmet in this area.","p":"A helmet [[must be worn]] in this area.","w":"Detrás del modal va <i>be</i> + participio."},
+{"orig":"They had cancelled the flight before we arrived.","p":"The flight [[had been cancelled|'d been cancelled]] before we arrived.","w":"Past perfect: <i>had been</i> + participio."}]},
+{"tipo":"huecos","titulo":"Que lo haga otro","instr":"Usa have + algo + participio con las palabras entre paréntesis. El trabajo lo hace otra persona.","items":[
+{"p":"We [[had the kitchen painted|got the kitchen painted]] last month. (the kitchen / paint)","w":"Contratasteis a alguien: <i>had</i> + objeto + participio. <i>Get</i> es más informal."},
+{"p":"I can't talk now. I'm at the optician's and I'm [[having my eyes tested|getting my eyes tested]]. (my eyes / test)","w":"Ocurre ahora mismo: <i>I'm having</i> + objeto + participio."},
+{"p":"These days she [[has her car washed|gets her car washed]] every month at the same garage. (her car / wash)","w":"Es una costumbre: presente simple de <i>have</i>."},
+{"p":"You should [[have that tooth checked|get that tooth checked]] as soon as possible. (that tooth / check)","w":"Detrás de <i>should</i>, <i>have</i> en infinitivo."},
+{"p":"Have you ever [[had your fortune told|got your fortune told]]? (your fortune / tell)","w":"Con <i>have you ever</i>, participio: <i>had</i>. «Que te lean el futuro»."},
+{"p":"They are going to [[have the roof repaired|get the roof repaired]] before winter. (the roof / repair)","w":"Detrás de <i>going to</i>, infinitivo: <i>have</i> + objeto + participio."}]},
+{"tipo":"huecos","titulo":"Se dice, se cree, se espera","instr":"Completa la segunda frase en pasiva con el mismo verbo de opinión (think, say, believe…).","items":[
+{"orig":"People think that the painting is worth a fortune.","p":"The painting [[is thought to be|'s thought to be]] worth a fortune.","w":"Empieza por el cuadro, así que sigue <i>to be</i>."},
+{"orig":"People say that she speaks six languages.","p":"She [[is said to speak|'s said to speak]] six languages.","w":"Sujeto personal: <i>is said to</i> + infinitivo."},
+{"orig":"They believe that the thief left the country.","p":"The thief [[is believed to have left|'s believed to have left]] the country.","w":"La acción es anterior: <i>to have</i> + participio."},
+{"orig":"Everyone expects that prices will rise.","p":"It [[is expected|'s expected]] that prices will rise.","w":"Con <i>it</i> se mantiene <i>that</i> y la frase entera."},
+{"orig":"People know that the tower was built in 1450.","p":"It [[is known|'s known]] that the tower was built in 1450.","w":"«Se sabe que»: <i>it is known that</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto: The old station","instr":"Elige la opción correcta para cada hueco.","texto":[
+"The old railway station in our town closed in 1985, and for years nothing [[was done::did/was done/has done]] with it. Last year it [[was bought::was bought/bought/has been bought]] by a group of neighbours, and since then most of the building [[has been restored::has restored/is restoring/has been restored]].",
+"The main hall [[is being painted::is painting/is being painted/has painted]] at the moment, and it will open as a café in May. “We are doing most of the work ourselves,” says Rosa, one of the neighbours, “but we're having the electrical system [[checked::checked/check/checking]] by a professional.”",
+"The building is said [[to be::that is/being/to be]] the oldest station in the region, so nothing can [[be changed::be changed/been changed/to be changed]] without permission."],
+"porque":["Nadie hizo nada con ella: pasiva en pasado.","<i>By a group</i> indica quién: pasiva. <i>Last year</i> pide past simple.","<i>Since then</i> pide present perfect, aquí en pasiva.","Está ocurriendo: <i>is being</i> + participio.","<i>Have something checked</i>: lo revisa otra persona.","<i>Is said to be</i>: se dice que es.","Detrás de <i>can</i>, <i>be</i> + participio."]}
+]}

@@ -1,0 +1,48 @@
+{
+"slug":"reported-speech","nivel":"B1","destreza":"Gramática","examenes":["B1 Preliminary","Aptis"],
+"h1":"Reported speech: estilo indirecto","gancho":"She said me… no. Cuenta lo que dijo otra persona sin perderte con los tiempos.",
+"titulo":"Reported speech: ejercicios B1 con soluciones",
+"desc":"Ejercicios B1 de reported speech o estilo indirecto: frases y preguntas sencillas, cambios de tiempo verbal y say o tell, con explicaciones en español.",
+"claves":"estilo indirecto indirect speech say tell said told asked if whether",
+"intro":"Al contar lo que alguien dijo, el verbo da un paso atrás en el tiempo. Si algo sigue siendo cierto, a veces no cambia, pero aquí practicamos siempre el cambio.",
+"reglas":[
+{"t":"Un paso atrás","d":"am → was, do → did, will → would, can → could.<br>have done y did → had done"},
+{"t":"say o tell","d":"<i>Tell</i> lleva la persona justo detrás: <i>She told me that…</i> <i>Say</i>, no: <i>She said that…</i>"},
+{"t":"Preguntas","d":"Orden de frase normal, sin <i>do</i> ni <i>did</i>. Si se responde con sí o no, <i>if</i>.<br><i>He asked me if I was ready.</i>"},
+{"t":"Ojo","d":"«Me dijo» es <i>he told me</i> o <i>he said to me</i>, nunca <i>he said me</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Said o told?","instr":"Elige el verbo. Mira si justo detrás está la persona que escucha.","banco":["said","told"],"items":[
+{"p":"Clara [[told]] me that she was tired.","w":"Detrás va <i>me</i>, la persona que escucha: <i>told</i>."},
+{"p":"Paul [[said]] that he couldn't come to dinner.","w":"No se dice a quién: <i>said</i>."},
+{"p":"The doctor [[told]] my father that he needed more exercise.","w":"Detrás va la persona, <i>my father</i>: <i>told</i>."},
+{"p":"They [[said]] it was a great film.","w":"Detrás va directamente el mensaje: <i>said</i>. <i>That</i> se puede omitir."},
+{"p":"My sister [[said]] to me that she wanted a dog.","w":"Con <i>to me</i> solo vale <i>said</i>. <i>Tell</i> va sin <i>to</i>."},
+{"p":"Nobody [[told]] us that the shop was closed.","w":"Detrás va <i>us</i>: <i>told</i>."},
+{"p":"He was an honest boy and he always [[told]] the truth.","w":"Expresión fija: <i>tell the truth</i>, decir la verdad."}]},
+{"tipo":"opcion","titulo":"Da un paso atrás","instr":"Pasa las palabras a estilo indirecto. El tiempo verbal debe dar siempre un paso atrás.","items":[
+{"p":"“I work in a bank.” → She said that she ___ in a bank.","o":["works","worked","would work"],"a":1,"w":"De presente simple a past simple: <i>work</i> pasa a <i>worked</i>."},
+{"p":"“I'm studying.” → Ivan said that he ___.","o":["was studying","studied","is studying"],"a":0,"w":"<i>Am studying</i> pasa a <i>was studying</i>: solo cambia el verbo <i>be</i>."},
+{"p":"“I'll help you.” → My brother said that he ___ me.","o":["helped","will help","would help"],"a":2,"w":"<i>Will</i> pasa a <i>would</i>."},
+{"p":"“I can't swim.” → Elena told me that she ___ swim.","o":["can't","couldn't","didn't"],"a":1,"w":"<i>Can't</i> pasa a <i>couldn't</i>."},
+{"p":"“We've finished.” → They said that they ___.","o":["had finished","have finished","would finish"],"a":0,"w":"El present perfect pasa a <i>had</i> + participio."},
+{"p":"“What do you want?” → He asked me what ___.","o":["did I want","I want","I wanted"],"a":2,"w":"Sin <i>did</i> y con el sujeto delante del verbo, que va en pasado."},
+{"p":"“Are you hungry?” → She asked me ___ I was hungry.","o":["that","if","what"],"a":1,"w":"La pregunta se responde con sí o no: en indirecto lleva <i>if</i>."}]},
+{"tipo":"huecos","titulo":"¿Qué dijeron?","instr":"Completa la frase en estilo indirecto. El verbo debe dar un paso atrás en el tiempo, aunque la situación siga siendo cierta.","items":[
+{"orig":"“I love this song,” said Julia.","p":"Julia said that she [[loved]] that song.","w":"Presente simple a past simple: <i>love, loved</i>."},
+{"orig":"“We are waiting for the bus,” they said.","p":"They said that they [[were waiting]] for the bus.","w":"<i>Are waiting</i> pasa a <i>were waiting</i>."},
+{"orig":"“I have lost my keys,” said Hugo.","p":"Hugo said that he [[had lost|'d lost]] his keys.","w":"<i>Have lost</i> pasa a <i>had lost</i>."},
+{"orig":"“It will be sunny,” said the woman on the radio.","p":"The woman on the radio said that it [[would be|'d be]] sunny.","w":"<i>Will be</i> pasa a <i>would be</i>."},
+{"orig":"“I don't eat meat,” said Irene.","p":"Irene told us that she [[didn't eat|did not eat]] meat.","w":"<i>Don't</i> pasa a <i>didn't</i> y el verbo sigue en infinitivo."},
+{"orig":"“I saw Nina at the station,” said Adam.","p":"Adam told me that he [[had seen|'d seen]] Nina at the station.","w":"El past simple también da un paso atrás: <i>saw</i> pasa a <i>had seen</i>."},
+{"orig":"“I can speak Italian,” said my boss.","p":"My boss said that she [[could speak]] Italian.","w":"<i>Can</i> pasa a <i>could</i>, con el infinitivo detrás."}]},
+{"tipo":"huecos","titulo":"¿Qué preguntaron?","instr":"Completa la pregunta en estilo indirecto. El verbo debe dar un paso atrás. Recuerda el orden de las palabras.","items":[
+{"orig":"“What time is it?”","p":"A man in the street asked me what time [[it was]].","w":"Primero el sujeto y luego el verbo: <i>it was</i>, no <i>was it</i>."},
+{"orig":"“Where do you work?”","p":"She asked me where [[I worked]].","w":"Desaparece <i>do</i> y <i>you</i> pasa a ser <i>I</i>: <i>I worked</i>."},
+{"orig":"“Do you like jazz?”","p":"Marc asked me [[if|whether]] I [[liked]] jazz.","w":"Pregunta de sí o no: <i>if</i> (o <i>whether</i>), sin <i>do</i>, y verbo en pasado."},
+{"orig":"“Can you open the door?”","p":"My neighbour asked me if I [[could open]] the door.","w":"<i>Can</i> pasa a <i>could</i> y va detrás del sujeto."},
+{"orig":"“Why are you laughing?”","p":"The teacher asked us why [[we were laughing]].","w":"<i>You</i> somos nosotros y el sujeto va delante: <i>we were laughing</i>."}]},
+{"tipo":"texto","titulo":"El mensaje de Grace","instr":"Lee el mensaje y completa el resumen. Elige el primer verbo y escribe los demás huecos, siempre con un paso atrás en el tiempo.","texto":[
+"Grace's message: “I'm at the airport, but my flight is late. I haven't eaten anything and I'm getting bored. I'll call you tomorrow. Do you have my keys? Can you feed the cat?”",
+"Yesterday Grace sent me a message from the airport. She [[said::told/said/asked]] that her flight [[was]] late. She told me that she [[hadn't eaten|had not eaten|'d not eaten]] anything and that she [[was getting]] bored. She also said that she [[would call|'d call]] me the next day. Then she asked me [[if|whether]] I [[had]] her keys and if I [[could feed]] the cat."],
+"porque":["No se dice a quién justo detrás: <i>said</i>.","<i>Is</i> pasa a <i>was</i>.","<i>Haven't eaten</i> pasa a <i>hadn't eaten</i>.","<i>Am getting</i> pasa a <i>was getting</i>.","<i>Will</i> pasa a <i>would</i>, y <i>tomorrow</i> a <i>the next day</i>.","Pregunta de sí o no: <i>if</i> o <i>whether</i>.","<i>Do you have</i> pasa a <i>I had</i>, sin auxiliar.","<i>Can</i> pasa a <i>could</i>."]}
+]}

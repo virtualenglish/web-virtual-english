@@ -1,0 +1,46 @@
+{
+"slug":"past-simple","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Past simple: regulares e irregulares","gancho":"¿Did you went? No. Verbos, preguntas y negativas en pasado.",
+"titulo":"Past simple en inglés: ejercicios A2 con soluciones",
+"desc":"Practica el past simple con verbos regulares e irregulares, preguntas y negativas con did. Ejercicios A2 corregidos al instante y explicados en español.",
+"claves":"pasado simple verbos irregulares regulares did didn't was were ayer yesterday ago last",
+"intro":"El past simple cuenta hechos terminados: ayer, la semana pasada, en 2019. El verbo cambia en afirmativa, pero con <i>did</i> vuelve al infinitivo.",
+"reglas":[
+{"t":"Regulares","d":"Añaden -ed: <i>play, played.</i> Cuidado con <i>try, tried</i> y <i>plan, planned.</i>"},
+{"t":"Irregulares","d":"Hay que aprenderlos: <i>see, saw; give, gave; come, came.</i> La forma es igual para todas las personas."},
+{"t":"Preguntas y negativas","d":"Did + sujeto + infinitivo: <i>Did you see it?</i><br>Didn't + infinitivo: <i>I didn't see it.</i>"},
+{"t":"Ojo","d":"El pasado se marca una sola vez: <i>I didn't go</i>, no <i>I didn't went</i>. Y <i>be</i> no usa <i>did</i>: <i>Were you ill?</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"Del presente al pasado","instr":"Escribe el past simple de cada verbo.","items":[
+{"p":"go → [[went]]","w":"Irregular: <i>went</i> no se parece en nada a <i>go</i>."},
+{"p":"study → [[studied]]","w":"Regular. Consonante + <i>y</i> cambia a <i>-ied</i>."},
+{"p":"buy → [[bought]]","w":"Irregular: <i>bought</i>, como <i>think, thought</i>."},
+{"p":"stop → [[stopped]]","w":"Regular. Una vocal corta y una consonante final: se dobla la <i>p</i>."},
+{"p":"take → [[took]]","w":"Irregular: <i>took</i>, con doble <i>o</i>."},
+{"p":"arrive → [[arrived]]","w":"Regular. Ya termina en <i>-e</i>, así que solo añade <i>-d</i>."},
+{"p":"write → [[wrote]]","w":"Irregular: <i>wrote</i>, como <i>drive, drove</i>."},
+{"p":"eat → [[ate]]","w":"Irregular: <i>ate</i>. <i>Eaten</i> es el participio."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Fíjate en si la frase necesita did, was o were.","items":[
+{"p":"___ you see Marta yesterday?","o":["Were","Did","Do"],"a":1,"w":"<i>See</i> es un verbo normal: la pregunta en pasado lleva <i>did</i>."},
+{"p":"We ___ the film, so we left early.","o":["didn't like","didn't liked","don't liked"],"a":0,"w":"<i>Didn't</i> ya marca el pasado, así que detrás va el infinitivo."},
+{"p":"Where ___ last summer?","o":["you went","did you went","did you go"],"a":2,"w":"Orden: palabra interrogativa + <i>did</i> + sujeto + infinitivo."},
+{"p":"I ___ very tired last night.","o":["did","was","were"],"a":1,"w":"<i>Tired</i> es un adjetivo y va con <i>be</i>. Con <i>I</i>, <i>was</i>."},
+{"p":"Who ___ this cake? It's delicious!","o":["did made","maked","made"],"a":2,"w":"<i>Who</i> es el sujeto, así que no hace falta <i>did</i>."},
+{"p":"They ___ at home when I called.","o":["weren't","didn't be","didn't were"],"a":0,"w":"<i>Be</i> forma la negativa solo, sin <i>did</i>."}]},
+{"tipo":"huecos","titulo":"Negativas y preguntas","instr":"Convierte cada frase en negativa o en pregunta. Escribe las palabras que faltan, con el mismo verbo.","items":[
+{"orig":"Ana lost her keys.","p":"Ana [[didn't lose|did not lose]] her keys.","w":"<i>Lost</i> vuelve al infinitivo, <i>lose</i>, detrás de <i>didn't</i>."},
+{"orig":"They came by train.","p":"[[Did they come]] by train?","w":"<i>Did</i> va delante del sujeto y <i>came</i> vuelve a <i>come</i>."},
+{"orig":"He was at school on Monday.","p":"He [[wasn't|was not]] at school on Monday.","w":"<i>Was</i> solo necesita <i>not</i>, nunca <i>didn't</i>."},
+{"orig":"You slept well.","p":"[[Did you sleep]] well?","w":"El pasado ya está en <i>did</i>, por eso <i>sleep</i> y no <i>slept</i>."},
+{"orig":"We paid in cash.","p":"We [[didn't pay|did not pay]] in cash.","w":"<i>Paid</i> vuelve a <i>pay</i> detrás de <i>didn't</i>."},
+{"orig":"The shop opened at ten.","p":"[[Did the shop open]] at ten?","w":"<i>Did</i> + sujeto completo (<i>the shop</i>) + infinitivo."}]},
+{"tipo":"texto","titulo":"Completa la historia","instr":"Escribe el verbo entre paréntesis en past simple.","texto":[
+"Last Saturday was a strange day. I [[woke up]] (wake up) late because my alarm [[didn't ring|did not ring]] (not / ring). I [[ran]] (run) to the station, but I [[missed]] (miss) the train, so I [[caught]] (catch) the next one.",
+"At eleven I [[got]] (get) to my cousin's wedding, but there [[was]] (be) nobody there! I [[phoned]] (phone) my mum and she [[told]] (tell) me the truth: the wedding [[wasn't|was not]] (not / be) that Saturday. I was a week early!"],
+"porque":["<i>Wake</i> es irregular: <i>woke</i>.","Negativa: <i>didn't</i> + infinitivo.","<i>Run</i> es irregular: <i>ran</i>.","<i>Miss</i> es regular: <i>missed</i>.","<i>Catch</i> es irregular: <i>caught</i>, como <i>teach, taught</i>.","<i>Get</i> es irregular: <i>got</i>. <i>Get to</i> es «llegar a».","<i>Nobody</i> es singular: <i>there was</i>.","<i>Phone</i> es regular y ya termina en <i>-e</i>.","<i>Tell</i> es irregular: <i>told</i>.","<i>The wedding</i> es singular: <i>wasn't</i>, sin <i>did</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Mira cómo empieza cada pregunta. Usa cada letra una vez.","opciones":["Yes, they did.","No, he wasn't.","By bus.","At about midnight."],"items":[
+{"p":"How did you get there? [[C]]","w":"<i>How</i> con <i>get there</i> pregunta por el medio de transporte."},
+{"p":"Did your parents enjoy the concert? [[A]]","w":"Si la pregunta empieza con <i>did</i>, la respuesta corta también lleva <i>did</i>."},
+{"p":"When did you get home? [[D]]","w":"<i>When</i> pregunta por el momento."},
+{"p":"Was Tom at the party? [[B]]","w":"Pregunta con <i>was</i>, respuesta corta con <i>wasn't</i>."}]}
+]}
