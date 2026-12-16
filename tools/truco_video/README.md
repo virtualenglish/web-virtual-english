@@ -32,3 +32,11 @@ sin `slug` sale como "Próximamente". Campos de un truco publicado:
    El acento TIENE que ser de España: comprueba el audio final con un modelo Gemini (p. ej. gemini-3-flash-preview: «¿acento de España o latinoamericano?»)
    y si sale latino, borra /tmp/truco_work/<slug> y repite. (gemini-3.1-flash-tts-preview tendía a sonar latinoamericano.)
 4. `python3 tools/build.py`, revisar `trucos/<slug>/index.html`, commit y push a `main` (la web se actualiza en ~1 min).
+5. Acento frase a frase: si el audio sale «latino», mira cada `/tmp/truco_work/<slug>/NN.wav` en español, borra solo el que
+   falle (o reescribe esa frase) y vuelve a ejecutar `make.py` (reutiliza el resto).
+6. **Muestra para estados de WhatsApp** (Óscar, 16/12/2026). Tiene que ser un GANCHO, nunca el truco entero (si lo ven
+   entero no entran en la web): `python3 -I tools/truco_video/estado.py "$PWD" <slug>` (después de make.py) genera en
+   `/mnt/project-files/trucos/estado/` la imagen `estado-<slug>.jpg` (la pregunta del «Pruébate», sin respuesta), el vídeo
+   `estado-<slug>.mp4` (~20 s: gancho + pregunta con cuenta atrás, termina en la imagen) y `estado-<slug>.txt` (texto con
+   el enlace). Revisa que no se vea la solución y, en la respuesta del día, adjunta el .jpg y el .mp4 y pega el texto
+   en un bloque listo para copiar.
