@@ -282,3 +282,5 @@ footer .legalrow a{display:inline;padding:0}
 @keyframes dkring{to{transform:scale(2.4);opacity:0}}
 .dkspk{position:fixed;width:10px;height:10px;z-index:36;pointer-events:none;background:#f5c542;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:dkspk .8s ease-out forwards}
 @keyframes dkspk{to{transform:translate(var(--dx),var(--dy)) scale(.4) rotate(180deg);opacity:0}}
+.dkhome .dkvid{display:block;width:100%;max-width:480px;height:auto;margin:0 auto;background:var(--mint);-webkit-mask-image:linear-gradient(#000 72%,transparent 98%);mask-image:linear-gradient(#000 72%,transparent 98%)}
+@media(max-width:700px){.dkhome .dkvid{max-width:300px}}

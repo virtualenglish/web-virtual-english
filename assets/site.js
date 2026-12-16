@@ -164,3 +164,8 @@ setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;cons
     setTimeout(function(){fab.classList.remove('squash');fab.classList.add('tip');setTimeout(function(){fab.classList.remove('tip')},6000)},650);
   },1200);
 })();
+
+/* Donky real en la portada: quieto si el usuario prefiere menos movimiento */
+(function(){var v=document.querySelector('.dkhome .dkvid');if(!v)return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();return}
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{rootMargin:'200px'}).observe(v)}})();
