@@ -1,0 +1,50 @@
+{
+"slug":"comida-y-bebida","nivel":"A1","destreza":"Vocabulario","examenes":[],
+"h1":"Comida y bebida en inglés","gancho":"¿A bread o some bread? Aprende a comprar y a pedir en un restaurante.",
+"titulo":"Comida y bebida en inglés: ejercicios A1 con soluciones",
+"desc":"Practica el vocabulario de comida y bebida en inglés: alimentos, some, much y many, y frases para el restaurante. Ejercicios A1 explicados en español.",
+"claves":"food and drink alimentos restaurante restaurant contables incontables menu",
+"intro":"Comprar, cocinar, pedir en un café: estas palabras las usarás desde el primer viaje.",
+"reglas":[
+{"t":"Se cuentan","d":"<i>an apple, two eggs, some potatoes.</i> Para preguntar: <i>How many eggs?</i>"},
+{"t":"No se cuentan","d":"<i>bread, rice, water, cheese, sugar.</i> Para preguntar: <i>How much rice?</i>"},
+{"t":"Para pedir","d":"<i>I'd like a coffee, please.<br>Can I have a glass of water?</i>"},
+{"t":"Ojo","d":"«Un pan» no es <i>a bread</i>, sino <i>some bread.</i> Y <i>jam</i> es «mermelada»; el jamón es <i>ham.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Qué tipo de alimento es?","instr":"Elige el grupo. Cada palabra se usa dos veces.","banco":["drink","fruit","meat","vegetable"],"items":[
+{"p":"Beef is a type of [[meat]].","w":"<i>Beef</i> es carne de vaca o ternera."},
+{"p":"Carrots are a type of [[vegetable]].","w":"Las zanahorias son una verdura: <i>vegetable</i>."},
+{"p":"Orange juice is a type of [[drink]].","w":"<i>Juice</i> es zumo, así que es una bebida."},
+{"p":"Strawberries are a type of [[fruit]].","w":"Las fresas son una fruta: <i>fruit</i>."},
+{"p":"Ham is a type of [[meat]].","w":"<i>Ham</i> es jamón: carne de cerdo."},
+{"p":"Beer is a type of [[drink]].","w":"<i>Beer</i> es cerveza: una bebida."},
+{"p":"Onions are a type of [[vegetable]].","w":"La cebolla es una verdura: <i>vegetable</i>."},
+{"p":"Pears are a type of [[fruit]].","w":"Las peras son una fruta: <i>fruit</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"Can I have a ___ of water, please?","o":["glass","slice","plate"],"a":0,"w":"El agua se sirve en un vaso: <i>a glass of water</i>."},
+{"p":"I'd like ___ bread, please.","o":["a","many","some"],"a":2,"w":"<i>Bread</i> no se cuenta en inglés: <i>some bread</i>."},
+{"p":"We need two ___ for this cake.","o":["flour","eggs","butter"],"a":1,"w":"Con <i>two</i> hace falta un nombre en plural: <i>eggs</i>."},
+{"p":"How ___ sugar do you want?","o":["many","much","lot"],"a":1,"w":"<i>Sugar</i> no se cuenta: <i>how much</i>."},
+{"p":"You eat soup with a ___.","o":["fork","knife","spoon"],"a":2,"w":"La sopa se come con cuchara: <i>spoon</i>."},
+{"p":"I have toast with strawberry ___ for breakfast.","o":["jam","ham","soup"],"a":0,"w":"La mermelada es <i>jam</i>. <i>Ham</i> es jamón."},
+{"p":"How ___ potatoes do we need?","o":["many","much","any"],"a":0,"w":"<i>Potatoes</i> se puede contar: <i>how many</i>."}]},
+{"tipo":"huecos","titulo":"Adivina la palabra","instr":"Lee la pista y escribe la comida o la bebida. Tienes la primera letra.","inicial":true,"items":[
+{"p":"It's yellow and it comes from milk. You can eat it in a sandwich. It's [[cheese]].","w":"Viene de la leche y va en bocadillos: el queso, <i>cheese</i>."},
+{"p":"It's a hot drink. British people often have it with milk. It's [[tea]].","w":"El té con leche es muy típico: <i>tea</i>."},
+{"p":"It's a long, yellow fruit. It's a [[banana]].","w":"Fruta larga y amarilla: <i>banana</i>, con una sola n cada vez."},
+{"p":"It's small and white, and you need it to make paella. It's [[rice]].","w":"El ingrediente básico de la paella es el arroz: <i>rice</i>."},
+{"p":"It lives in the sea and you can eat it. It's [[fish]].","w":"Vive en el mar y se come: pescado, <i>fish</i>."},
+{"p":"It's white and it isn't sweet. You put it on chips. It's [[salt]].","w":"No es dulce y se echa en las patatas: la sal, <i>salt</i>."},
+{"p":"It's a hot, black drink. Many people have it in the morning. It's [[coffee]].","w":"Se escribe con doble f y doble e: <i>coffee</i>."}]},
+{"tipo":"texto","titulo":"En el restaurante","instr":"Completa el diálogo. Cada palabra se usa una vez.","banco":["bill","bottle","dessert","hungry","menu","salad","salmon","table"],"texto":[
+"Waiter: Good evening. A [[table]] for two?",
+"Lucía: Yes, please. Can we see the [[menu]]? We don't know what to eat.",
+"Waiter: Of course. Here you are.",
+"Lucía: I'd like some fish. The [[salmon]] with rice for me, please.",
+"Omar: The chicken for me, with a green [[salad]]. And a [[bottle]] of water, please.",
+"Waiter: Would you like a [[dessert]]?",
+"Lucía: Yes, chocolate cake for me, please.",
+"Omar: Nothing for me, thanks. I'm not [[hungry]] now. Can we pay, please?",
+"Waiter: Yes, here's the [[bill]]. It's thirty euros."],
+"porque":["Al llegar pides una mesa: <i>a table for two</i>.","La carta es <i>the menu</i>: ahí miras qué comer.","Quiere pescado: <i>salmon</i> es salmón.","<i>Green salad</i> es ensalada verde.","<i>A bottle of water</i>: una botella de agua.","La tarta de chocolate es un postre: <i>dessert</i>, con doble s.","«No tengo hambre» es <i>I'm not hungry</i>, con <i>be</i>.","Para pagar te traen la cuenta: <i>the bill</i>."]}
+]}

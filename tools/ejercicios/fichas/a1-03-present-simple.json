@@ -1,0 +1,42 @@
+{
+"slug":"present-simple","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"Present simple","gancho":"She work… no. Practica la -s de tercera persona, do y does.",
+"titulo":"Present simple en inglés: ejercicios A1 con soluciones",
+"desc":"Ejercicios de present simple para A1: la -s de tercera persona, do y does, don't y doesn't, con corrección al instante y explicaciones en español.",
+"claves":"presente simple do does don't doesn't tercera persona rutinas",
+"intro":"Usa el <i>present simple</i> para hablar de rutinas, gustos y cosas que siempre son verdad.",
+"reglas":[
+{"t":"Afirmativa","d":"<i>I work, you work, they work</i>, pero <i>he works, she works, it works.</i>"},
+{"t":"Cambios con la -s","d":"<i>go, goes; watch, watches; study, studies.</i><br>Irregular: <i>have, has.</i>"},
+{"t":"Negativa y pregunta","d":"<i>I don't work. She doesn't work.<br>Do you work? Does she work?</i>"},
+{"t":"Ojo","d":"La -s aparece una sola vez. Si ya está en <i>does</i> o <i>doesn't</i>, el verbo va sin ella: <i>Does he work?</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Con -s o sin -s?","instr":"Escribe el verbo entre paréntesis en present simple, en afirmativa.","items":[
+{"p":"My mum [[works]] in a hospital. (work)","w":"<i>My mum</i> equivale a <i>she</i>: añade -s."},
+{"p":"I [[live]] near the beach. (live)","w":"Con <i>I</i> el verbo no cambia."},
+{"p":"Dani [[watches]] TV every evening. (watch)","w":"Los verbos que acaban en -ch añaden -es: <i>watches</i>."},
+{"p":"We [[play]] tennis on Sundays. (play)","w":"Con <i>we</i> el verbo no lleva -s."},
+{"p":"The baby [[cries]] a lot at night. (cry)","w":"Consonante + y: la y cambia a -ies, <i>cries</i>."},
+{"p":"Irene [[goes]] to the gym every Monday. (go)","w":"<i>Go</i> añade -es en tercera persona: <i>goes</i>."},
+{"p":"My cousins [[study]] in Madrid. (study)","w":"<i>My cousins</i> equivale a <i>they</i>: sin -s."},
+{"p":"Bea [[has]] lunch at two o'clock. (have)","w":"<i>Have</i> es irregular: con <i>she</i> es <i>has</i>."}]},
+{"tipo":"huecos","titulo":"¿Do, does, don't o doesn't?","instr":"Fíjate en el sujeto y en si la frase es una pregunta o una negación.","banco":["do","does","don't","doesn't"],"items":[
+{"p":"Where [[do]] you live?","w":"Pregunta con <i>you</i>: <i>do</i>."},
+{"p":"What time [[does]] the shop open?","w":"<i>The shop</i> equivale a <i>it</i>: <i>does</i>, y <i>open</i> va sin -s."},
+{"p":"I [[don't]] drink coffee. I hate it!","w":"Es una negación con <i>I</i>: <i>don't</i>."},
+{"p":"My dad [[doesn't]] drive. He goes everywhere by bus.","w":"Negación con <i>he</i>: <i>doesn't</i>."},
+{"p":"How often [[do]] your friends call you?","w":"<i>Your friends</i> es plural: <i>do</i>."},
+{"p":"This phone [[doesn't]] work. I need a new one.","w":"<i>This phone</i> es singular y la frase es negativa: <i>doesn't</i>."},
+{"p":"We [[don't]] work on Saturdays. It's our day off.","w":"Negación con <i>we</i>: <i>don't</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"He ___ speak French.","o":["don't","doesn't","isn't"],"a":1,"w":"Con <i>he</i> la negativa es <i>doesn't</i>. <i>Isn't</i> no va con <i>speak</i>."},
+{"p":"___ she like fish?","o":["Do","Is","Does"],"a":2,"w":"Pregunta con <i>she</i>: <i>does</i>."},
+{"p":"Does your brother ___ football?","o":["play","plays","playing"],"a":0,"w":"La -s ya está en <i>does</i>, así que el verbo va sin ella."},
+{"p":"“Do you like pizza?” “Yes, I ___.”","o":["like","am","do"],"a":2,"w":"En la respuesta corta repites <i>do</i>: <i>Yes, I do</i>."},
+{"p":"My teacher ___ near the school.","o":["lives","live","living"],"a":0,"w":"<i>My teacher</i> es una persona, <i>he</i> o <i>she</i>: <i>lives</i>."},
+{"p":"Elena doesn't ___ meat.","o":["eats","eat","eating"],"a":1,"w":"Detrás de <i>doesn't</i>, el verbo va sin -s."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe los verbos entre paréntesis en present simple. Puedes usar contracciones.","texto":[
+"My sister Olga [[teaches]] (teach) music at a school. She [[gets]] (get) up at seven and [[walks]] (walk) to work. She [[doesn't like|does not like]] (not / like) buses.",
+"At weekends we [[meet]] (meet) in the park. Our parents [[come]] (come) too, and my dad [[carries]] (carry) the food. We [[don't talk|do not talk]] (not / talk) about work!"],
+"porque":["Con <i>she</i> y final en -ch: <i>teaches</i>.","Con <i>she</i>, añade -s: <i>gets</i>.","El sujeto sigue siendo <i>she</i>: <i>walks</i>.","Negativa con <i>she</i>: <i>doesn't</i> + verbo sin -s.","Con <i>we</i> el verbo no cambia.","<i>Our parents</i> equivale a <i>they</i>: sin -s.","Consonante + y con <i>he</i>: <i>carries</i>.","Negativa con <i>we</i>: <i>don't</i> + verbo."]}
+]}

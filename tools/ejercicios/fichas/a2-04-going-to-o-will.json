@@ -1,0 +1,51 @@
+{
+"slug":"going-to-o-will","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Going to o will","gancho":"¿Ya lo tenías pensado o lo decides ahora? Ahí está la diferencia.",
+"titulo":"Going to o will: ejercicios A2 con soluciones",
+"desc":"Aprende cuándo usar going to y cuándo will: planes, pruebas visibles, ofrecimientos y promesas. Ejercicios A2 con corrección al instante y explicaciones.",
+"claves":"futuro en inglés future will won't be going to planes promesas predicciones decisiones",
+"intro":"Las dos formas hablan del futuro. La clave es cuándo se toma la decisión: antes de hablar o justo en ese momento.",
+"reglas":[
+{"t":"Going to: planes","d":"Ya lo habías decidido antes: <i>We're going to get married in June.</i>"},
+{"t":"Going to: lo ves venir","d":"Hay pruebas delante de ti: <i>Look at that tree! It's going to fall.</i>"},
+{"t":"Will","d":"Lo decides, ofreces o prometes ahora: <i>I'll carry that for you.</i> También con <i>I think</i>: <i>I think she'll like it.</i>"},
+{"t":"Ojo","d":"<i>Will</i> va con infinitivo sin <i>to</i>: <i>I will go</i>, no <i>I will to go</i>. Y no olvides <i>be</i>: <i>I'm going to</i>, no <i>I going to</i>."}],
+"actividades":[
+{"tipo":"opcion","titulo":"¿Plan, prueba o decisión del momento?","instr":"Elige going to si hay un plan o una prueba visible, y will si la persona lo decide u ofrece ahora.","items":[
+{"p":"Look at those black clouds! ___ rain.","o":["It's going to","It'll"],"a":0,"w":"Las nubes son una prueba visible: <i>going to</i>."},
+{"p":"“The phone's ringing.” “OK, ___ answer it.”","o":["I'm going to","I'll"],"a":1,"w":"Lo decide al oír el teléfono, no lo tenía planeado: <i>will</i>."},
+{"p":"I've got my ticket and my suitcase is ready. ___ visit Rome tomorrow.","o":["I'm going to","I'll"],"a":0,"w":"El billete y la maleta demuestran que ya había un plan."},
+{"p":"“These bags are really heavy.” “Wait, ___ help you.”","o":["I'm going to","I'll"],"a":1,"w":"Es un ofrecimiento que surge en el momento: <i>will</i>."},
+{"p":"“Why are you buying paint?” “Because ___ paint my bedroom this weekend.”","o":["I'm going to","I'll"],"a":0,"w":"Compra la pintura porque ya lo tenía decidido: es un plan."},
+{"p":"“Tea or coffee?” “Hmm, ___ have tea, please.”","o":["I'm going to","I'll"],"a":1,"w":"Lo piensa y lo decide en ese instante: <i>will</i>."}]},
+{"tipo":"huecos","titulo":"Planes con going to","instr":"Escribe la forma correcta de be going to con las palabras entre paréntesis. Puedes usar contracciones.","items":[
+{"p":"We [[are going to move|'re going to move]] house next month. (move)","w":"Con <i>we</i>, <i>are</i> + <i>going to</i> + infinitivo."},
+{"p":"Jack [[isn't going to come|is not going to come|'s not going to come]] with us tonight. (not / come)","w":"La negativa va en el verbo <i>be</i>: <i>isn't going to</i>."},
+{"p":"What [[are you going to do]] this weekend? (you / do)","w":"En la pregunta, <i>are</i> pasa delante de <i>you</i>."},
+{"p":"I [[am going to start|'m going to start]] a cookery course in January. (start)","w":"Con <i>I</i>, <i>am</i>. No olvides el verbo <i>be</i>."},
+{"p":"[[Is she going to sell]] her car? (she / sell)","w":"En la pregunta, <i>is</i> pasa delante de <i>she</i>."},
+{"p":"They [[aren't going to buy|are not going to buy|'re not going to buy]] a new sofa this year. (not / buy)","w":"Negativa con <i>they</i>: <i>aren't going to</i> + infinitivo."}]},
+{"tipo":"parejas","titulo":"Ofrece ayuda con will","instr":"Elige la respuesta más lógica. Usa cada letra una vez.","opciones":["I'll go to the shop and get some.","I'll explain it to you.","Don't worry, I'll pay.","I'll close the window."],"items":[
+{"p":"I'm cold. [[D]]","w":"Ofrece una solución en el momento: cerrar la ventana."},
+{"p":"Oh no, my wallet is at home! [[C]]","w":"Sin cartera no puede pagar: la otra persona se ofrece con <i>I'll</i>."},
+{"p":"I don't understand this exercise. [[B]]","w":"Se ofrece a explicarlo: <i>I'll</i> + infinitivo."},
+{"p":"There isn't any bread. [[A]]","w":"<i>Some</i> se refiere al pan. Lo decide al enterarse."}]},
+{"tipo":"opcion","titulo":"Cuidado con la forma","instr":"Solo una opción es correcta.","items":[
+{"p":"I promise ___ you every day when I'm in Canada.","o":["I call","I'll call","I'll to call"],"a":1,"w":"Las promesas van con <i>will</i> + infinitivo sin <i>to</i>."},
+{"p":"I think our team ___ the match.","o":["will wins","winning","will win"],"a":2,"w":"Detrás de <i>will</i> el verbo nunca lleva -s."},
+{"p":"___ you open the door for me, please?","o":["Will","Are","Going to"],"a":0,"w":"<i>Will you…?</i> sirve para pedir un favor."},
+{"p":"My brother ___ study medicine next year. He already has a place at university.","o":["going to","is going","is going to"],"a":2,"w":"Es un plan. Hacen falta las tres palabras: <i>is going to</i>."},
+{"p":"Don't worry, the exam ___ difficult.","o":["won't be","doesn't be","won't"],"a":0,"w":"La negativa de <i>will</i> es <i>won't</i>, y <i>difficult</i> necesita <i>be</i>."}]},
+{"tipo":"texto","titulo":"Completa la conversación","instr":"Eva y Tom hablan de una fiesta. Elige la opción correcta en cada hueco.","texto":[
+"Eva: Everything is ready for Saturday. [[I'm going to have::I'll have/I'm going to have/I going to have]] a birthday party in the garden. I sent the invitations last week.",
+"Tom: Great! How many people [[are you going to invite::are you going to invite/you are going to invite/do you going to invite]]?",
+"Eva: About twenty. And my dad [[is going to make::will to make/going to make/is going to make]] pizza for everybody.",
+"Tom: What about the music?",
+"Eva: Oh no, I forgot about the music!",
+"Tom: No problem. [[I'll bring::I bring/I'll bring/I'm going to bring]] my speakers.",
+"Eva: Thanks! Do you think people [[will come::will come/will to come/coming]] if it rains?",
+"Tom: Of course they [[will::are/do/will]]!",
+"Eva: OK. Please be here at five.",
+"Tom: I promise I [[won't be::won't be/don't be/not be]] late."],
+"porque":["Ya está todo preparado: es un plan.","En la pregunta, <i>are</i> va delante de <i>you</i>.","Es un plan: <i>is</i> + <i>going to</i> + infinitivo.","Tom se ofrece en ese momento, al saber que falta la música.","Con <i>do you think</i>, predicción con <i>will</i>, sin <i>to</i>.","Respuesta corta a una pregunta con <i>will</i>.","Es una promesa en negativa: <i>won't</i> + infinitivo."]}
+]}

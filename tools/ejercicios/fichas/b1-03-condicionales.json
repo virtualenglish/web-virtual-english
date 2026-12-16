@@ -1,0 +1,45 @@
+{
+"slug":"condicionales-0-1-2","nivel":"B1","destreza":"Gramática","examenes":["B1 Preliminary","Aptis"],
+"h1":"Condicionales 0, 1 y 2","gancho":"If I will… no. Practica qué tiempo va en cada parte de la frase.",
+"titulo":"Condicionales 0, 1 y 2 en inglés: ejercicios B1 resueltos",
+"desc":"Ejercicios de condicionales en inglés para B1: zero, first y second conditional, if y unless, con corrección al instante y explicaciones en español.",
+"claves":"conditionals if unless zero first second would will",
+"intro":"Todo depende de lo real que sea la situación: siempre pasa (0), puede pasar (1) o te la estás imaginando (2).",
+"reglas":[
+{"t":"Cero: siempre","d":"If + presente, presente.<br><i>If you heat ice, it melts.</i>"},
+{"t":"Primero: posible","d":"If + presente, will.<br><i>If it rains, we'll stay at home.</i>"},
+{"t":"Segundo: imaginario","d":"If + past simple, would.<br><i>If I had a car, I'd drive.</i>"},
+{"t":"Ojo","d":"En estas frases no pongas <i>will</i> ni <i>would</i> justo después de <i>if</i>. <i>Unless</i> significa «a menos que»."}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige la letra que completa cada frase.","opciones":["we'll stay at home.","I'd fill it with plants.","I'd say sorry to her.","it melts."],"items":[
+{"p":"If you heat ice, [[D]]","w":"Siempre pasa: condicional cero."},
+{"p":"If it rains tomorrow, [[A]]","w":"Puede pasar mañana: primer condicional."},
+{"p":"If my flat had a balcony, [[B]]","w":"No tiene balcón, lo imagino: segundo condicional."},
+{"p":"If I were you, [[C]]","w":"<i>If I were you, I'd…</i> sirve para dar consejos."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Mira primero la otra mitad de la frase.","items":[
+{"p":"If you ___ hard, you'll pass the exam.","o":["will study","study","studied"],"a":1,"w":"Primer condicional: <i>if</i> + presente, nunca <i>if you will</i> aquí."},
+{"p":"If I ___ you, I'd take the train.","o":["were","am","would be"],"a":0,"w":"Es imaginario (no soy tú): <i>if I were you</i>."},
+{"p":"Plants die if they ___ water.","o":["won't get","wouldn't get","don't get"],"a":2,"w":"Es una verdad general: presente en las dos partes."},
+{"p":"We'll miss the bus if we ___ now.","o":["don't leave","won't leave","didn't leave"],"a":0,"w":"Primer condicional. Da igual que <i>if</i> vaya en medio: detrás va presente."},
+{"p":"What ___ if you won the lottery?","o":["will you do","did you do","would you do"],"a":2,"w":"<i>If you won</i> es imaginario: <i>would</i> en la otra parte."},
+{"p":"If she ___ nearer, we'd see her more often.","o":["would live","lived","lives"],"a":1,"w":"<i>We'd</i> es <i>we would</i>: segundo condicional, así que <i>if</i> + past simple."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Pon el verbo entre paréntesis en la forma correcta. Puedes usar contracciones.","items":[
+{"p":"If I [[see]] Paula tomorrow, I'll give her your message. (see)","w":"Primer condicional: presente detrás de <i>if</i>, aunque hables de mañana."},
+{"p":"If we had a car, we [[would go|'d go|could go]] to the beach every weekend. (go)","w":"No tenemos coche: <i>would</i> + infinitivo. <i>Could go</i> también vale."},
+{"p":"Water boils if you [[heat]] it to 100 degrees. (heat)","w":"Verdad general: presente y presente."},
+{"p":"You [[will feel|'ll feel]] better tomorrow if you go to bed early tonight. (feel)","w":"Resultado posible en el futuro: <i>will</i>."},
+{"p":"If he [[didn't work|did not work]] so much, he'd have more free time. (not / work)","w":"En realidad trabaja mucho. Lo imagino al revés: past simple."},
+{"p":"I [[wouldn't say|would not say|'d not say]] that if I were you. (not / say)","w":"Consejo con <i>if I were you</i>: <i>wouldn't</i> + infinitivo."}]},
+{"tipo":"huecos","titulo":"¿If o unless?","instr":"Recuerda: unless = a menos que. Ya lleva la negación dentro.","banco":["if","unless"],"items":[
+{"p":"We'll have a picnic [[unless]] it rains.","w":"Haremos el picnic a menos que llueva."},
+{"p":"We'll miss the start of the film [[unless]] we hurry.","w":"Nos lo perderemos a menos que nos demos prisa."},
+{"p":"I'll call you [[if]] I need any help.","w":"Te llamaré si necesito ayuda."},
+{"p":"You can't get in [[unless]] you have a ticket.","w":"No puedes entrar a menos que tengas entrada."},
+{"p":"You'll get wet [[if]] you don't take an umbrella.","w":"La negación ya está en <i>don't</i>, así que <i>if</i>."},
+{"p":"Let me know [[if]] you hear from Carla.","w":"Avísame si sabes algo de Carla."}]},
+{"tipo":"huecos","titulo":"Di lo mismo con un condicional","instr":"Completa la segunda frase para que signifique lo mismo que la primera.","items":[
+{"orig":"I don't have a bike, so I can't cycle to work.","p":"If I [[had]] a bike, I [[could|would|'d|would be able to|'d be able to]] cycle to work.","w":"Imaginas lo contrario de la realidad: <i>had</i> y <i>could</i> (también <i>would</i>)."},
+{"orig":"My advice is to see a doctor.","p":"If I [[were|was]] you, I [[would|'d]] see a doctor.","w":"La fórmula del consejo. En examen escribe <i>were</i>; <i>was</i> es informal."},
+{"orig":"We have to hurry or we'll be late.","p":"We'll be late if we [[don't|do not]] hurry.","w":"«Si no nos damos prisa»: presente en negativa detrás de <i>if</i>."},
+{"orig":"He's very shy, so he doesn't talk much.","p":"If he [[weren't|wasn't|were not|was not]] so shy, he [[would|'d]] talk more.","w":"Es tímido. Lo imaginas al revés: <i>weren't</i> y <i>would</i>."}]}
+]}

@@ -1,0 +1,15 @@
+<section class="band ficha" id="ficha" data-slug="{{slug}}"><div class="wrap estrecho">
+<nav class="crumbs" aria-label="Migas de pan"><a href="{{site}}">Inicio</a> / <a href="{{here}}{{index}}">Ejercicios</a> / <span>{{h1}}</span></nav>
+<span class="tag">{{nivel}} · {{destreza}}</span>
+<h1>{{h1}}</h1>
+<p class="muted entrada">{{intro}}</p>
+<p class="solo-papel">Nombre: ______________________________ &nbsp; Fecha: ______________</p>
+<div class="rule">{{reglas}}</div>
+<div class="row barra"><button type="button" class="btn o sm" id="imprimir">Imprimir ficha</button><button type="button" class="btn o sm" id="imprimir-sol">Imprimir con soluciones</button></div>
+{{actividades}}
+<div class="card dark final" id="final" hidden tabindex="-1"><p class="muted" style="margin:0">Tu nota, al primer intento</p><p class="nota" id="nota"></p><p id="nota-msg"></p><button type="button" class="btn m sm" id="repetir">Repetir la ficha</button></div>
+<div id="soluciones" class="solo-papel"></div>
+<div class="card dark cta-ficha"><h2>¿Estás en nivel {{nivel}}?</h2><p class="muted">Sigue practicando con el curso a tu ritmo, o comprueba tu nivel gratis en 10-15 minutos.</p><div class="row"><a class="btn m" href="{{site}}cursos-online/#{{nivelmin}}">Ver el curso {{nivel}}</a><a class="btn o" href="{{site}}test-de-nivel/">Haz el test de nivel</a>{{truco}}</div></div>
+<h2 class="mas">Más ejercicios</h2>
+<div class="tgrid mas-grid">{{mas}}</div>
+</div></section>

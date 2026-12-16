@@ -1,0 +1,48 @@
+{
+"slug":"vocabulario-familia","nivel":"A1","destreza":"Vocabulario","examenes":[],
+"h1":"La familia en inglés","gancho":"Parents no son los parientes. Practica los miembros de la familia.",
+"titulo":"La familia en inglés: ejercicios A1 con soluciones",
+"desc":"Aprende el vocabulario de la familia en inglés (parents, cousin, aunt, niece, mother-in-law) con ejercicios A1 corregidos y explicados en español.",
+"claves":"family members parents relatives padres hermanos primos tíos abuelos sobrinos",
+"intro":"Con estas palabras puedes presentar a tu familia. Algunas se parecen al español, pero significan otra cosa.",
+"reglas":[
+{"t":"Padres e hijos","d":"<i>mother, father, parents</i> (padres).<br><i>son, daughter, children</i> (hijos)."},
+{"t":"El resto de la familia","d":"<i>brother, sister, grandparents, uncle, aunt, cousin</i> (primo o prima), <i>nephew, niece</i> (sobrino, sobrina)."},
+{"t":"Por matrimonio","d":"<i>husband, wife.</i> Con <i>-in-law</i>, la familia política: <i>sister-in-law</i> (cuñada)."},
+{"t":"Ojo","d":"<i>Parents</i> son los padres; los parientes son <i>relatives.</i> Y «hermanos», si hay chicas, es <i>brothers and sisters.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Quién es?","instr":"Completa cada definición. Cada palabra se usa una vez.","banco":["aunt","cousin","grandfather","grandmother","nephew","niece","uncle","wife"],"items":[
+{"p":"Your father's sister is your [[aunt]].","w":"La hermana de tu padre es tu tía: <i>aunt</i>."},
+{"p":"Your mother's brother is your [[uncle]].","w":"El hermano de tu madre es tu tío: <i>uncle</i>."},
+{"p":"Your aunt's son is your [[cousin]].","w":"El hijo de tu tía es tu primo. <i>Cousin</i> vale para chico y chica."},
+{"p":"Your mother's father is your [[grandfather]].","w":"El padre de tu madre es tu abuelo: <i>grandfather</i>."},
+{"p":"Your brother's daughter is your [[niece]].","w":"La hija de tu hermano es tu sobrina: <i>niece</i>."},
+{"p":"Your sister's son is your [[nephew]].","w":"El hijo de tu hermana es tu sobrino: <i>nephew</i>."},
+{"p":"Paul is married to Rosa. Rosa is Paul's [[wife]].","w":"Rosa es la mujer de Paul: <i>wife</i>."},
+{"p":"Your father's mother is your [[grandmother]].","w":"La madre de tu padre es tu abuela: <i>grandmother</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"My ___ are Ana and José. I'm their son.","o":["fathers","parents","uncles"],"a":1,"w":"«Mis padres» (madre y padre) es <i>my parents</i>, no <i>my fathers</i>."},
+{"p":"They've got two ___: a boy and a girl.","o":["sons","brothers","children"],"a":2,"w":"<i>Sons</i> son solo chicos. Para hijo e hija, <i>children</i>."},
+{"p":"My sister's husband is my ___.","o":["brother-in-law","nephew","cousin"],"a":0,"w":"El cuñado es <i>brother-in-law</i>."},
+{"p":"I haven't got any brothers or sisters. I'm an ___ child.","o":["alone","only","one"],"a":1,"w":"«Hijo único» es <i>only child</i>."},
+{"p":"My wife's mother is my ___.","o":["aunt","grandmother","mother-in-law"],"a":2,"w":"La suegra es <i>mother-in-law</i>."},
+{"p":"A lot of my ___ live in Argentina: aunts, uncles and cousins.","o":["relatives","parents","daughters"],"a":0,"w":"Los parientes son <i>relatives</i>. <i>Parents</i> son solo los padres."}]},
+{"tipo":"huecos","titulo":"Escribe la palabra","instr":"Completa con una palabra de la familia. Tienes la primera letra.","inicial":true,"items":[
+{"p":"Mark and Lily are married. Mark is Lily's [[husband]].","w":"El marido es <i>husband</i>."},
+{"p":"My parents have got two sons: me and my [[brother]].","w":"El otro hijo de tus padres es tu hermano: <i>brother</i>."},
+{"p":"Our baby is a girl. She's our first [[daughter]].","w":"Hija es <i>daughter</i>. La gh no suena."},
+{"p":"My aunt and uncle have got three children. They're my [[cousins]].","w":"Los hijos de tus tíos son tus primos: <i>cousins</i>, en plural."},
+{"p":"My father's mother and father are my [[grandparents]].","w":"Los abuelos, los dos juntos, son <i>grandparents</i>."},
+{"p":"Sofía and I have got the same parents. She's my [[sister]].","w":"Si tenéis los mismos padres, es tu hermana: <i>sister</i>."},
+{"p":"Pedro is Elena's father, so Elena's brother Iván is Pedro's [[son]].","w":"Iván es hijo de Pedro: <i>son</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la palabra correcta para cada hueco. Cada una se usa una vez.","banco":["brother","daughter","father","grandmother","mother","niece","son","wife"],"texto":[
+"My name is Rubén and I'm married. My [[wife]] is called Silvia and we've got two children. Our [[son]] is five. He loves football. Our [[daughter]] is two. She sleeps a lot!",
+"My parents live near us. My [[father]] is a cook, and his food is great. My [[mother]] is a teacher. She works at a school in our street.",
+"I've got one [[brother]], Jaime. He's 28 and he's got a baby girl. She's my first [[niece]]! My [[grandmother]] lives with Jaime. She's 90 years old and she's my dad's mum."],
+"porque":["Está casado con Silvia: <i>wife</i>.","<i>He</i> indica que es el niño: <i>son</i>.","<i>She</i> indica que es la niña: <i>daughter</i>.","<i>His food</i> indica que es un hombre: el padre.","<i>She</i> indica que es la madre.","Jaime es un chico de 28 años: su hermano.","La hija de tu hermano es tu sobrina: <i>niece</i>.","La madre de tu padre es tu abuela: <i>grandmother</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Elige la letra que corresponde.","opciones":["Yes, a brother and two sisters.","No, she's single.","She's my aunt.","Five: my parents, my two brothers and me."],"items":[
+{"p":"Is your sister married? [[B]]","w":"<i>Single</i> (soltera) es lo contrario de <i>married</i>."},
+{"p":"Who's the woman in this photo? [[C]]","w":"<i>Who</i> pregunta por una persona: es su tía."},
+{"p":"Have you got any brothers or sisters? [[A]]","w":"«¿Tienes hermanos?» se pregunta con <i>brothers or sisters</i>."},
+{"p":"How many people are there in your family? [[D]]","w":"<i>How many</i> pregunta por un número: cinco."}]}
+]}

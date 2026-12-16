@@ -1,0 +1,46 @@
+{
+"slug":"be-do-have-make","nivel":"B1","destreza":"Vocabulario","examenes":["B1 Preliminary","Aptis"],
+"h1":"Be, do, have o make","gancho":"¿Make a favour o do a favour? Las combinaciones que más se confunden.",
+"titulo":"Be, do, have o make: ejercicios B1 con soluciones",
+"desc":"Practica las combinaciones con be, do, have y make (do a favour, make a mistake, have fun) con ejercicios B1 corregidos al instante y explicados en español.",
+"claves":"collocations combinaciones hacer tener verbos",
+"intro":"En español casi todo se «hace» o se «tiene». En inglés cada palabra elige su verbo, así que conviene aprender la pareja entera.",
+"reglas":[
+{"t":"make","d":"Crear o provocar un resultado: <i>make a cake, make a mistake, make a decision.</i>"},
+{"t":"do","d":"Tareas y actividades: <i>do homework, do the washing-up, do a course.</i>"},
+{"t":"have","d":"Vivir una experiencia o tener algo: <i>have fun, have an argument, have a lot in common.</i>"},
+{"t":"be","d":"Estados que en español a veces van con «tener»: <i>be in a hurry, be right, be fed up.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Qué verbo va con cada expresión?","instr":"Elige el verbo. Cada uno se usa dos veces.","banco":["be","do","have","make"],"items":[
+{"p":"[[do]] the washing-up","w":"Las tareas de casa van con <i>do</i>: do the washing-up, do the shopping."},
+{"p":"[[make]] a mistake","w":"«Cometer un error» es <i>make a mistake</i>, nunca <i>do a mistake</i>."},
+{"p":"[[have]] a lot in common","w":"«Tener mucho en común»: aquí coincide con el español."},
+{"p":"[[be]] in a hurry","w":"«Tener prisa» es un estado en inglés: <i>be in a hurry</i>."},
+{"p":"[[do]] someone a favour","w":"«Hacer un favor» es <i>do a favour</i>."},
+{"p":"[[make]] a decision","w":"«Tomar una decisión» es <i>make a decision</i>."},
+{"p":"[[have]] a great time","w":"«Pasarlo genial» es <i>have a great time</i>."},
+{"p":"[[be]] fed up with something","w":"<i>Fed up</i> (harto) es un adjetivo, por eso va con <i>be</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"Could you ___ me a favour and post this letter?","o":["make","do","have"],"a":1,"w":"<i>Do someone a favour</i>: hacerle un favor a alguien."},
+{"p":"Lucy and I ___ an argument last night, but we're fine now.","o":["had","made","did"],"a":0,"w":"<i>Have an argument</i> es discutir. Ojo: <i>argument</i> es «discusión»."},
+{"p":"Don't worry, it ___ your fault.","o":["didn't","hadn't","wasn't"],"a":2,"w":"«Tener la culpa» se dice con <i>be</i>: <i>it's my fault, it wasn't your fault</i>."},
+{"p":"My brother always ___ a mess when he cooks.","o":["does","makes","has"],"a":1,"w":"<i>Make a mess</i>: dejarlo todo hecho un desastre. Es el resultado de algo, por eso <i>make</i>."},
+{"p":"I ___ no idea what time the film starts.","o":["have","am","do"],"a":0,"w":"<i>Have no idea</i>: no tener ni idea."},
+{"p":"I'm ___ a course in photography this year.","o":["making","having","doing"],"a":2,"w":"Los cursos son una actividad: <i>do a course</i>."}]},
+{"tipo":"huecos","titulo":"Escribe la forma correcta","instr":"Usa be, do, have o make en el tiempo que pida la frase. Una palabra por hueco.","items":[
+{"p":"Sam [[made]] a lot of new friends at summer camp last year.","w":"<i>Make friends</i>, en pasado por <i>last year</i>."},
+{"p":"My parents [[were]] really angry with me yesterday because I got home late.","w":"<i>Angry</i> es un adjetivo: <i>be angry</i>. <i>My parents</i> es plural: <i>were</i>."},
+{"p":"Have you [[done]] your homework yet?","w":"<i>Do homework</i>. Después de <i>have you</i> va el participio: <i>done</i>."},
+{"p":"We [[had]] a great time at the party last Saturday.","w":"<i>Have a great time</i>, en pasado por <i>last Saturday</i>."},
+{"p":"She's [[making]] a cake for her dad's birthday at the moment.","w":"Creas algo nuevo: <i>make a cake</i>. Con <i>she's… at the moment</i>, forma en -ing."},
+{"p":"I'd like to [[have]] a word with the manager, please.","w":"<i>Have a word with</i>: hablar un momento con alguien."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe la forma correcta de be, do, have o make.","texto":[
+"Last month I moved into a flat with my friend Marta. At first we [[had]] a lot of fun, but then we started to [[have]] problems with the housework. I [[did]] the shopping every week, and Marta never [[did]] anything!",
+"One evening I [[was]] so fed up that I decided to talk to her. She said she [[was]] sorry and promised to [[make]] an effort. Now we have a plan on the fridge: every day she [[does]] the cooking and I [[do]] the washing-up. It has [[made]] a big difference!"],
+"porque":["<i>Have fun</i>, en pasado.","<i>Have problems with</i>. Después de <i>to</i>, infinitivo.","<i>Do the shopping</i>: tarea, en pasado.","<i>Do anything</i>, en pasado. Con <i>never</i> el verbo va en afirmativo.","<i>Be fed up</i>, en pasado.","<i>Be sorry</i>, en pasado.","<i>Make an effort</i>: hacer un esfuerzo.","<i>Do the cooking</i>. Con <i>she</i> y <i>every day</i>: <i>does</i>.","<i>Do the washing-up</i>, con <i>I</i>.","<i>Make a difference</i>. Después de <i>has</i>, participio: <i>made</i>."]},
+{"tipo":"parejas","titulo":"Une cada frase con su respuesta","instr":"Elige la letra que corresponde.","opciones":["Of course. You did me a favour last week!","Take your time. You don't have to make a decision today.","Oh no! Did you two have an argument?","Calm down, we're not in a hurry. The train's at six."],"items":[
+{"p":"My best friend isn't talking to me. [[C]]","w":"Si no te habla, lo lógico es preguntar si habéis discutido: <i>have an argument</i>."},
+{"p":"Can you help me move this sofa? [[A]]","w":"Devuelve la ayuda: <i>do someone a favour</i>."},
+{"p":"Quick, we're going to be late! [[D]]","w":"<i>We're not in a hurry</i>: no tenemos prisa."},
+{"p":"I don't know which course to choose. [[B]]","w":"<i>Make a decision</i>: tomar una decisión."}]}
+]}

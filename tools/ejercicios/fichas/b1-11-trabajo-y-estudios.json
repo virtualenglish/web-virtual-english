@@ -1,0 +1,47 @@
+{
+"slug":"trabajo-y-estudios","nivel":"B1","destreza":"Vocabulario","examenes":["B1 Preliminary","Aptis"],
+"h1":"Trabajo y estudios","gancho":"Career no es «carrera» y assist no es «asistir». Vocabulario útil sin falsos amigos.",
+"titulo":"Trabajo y estudios en inglés: ejercicios B1 resueltos",
+"desc":"Vocabulario B1 de trabajo y estudios en inglés, con falsos amigos como career, assist o success: ejercicios corregidos al instante y explicados en español.",
+"claves":"work jobs studies education false friends falsos amigos examen carrera empleo",
+"intro":"Muchas palabras de este tema se parecen al español y significan otra cosa. Aprende primero esas y luego las combinaciones más frecuentes.",
+"reglas":[
+{"t":"Exámenes","d":"<i>Take an exam</i> es presentarse, <i>pass</i> es aprobar y <i>fail</i>, suspender."},
+{"t":"job · work","d":"<i>Job</i> se cuenta: <i>a job</i>. <i>Work</i>, en general, no: <i>a lot of work</i>."},
+{"t":"Falsos amigos","d":"<i>Career</i> es trayectoria profesional y <i>degree</i>, carrera. <i>Assist</i> es ayudar y <i>attend</i>, asistir."},
+{"t":"Ojo","d":"<i>Success</i> es éxito y <i>exit</i> es salida. <i>Lecture</i> es una clase de universidad, no una lectura."}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une cada palabra con su significado","instr":"Elige la letra que corresponde. Cuidado con los falsos amigos.","opciones":["salida","ayudar","carrera universitaria","éxito","asistir a un sitio","trayectoria profesional"],"items":[
+{"p":"attend [[E]]","w":"<i>Attend a class</i>: asistir a una clase. Va sin <i>to</i>."},
+{"p":"career [[F]]","w":"<i>A career in medicine</i>: la vida profesional, no los estudios."},
+{"p":"exit [[A]]","w":"<i>Emergency exit</i>: salida de emergencia."},
+{"p":"assist [[B]]","w":"<i>Assist</i> es ayudar, en un tono más formal que <i>help</i>."},
+{"p":"success [[D]]","w":"<i>It was a success</i>: fue un éxito."},
+{"p":"degree [[C]]","w":"<i>A degree in history</i>: la carrera o el título de Historia."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"I'm ___ my driving test tomorrow, so I'm a bit nervous.","o":["passing","taking","attending"],"a":1,"w":"Mañana se presenta: <i>take a test</i>. <i>Pass</i> sería aprobar."},
+{"p":"I ___ the maths exam in June, so I have to do it again in September.","o":["failed","lost","passed"],"a":0,"w":"Si tiene que repetirlo, ha suspendido: <i>fail</i>."},
+{"p":"After a long ___ as a teacher, my aunt now writes children's books.","o":["degree","title","career"],"a":2,"w":"Es su vida profesional: <i>career</i>."},
+{"p":"Our staff will be happy to ___ you with any questions.","o":["assist","attend","succeed"],"a":0,"w":"El personal te va a ayudar: <i>assist</i>. <i>Attend</i> es asistir a un sitio."},
+{"p":"I can't go out tonight. I've got a lot of ___ to do.","o":["job","work","career"],"a":1,"w":"Con <i>a lot of</i> y sin plural va el incontable: <i>work</i>."},
+{"p":"Excuse me, where's the ___? I need to leave the building.","o":["success","degree","exit"],"a":2,"w":"Quiere salir: <i>exit</i> es la salida."},
+{"p":"Professor Khan gave a ___ on climate change to her first-year students.","o":["lecture","career","subject"],"a":0,"w":"<i>Give a lecture</i>: dar una clase en la universidad. Una lectura es <i>a reading</i>."}]},
+{"tipo":"huecos","titulo":"Completa con la palabra adecuada","instr":"Usa cada palabra una sola vez.","banco":["apply","colleagues","full-time","interview","marks","notes","uniform"],"items":[
+{"p":"I have a job [[interview]] on Monday. What questions will they ask me?","w":"<i>Job interview</i>: entrevista de trabajo."},
+{"p":"You can [[apply]] for the job online by filling in this form.","w":"<i>Apply for a job</i>: solicitar un puesto."},
+{"p":"I missed the lesson. Can I borrow your [[notes]]?","w":"<i>Notes</i> son los apuntes."},
+{"p":"I get on well with my [[colleagues]]. We often have lunch together.","w":"<i>Colleagues</i> son los compañeros de trabajo."},
+{"p":"Ana works [[full-time]], forty hours a week.","w":"<i>Full-time</i>: a jornada completa. Lo contrario es <i>part-time</i>."},
+{"p":"He got very good [[marks]] in all his exams this term.","w":"<i>Marks</i> son las notas. <i>Notes</i> son los apuntes."},
+{"p":"All the workers at the factory have to wear a [[uniform]].","w":"<i>Wear a uniform</i>: llevar uniforme."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la palabra correcta para cada hueco.","texto":[
+"Daniel finished school in June. He [[passed::succeeded/passed/assisted/approved]] all his exams, so now he can go to university. He wants to do a [[degree::career/title/degree/work]] in engineering, but first he needs some money. That's why he [[applied::applied/requested/attended/assisted]] for a part-time [[job::work/employment/employ/job]] in a supermarket.",
+"Last Thursday he had an [[interview::exit/interview/employee/advice]] with the manager. It was a great [[success::luck/exit/success/succeed]], and he starts on Monday! He will [[earn::win/earn/cost/gain]] twelve pounds an hour. In the mornings he is going to [[attend::attend/assist/go/apply]] a German course, because he'd like to work abroad one day."],
+"porque":["<i>Pass an exam</i>: aprobar. <i>Approve</i> no se usa con tus exámenes.","<i>Do a degree</i>: hacer una carrera.","<i>Apply for</i>: solicitar. <i>Request</i> no lleva <i>for</i>.","Con <i>a</i> va <i>job</i>, que es contable.","<i>Have an interview</i>: tener una entrevista.","<i>Be a great success</i>: ser un gran éxito.","<i>Earn</i> es ganar dinero trabajando. <i>Win</i> es ganar un premio o un partido.","<i>Attend a course</i>: asistir a un curso. <i>Go</i> necesitaría <i>to</i>."]},
+{"tipo":"huecos","titulo":"Dilo con una sola palabra","instr":"Completa la segunda frase con una palabra para que signifique lo mismo. Te damos la primera letra.","inicial":true,"items":[
+{"orig":"She hasn't got a job.","p":"She's [[unemployed]].","w":"<i>Unemployed</i>: en paro, sin trabajo."},
+{"orig":"My uncle stopped working when he was 65.","p":"My uncle [[retired]] when he was 65.","w":"<i>Retire</i> es jubilarse, no «retirar»."},
+{"orig":"I work for Mr Evans.","p":"Mr Evans is my [[boss]].","w":"<i>Boss</i>: jefe o jefa."},
+{"orig":"How much money do you get every month for your work?","p":"What's your monthly [[salary]]?","w":"<i>Salary</i>: sueldo, normalmente mensual o anual."},
+{"orig":"I have to study everything again before the exam.","p":"I have to [[revise|review]] before the exam.","w":"En inglés británico, repasar es <i>revise</i>. <i>Review</i> es americano."}]}
+]}

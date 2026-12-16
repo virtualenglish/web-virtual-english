@@ -1,0 +1,55 @@
+{
+"slug":"ropa-y-compras","nivel":"A2","destreza":"Vocabulario","examenes":["A2 Key","Aptis"],
+"h1":"Ropa y compras","gancho":"Tallas, cambios y rebajas: lo que necesitas para ir de tiendas en inglés.",
+"titulo":"Ropa y compras en inglés: ejercicios A2 con soluciones",
+"desc":"Vocabulario de ropa y compras en inglés para A2: prendas, tallas, precios y frases para la tienda, con corrección al instante y explicaciones en español.",
+"claves":"clothes shopping prendas tienda talla size fit suit try on receipt sale rebajas vocabulario",
+"intro":"Aquí tienes las prendas más útiles y las frases que vas a oír y decir en cualquier tienda.",
+"reglas":[
+{"t":"fit y suit","d":"<i>Fit</i> es quedar bien de talla. <i>Suit</i> es favorecer: <i>Blue suits you.</i>"},
+{"t":"size","d":"Sirve para la talla de ropa y el número de zapatos: <i>a size 10 dress, size 39 shoes.</i>"},
+{"t":"wear y try on","d":"<i>Wear</i> es llevar puesto. <i>Try on</i> es probarse: <i>Try it on!</i>"},
+{"t":"Ojo","d":"<i>Trousers, jeans</i> y <i>shorts</i> son siempre plural: <i>these jeans are…</i> Para contarlos, <i>a pair of jeans</i>. Y <i>clothes</i> también es plural."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Qué prenda es?","instr":"Lee la definición y completa la palabra. Te damos la primera letra.","inicial":true,"items":[
+{"p":"You wear them on your hands when it's cold: [[gloves]]","w":"<i>Gloves</i> son los guantes."},
+{"p":"You wear it round your neck in winter: [[scarf]]","w":"<i>Scarf</i> es la bufanda. El plural es <i>scarves</i>."},
+{"p":"You wear them on your feet, inside your shoes: [[socks]]","w":"<i>Socks</i> son los calcetines."},
+{"p":"You wear it round your waist, with trousers: [[belt]]","w":"<i>Belt</i> es el cinturón."},
+{"p":"You wear them in summer. They're like trousers, but they don't cover your knees: [[shorts]]","w":"<i>Shorts</i> es plural, como <i>trousers</i>."},
+{"p":"You wear it over your other clothes when it rains: [[raincoat]]","w":"<i>Rain</i> (lluvia) + <i>coat</i> (abrigo): impermeable."},
+{"p":"You wear them on your feet when you go running: [[trainers]]","w":"<i>Trainers</i> es la palabra británica. En Estados Unidos dicen <i>sneakers</i>."},
+{"p":"You wear it on your head to protect you from the sun: [[hat]]","w":"<i>Hat</i> es el sombrero."}]},
+{"tipo":"opcion","titulo":"En la tienda","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"Which T-shirt goes better ___ these jeans?","o":["with","to","by"],"a":0,"w":"«Combinar con» es <i>go with</i>."},
+{"p":"“What ___ are you?” “I'm a medium.”","o":["number","size","measure"],"a":1,"w":"La talla es <i>size</i>, aunque sea un número."},
+{"p":"These shoes don't ___ me. They're too small.","o":["suit","match","fit"],"a":2,"w":"El problema es el tamaño: <i>fit</i>."},
+{"p":"This jacket is too expensive. Do you have a ___ one?","o":["more cheap","cheaper","cheapest"],"a":1,"w":"<i>Cheap</i> es un adjetivo corto: <i>cheaper</i>, sin <i>more</i>."},
+{"p":"How much ___ these trousers?","o":["are","is","does"],"a":0,"w":"<i>Trousers</i> es plural, así que <i>are</i>."},
+{"p":"She always ___ black clothes to work.","o":["uses","carries","wears"],"a":2,"w":"Llevar ropa puesta es <i>wear</i>. <i>Carry</i> es llevar en la mano."}]},
+{"tipo":"huecos","titulo":"Palabras de compras","instr":"Completa con una palabra del recuadro. Usa cada una una vez.","banco":["cash","customer","queue","receipt","refund","sale"],"items":[
+{"p":"Everything is 50% cheaper today because there's a [[sale]].","w":"<i>Sale</i> son las rebajas. <i>For sale</i>, en cambio, es «en venta»."},
+{"p":"There was a long [[queue]], so I waited for twenty minutes to pay.","w":"<i>Queue</i> es la cola. Se pronuncia como la letra <i>Q</i>."},
+{"p":"I only have coins and notes, so I'll pay in [[cash]].","w":"Monedas y billetes: «en efectivo» es <i>in cash</i>."},
+{"p":"The shirt had a hole in it, so the shop gave me a [[refund]].","w":"<i>Refund</i> es la devolución del dinero."},
+{"p":"The shop assistant can't help you now. She's talking to another [[customer]].","w":"<i>Customer</i> es el cliente de una tienda."},
+{"p":"Keep the [[receipt]]. It shows what you bought and how much you paid.","w":"<i>Receipt</i> es el tique. La <i>p</i> no se pronuncia."}]},
+{"tipo":"texto","titulo":"Completa la conversación","instr":"Completa con las palabras del recuadro. Usa cada una una vez.","banco":["card","colour","for","help","mirror","next","on","pair","take"],"texto":[
+"Assistant: Good morning. Can I [[help]] you?",
+"Customer: Yes, please. I'm looking [[for]] a shirt for a wedding.",
+"Assistant: What [[colour]] would you like?",
+"Customer: Light blue, I think.",
+"Assistant: Here you are. Would you like to try it [[on]]?",
+"Customer: Yes, please. Is there a [[mirror]]? I'd like to see how I look.",
+"Assistant: Yes, it's over there, [[next]] to the lift.",
+"Customer: It's perfect! I'll [[take]] it. And I'd like this [[pair]] of socks, too.",
+"Assistant: That's forty-five pounds, please.",
+"Customer: Can I pay by [[card]]?",
+"Assistant: Of course."],
+"porque":["<i>Can I help you?</i> es el saludo típico en una tienda.","«Buscar» es <i>look for</i>.","El cliente responde <i>light blue</i>: le preguntan el color.","«Probarse» es <i>try on</i>. Con <i>it</i>, <i>on</i> va detrás.","Quiere verse: necesita un espejo.","«Al lado de» es <i>next to</i>.","<i>I'll take it</i> es «me lo llevo».","<i>A pair of socks</i>: un par de calcetines.","<i>By card</i> (con tarjeta), pero <i>in cash</i> (en efectivo)."]},
+{"tipo":"parejas","titulo":"Une cada frase con su respuesta","instr":"Usa cada letra una vez.","opciones":["Eighteen pounds. You save six.","I'll bring you a smaller size.","Of course. Is there a problem with it?","Yes, you look great in it!"],"items":[
+{"p":"Does this dress suit me? [[D]]","w":"<i>Suit</i> es favorecer: preguntas si te queda bien."},
+{"p":"These boots are too big. [[B]]","w":"Si son grandes, necesitas un número más pequeño."},
+{"p":"How much is it with the discount? [[A]]","w":"<i>Discount</i> es «descuento»: la respuesta es un precio."},
+{"p":"I'd like to return this jumper. [[C]]","w":"<i>Return</i> es devolver. Es normal que pregunten el motivo."}]}
+]}

@@ -1,0 +1,48 @@
+{
+"slug":"phrasal-verbs-b2","nivel":"B2","destreza":"Vocabulario","examenes":["B2 First","Aptis"],
+"h1":"Phrasal verbs de nivel B2","gancho":"Aplazar, cancelar, rechazar, aguantar: los phrasal verbs que se esperan de ti en B2.",
+"titulo":"Phrasal verbs B2: ejercicios con soluciones",
+"desc":"Practica phrasal verbs B2 (call off, put up with, turn down, come up with) con ejercicios variados, corrección al instante y explicaciones en español.",
+"claves":"verbos compuestos call off put off turn down get over look into put up with come up with let down run out of",
+"intro":"La partícula cambia el significado del verbo por completo, así que aprende cada phrasal verb como una sola palabra y dentro de una frase.",
+"reglas":[
+{"t":"Separables","d":"El objeto puede ir en medio: <i>turn down the offer, turn the offer down.</i>"},
+{"t":"Inseparables","d":"El objeto va siempre detrás: <i>get over an illness, look into a problem.</i>"},
+{"t":"De tres partes","d":"Nunca se separan: <i>put up with, come up with, run out of.</i>"},
+{"t":"Ojo","d":"Con los separables, el pronombre va obligatoriamente en medio: <i>turn it down</i>, no <i>turn down it</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Qué significa?","instr":"Elige el phrasal verb de cada definición. Cada uno se usa una vez.","banco":["call off","come up with","get over","let down","look into","put off","put up with","turn down"],"items":[
+{"p":"cancel an event: [[call off]]","w":"<i>Call off</i>: cancelar. No se celebrará."},
+{"p":"decide to do something later: [[put off]]","w":"<i>Put off</i>: aplazar. Se hará, pero más tarde."},
+{"p":"say no to an offer: [[turn down]]","w":"<i>Turn down</i>: rechazar. También es bajar el volumen."},
+{"p":"recover from an illness or a shock: [[get over]]","w":"<i>Get over</i>: recuperarse de algo, superarlo."},
+{"p":"investigate a problem: [[look into]]","w":"<i>Look into</i>: investigar, como si miraras dentro."},
+{"p":"accept something annoying without complaining: [[put up with]]","w":"<i>Put up with</i>: aguantar, soportar."},
+{"p":"think of an idea or a plan: [[come up with]]","w":"<i>Come up with</i>: que se te ocurra algo."},
+{"p":"disappoint someone: [[let down]]","w":"<i>Let someone down</i>: fallarle a alguien."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"We've run ___ milk. Can you buy some?","o":["out of","away from","up with"],"a":0,"w":"<i>Run out of</i>: quedarse sin algo."},
+{"p":"The concert was called ___ two hours before it started, and we got our money back.","o":["up","off","out"],"a":1,"w":"Devolvieron el dinero porque se canceló: <i>call off</i>."},
+{"p":"I can't put ___ his rude comments any longer.","o":["off with","up to","up with"],"a":2,"w":"<i>Put up with</i>: aguantar."},
+{"p":"Who ___ when the manager is on holiday?","o":["takes over","takes up","takes after"],"a":0,"w":"<i>Take over</i>: asumir el mando. <i>Take after</i> es parecerse a alguien."},
+{"p":"They offered him a place on the team, but he turned ___.","o":["down it","it down","it off"],"a":1,"w":"El pronombre va en medio: <i>turn it down</i>."},
+{"p":"Only six people ___ to the meeting.","o":["turned into","turned off","turned up"],"a":2,"w":"<i>Turn up</i>: aparecer, presentarse en un sitio."},
+{"p":"The police are ___ the robbery. They have already spoken to two witnesses.","o":["looking after","looking into","looking up to"],"a":1,"w":"<i>Look into</i>: investigar. <i>Look after</i> es cuidar."}]},
+{"tipo":"huecos","titulo":"Completa la partícula","instr":"Escribe la partícula que falta. Es una sola palabra.","items":[
+{"p":"It took her weeks to get [[over]] the flu.","w":"<i>Get over</i>: recuperarse de una enfermedad."},
+{"p":"Stop making [[up]] excuses and tell me the truth.","w":"<i>Make up</i>: inventarse algo."},
+{"p":"I don't want to bring [[up]] the subject of money during dinner.","w":"<i>Bring up</i>: sacar un tema."},
+{"p":"Scientists have carried [[out]] a study on sleep.","w":"<i>Carry out</i>: llevar a cabo un estudio o un plan."},
+{"p":"We've put [[off|back]] the trip until June because Iván is ill.","w":"<i>Put off</i>: aplazar. <i>Put back</i> también significa retrasar una fecha."},
+{"p":"You promised to help and you didn't come. You really let me [[down]].","w":"<i>Let someone down</i>: fallarle a alguien."}]},
+{"tipo":"huecos","titulo":"Dilo con un phrasal verb","instr":"Completa la segunda frase con un phrasal verb que signifique lo mismo. Usa el verbo entre paréntesis en la forma correcta.","items":[
+{"orig":"I can't tolerate this heat.","p":"I can't [[put up with]] this heat. (put)","w":"<i>Put up with</i> es la forma cotidiana de <i>tolerate</i>."},
+{"orig":"Nadia thought of a brilliant name for the band.","p":"Nadia [[came up with]] a brilliant name for the band. (come)","w":"<i>Come up with</i>, en pasado: <i>came</i>."},
+{"orig":"There's no more paper in the printer.","p":"The printer [[has run out of|'s run out of|ran out of]] paper. (run)","w":"Se ha quedado sin papel ahora: present perfect de <i>run out of</i>."},
+{"orig":"She rejected the job.","p":"She [[turned down]] the job. (turn)","w":"<i>Turn down</i>: rechazar una oferta."},
+{"orig":"They will investigate your complaint.","p":"They will [[look into]] your complaint. (look)","w":"<i>Look into</i>: investigar una queja o un problema."}]},
+{"tipo":"texto","titulo":"Completa el texto: The street party","instr":"Elige del banco. Cada opción se usa una vez.","banco":["came up with","got over","put it off","run out of","took over","turned up"],"texto":[
+"Our street party was planned for May, but because of the rain we [[put it off]] until June. Then, a week before the new date, the cook broke his wrist. My neighbour Amina [[took over]] the kitchen, and someone else [[came up with]] a simple menu.",
+"On the day, two hundred people [[turned up]] at the gate. We had expected eighty, so by nine o'clock we had [[run out of]] food. Nobody seemed to mind: we ordered pizza and kept dancing. I still haven't [[got over]] the surprise."],
+"porque":["<i>Put off until</i>: aplazar hasta. El pronombre va en medio.","<i>Take over</i>: ponerse al frente de algo.","<i>Come up with</i>: idear un menú.","<i>Turn up</i>: presentarse, aparecer.","<i>Run out of</i>: quedarse sin comida.","<i>Get over a surprise</i>: recuperarse de la sorpresa."]}
+]}

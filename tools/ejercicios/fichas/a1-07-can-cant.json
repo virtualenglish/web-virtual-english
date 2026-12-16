@@ -1,0 +1,46 @@
+{
+"slug":"can-cant","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"Can y can't","gancho":"Di lo que sabes hacer y lo que está permitido, sin to y sin -s.",
+"titulo":"Can y can't: ejercicios A1 con soluciones",
+"desc":"Practica can y can't para hablar de habilidades, pedir permiso y decir qué está permitido, con ejercicios A1 corregidos y explicados en español.",
+"claves":"poder saber cannot habilidad permiso ability permission modal",
+"intro":"<i>Can</i> sirve para decir lo que sabes o puedes hacer, y también para pedir y dar permiso.",
+"reglas":[
+{"t":"Una sola forma","d":"<i>I can, you can, she can, they can</i> + verbo: <i>She can swim.</i>"},
+{"t":"Negativa","d":"<i>can't</i> o <i>cannot</i>: <i>I can't drive.</i>"},
+{"t":"Pregunta","d":"<i>Can</i> va delante: <i>Can you cook? Yes, I can.<br>Can I sit here?</i>"},
+{"t":"Ojo","d":"No lleva <i>to</i>, ni -s, ni <i>don't</i>. «Sé nadar» es <i>I can swim</i>, no <i>I know swim.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Can o can't?","instr":"Lee toda la frase antes de elegir.","banco":["can","can't"],"items":[
+{"p":"My grandad [[can't]] see well. He needs new glasses.","w":"Necesita gafas porque no ve bien: <i>can't</i>."},
+{"p":"I [[can]] speak English, but only a little.","w":"Lo habla un poco, así que sabe: <i>can</i>."},
+{"p":"Penguins are birds, but they [[can't]] fly.","w":"<i>But</i> marca el contraste: son aves, pero no vuelan."},
+{"p":"The library is open now. You [[can]] go in.","w":"Está abierta, así que puedes entrar: permiso."},
+{"p":"You [[can't]] park here. Look at the sign: “No parking”.","w":"El cartel lo prohíbe: <i>can't</i>."},
+{"p":"Lucas is only one month old. He [[can't]] walk.","w":"Un bebé de un mes no sabe andar."},
+{"p":"My aunt is a great cook. She [[can]] make fantastic cakes.","w":"Es una habilidad: <i>can</i>, sin -s aunque sea <i>she</i>."},
+{"p":"Sorry, I [[can't]] hear you. It's very noisy here.","w":"Con tanto ruido no te oye: <i>can't</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"Alba ___ the guitar.","o":["can plays","can play","can to play"],"a":1,"w":"Detrás de <i>can</i>, el verbo va sin -s y sin <i>to</i>."},
+{"p":"___ I open the window, please?","o":["Can","Am","Have"],"a":0,"w":"Para pedir permiso: <i>Can I…?</i>"},
+{"p":"Can your sister ___?","o":["drives","to drive","drive"],"a":2,"w":"En la pregunta con <i>can</i> el verbo tampoco cambia."},
+{"p":"I ___ swim.","o":["don't can","can't","not can"],"a":1,"w":"La negativa de <i>can</i> es <i>can't</i>; nunca lleva <i>don't</i>."},
+{"p":"“Can you dance?” “No, I ___.”","o":["don't","'m not","can't"],"a":2,"w":"Si la pregunta lleva <i>can</i>, la respuesta corta también."},
+{"p":"Nacho ___ speak three languages.","o":["can","cans","is can"],"a":0,"w":"<i>Can</i> es igual para todas las personas y no va con <i>be</i>."}]},
+{"tipo":"huecos","titulo":"Di lo mismo con can o can't","instr":"Completa la segunda frase con can o can't para que signifique lo mismo que la primera.","items":[
+{"orig":"It's OK to sit here.","p":"You [[can]] sit here.","w":"<i>It's OK</i> indica que está permitido: <i>can</i>."},
+{"orig":"No phones in class!","p":"You [[can't|cannot|can not]] use your phone in class.","w":"Está prohibido: <i>can't</i>."},
+{"orig":"Is it OK to use your pen?","p":"[[Can]] I use your pen?","w":"Pides permiso: <i>Can I…?</i>"},
+{"orig":"Vera is a very good singer.","p":"Vera [[can]] sing very well.","w":"Es una habilidad: <i>can</i> + verbo."},
+{"orig":"Your party is tonight, but I'm busy. Sorry!","p":"I [[can't|cannot|can not]] come to your party tonight.","w":"Está ocupado, no le es posible ir: <i>can't</i>."},
+{"orig":"Dogs are welcome in this café.","p":"Dogs [[can]] come into this café.","w":"Son bienvenidos, así que pueden entrar: <i>can</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe can o can't en cada hueco.","texto":[
+"My sister Elsa is five years old. She [[can]] write her name, but she [[can't|cannot|can not]] write long sentences. She [[can]] ride a bike, but only with me. She loves the swimming pool, but she [[can't|cannot|can not]] swim, so I always go in the water with her.",
+"I'm sixteen. I [[can]] cook: my pasta is delicious! I [[can]] speak French too, but I [[can't|cannot|can not]] drive because I'm too young. It's not a problem: the beach is very near, so we [[can]] walk there."],
+"porque":["Sabe escribir algo corto, como su nombre.","<i>But</i> marca el contraste: frases largas todavía no.","Sí sabe, aunque solo contigo al lado.","No sabe nadar, por eso entras con ella.","Tu pasta está buenísima: sabes cocinar.","<i>Too</i> añade otra cosa que sabes hacer.","Eres demasiado joven para conducir: <i>can't</i>.","La playa está muy cerca, así que es posible ir andando."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Elige la letra que corresponde.","opciones":["Yes, of course. The seat is free.","No, you can't. Put your camera away, please.","Yes, I can, but not very well.","Of course. They look heavy!"],"items":[
+{"p":"Can you play the piano? [[C]]","w":"Pregunta por una habilidad: lo toca, pero no muy bien."},
+{"p":"Can I sit here? [[A]]","w":"Pide permiso para sentarse, y el asiento está libre."},
+{"p":"Can you help me with my bags? [[D]]","w":"<i>They</i> son las bolsas, que parecen pesadas."},
+{"p":"Can we take photos here? [[B]]","w":"No está permitido: hay que guardar la cámara."}]}
+]}

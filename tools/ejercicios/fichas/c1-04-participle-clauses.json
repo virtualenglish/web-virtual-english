@@ -1,0 +1,47 @@
+{
+"slug":"participle-clauses","nivel":"C1","destreza":"Gramática","examenes":["C1 Advanced"],
+"h1":"Participle clauses","gancho":"Having finished, built in 1890, not knowing… Di más con menos palabras.",
+"titulo":"Participle clauses en inglés: ejercicios C1 con soluciones",
+"desc":"Ejercicios de participle clauses para C1: feeling tired, built in 1890, having finished. Corrección al instante y explicaciones claras en español.",
+"claves":"oraciones de participio having done ing ed reduced relative clauses dangling participle gerundio",
+"intro":"Una participle clause sustituye a una oración con because, when o who. Acorta la frase y suena más formal.",
+"reglas":[
+{"t":"-ing: activo","d":"El sujeto hace la acción: <i>Feeling tired, I went to bed.</i>"},
+{"t":"Participio: pasivo","d":"El sujeto recibe la acción: <i>Built in 1890, the house needs repairs.</i>"},
+{"t":"Having + participio","d":"La acción ocurrió antes: <i>Having finished the report, she went home.</i>"},
+{"t":"Ojo","d":"El sujeto de las dos partes debe ser el mismo. <i>Driving home, a deer appeared</i> diría que conducía el ciervo."}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige la letra que completa cada frase. Cada letra se usa una vez.","opciones":["she asked a passer-by for directions.","the soup should last three days.","he was the first to be questioned.","the castle attracts thousands of visitors.","we only ordered coffee."],"items":[
+{"p":"Built on a cliff, [[D]]","w":"Lo que se construyó es el castillo: participio con sentido pasivo."},
+{"p":"Not knowing the area, [[A]]","w":"<i>Not knowing</i> = <i>because she didn't know</i>."},
+{"p":"Having already eaten, [[E]]","w":"<i>Having eaten</i>: habíamos comido antes de pedir."},
+{"p":"Stored in the fridge, [[B]]","w":"Equivale a <i>if it is stored</i>: la sopa se guarda."},
+{"p":"Being the only person with a key, [[C]]","w":"<i>Being</i> = <i>as he was</i>: expresa la causa."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Pregúntate si el sujeto hace la acción, la recibe o ya la había hecho.","items":[
+{"p":"___ in simple English, the manual is easy to follow.","o":["Writing","Written","Having written"],"a":1,"w":"El manual no escribe, fue escrito: participio pasivo."},
+{"p":"___ the film before, I knew how it would end.","o":["Having seen","Seen","To see"],"a":0,"w":"La vi antes: <i>having</i> + participio."},
+{"p":"___ what to say, he just smiled.","o":["Not known","Don't know","Not knowing"],"a":2,"w":"La negativa es <i>not</i> + -ing, sin <i>don't</i>."},
+{"p":"The woman ___ to the receptionist is my aunt.","o":["talking","talked","talks"],"a":0,"w":"Equivale a <i>who is talking</i>: activo, forma en -ing."},
+{"p":"Any luggage ___ unattended will be removed.","o":["leaving","left","having left"],"a":1,"w":"Equivale a <i>that is left</i>: alguien deja el equipaje."},
+{"p":"Walking through the old town, ___.","o":["it started to rain","a small bakery caught our eye","we found a small bakery"],"a":2,"w":"Quien pasea es <i>we</i>, así que <i>we</i> debe ser el sujeto."},
+{"p":"___ by the noise, the baby began to cry.","o":["Frightening","Having frightened","Frightened"],"a":2,"w":"El ruido asustó al bebé: sentido pasivo, participio."}]},
+{"tipo":"huecos","titulo":"¿-ing o participio?","instr":"Escribe una sola palabra: la forma en -ing o el participio del verbo entre paréntesis.","items":[
+{"p":"[[Feeling]] hungry, Priya made herself a sandwich. (feel)","w":"Es ella quien siente hambre: activo, -ing."},
+{"p":"[[Damaged]] by the storm, the roof needs urgent repairs. (damage)","w":"La tormenta dañó el tejado: participio pasivo."},
+{"p":"The documents [[sent]] to the wrong address have finally been found. (send)","w":"Equivale a <i>that were sent</i>: pasivo."},
+{"p":"He sat in the corner, [[pretending]] to read a newspaper. (pretend)","w":"Dos acciones simultáneas del mismo sujeto: -ing."},
+{"p":"Anyone [[wishing]] to take part should sign up by Friday. (wish)","w":"Equivale a <i>anyone who wishes</i>: activo."},
+{"p":"[[Taken]] twice a day, this medicine works within a week. (take)","w":"Equivale a <i>if it is taken</i>: la medicina se toma."},
+{"p":"Not [[wanting]] to wake the children, we whispered. (want)","w":"<i>Not</i> + -ing expresa aquí la causa: como no queríamos…"}]},
+{"tipo":"huecos","titulo":"Acorta la frase","instr":"Completa con una forma de participio del verbo de la primera frase, sin conjunción. Faltan entre una y tres palabras.","items":[
+{"orig":"Because she had lost her ticket, she couldn't get in.","p":"[[Having lost]] her ticket, she couldn't get in.","w":"Lo perdió antes de intentar entrar: <i>having</i> + participio."},
+{"orig":"As I didn't have any cash, I paid by card.","p":"[[Not having]] any cash, I paid by card.","w":"<i>Not</i> va delante de la forma en -ing."},
+{"orig":"The novel, which was published in 1998, is still popular.","p":"[[Published|Having been published]] in 1998, the novel is still popular.","w":"La novela fue publicada: basta el participio."},
+{"orig":"After he had been warned twice, Dan stopped arguing.","p":"[[Having been warned|Warned]] twice, Dan stopped arguing.","w":"Anterior y pasivo: <i>having been</i> + participio. También vale <i>warned</i>."},
+{"orig":"The people who live upstairs are very noisy.","p":"The people [[living]] upstairs are very noisy.","w":"<i>Who live</i> es activo, así que se reduce a <i>living</i>."},
+{"orig":"Her hands were shaking as she opened the letter.","p":"She opened the letter with her hands [[shaking]].","w":"<i>With</i> + sujeto propio + -ing describe la escena."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"[[Born::Bearing/Born/Having born]] in a fishing village, Elin never expected to become a baker. [[Having worked::Worked/Being worked/Having worked]] on boats for twenty years, she was used to getting up early, but she knew nothing about bread. [[Encouraged::Encouraged/Encouraging/Having encouraged]] by her daughter, she took an evening course and fell in love with it.",
+"Today her bakery, [[located::locating/located/having located]] beside the harbour, opens at six. Customers [[arriving::arriving/arrived/arrive]] after nine often find the shelves empty. [[Asked::Asking/Having asked/Asked]] about her secret, she just laughs, [[saying::said/to say/saying]] that sleep is overrated."],
+"porque":["<i>Be born</i>: queda solo el participio, <i>born</i>.","Trabajó en barcos antes: <i>having worked</i>.","Su hija la animó: pasivo.","<i>Be located</i>: estar situado. Participio.","<i>Customers who arrive</i>: activo, -ing.","Equivale a <i>when she is asked</i>: pasivo.","Acción simultánea del mismo sujeto: se ríe y dice."]}
+]}

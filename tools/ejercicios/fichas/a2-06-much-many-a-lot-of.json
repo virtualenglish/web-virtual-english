@@ -1,0 +1,47 @@
+{
+"slug":"much-many-a-lot-of","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Much, many, a lot of, a few y a little","gancho":"¿How much o how many? Primero pregúntate si se puede contar.",
+"titulo":"Much, many, a lot of, a few: ejercicios A2 resueltos",
+"desc":"Ejercicios de much, many, a lot of, a few y a little para A2: contables, incontables y how much o how many, con corrección al instante y explicaciones.",
+"claves":"cuantificadores quantifiers countable uncountable contables incontables how much how many mucho poco",
+"intro":"«Mucho» y «poco» tienen varias traducciones. Todo depende de si puedes contar la palabra que viene detrás: <i>two eggs</i> sí, <i>two milks</i> no.",
+"reglas":[
+{"t":"many y much","d":"<i>Many</i> con contables en plural, <i>much</i> con incontables. Sobre todo en preguntas y negativas: <i>not many books, not much rice.</i>"},
+{"t":"a lot of","d":"Va con los dos tipos, y es lo normal en afirmativas: <i>a lot of books, a lot of rice.</i>"},
+{"t":"a few y a little","d":"«Unos pocos» y «un poco de»: <i>a few books, a little rice.</i>"},
+{"t":"Ojo","d":"<i>Money, homework, bread</i> y <i>traffic</i> son incontables en inglés. <i>People</i> es plural. Si no hay nombre detrás, <i>a lot</i> sin <i>of</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Much o many?","instr":"Elige much o many. Cada uno se usa cuatro veces.","banco":["much","many"],"items":[
+{"p":"How [[many]] eggs do we need?","w":"Los huevos se cuentan: <i>many</i>."},
+{"p":"How [[much]] water do you drink every day?","w":"<i>Water</i> es incontable: <i>much</i>."},
+{"p":"There aren't [[many]] people here today.","w":"<i>People</i> es plural (por eso <i>aren't</i>): <i>many</i>."},
+{"p":"I don't have [[much]] time this week.","w":"<i>Time</i> es incontable cuando significa «tiempo»."},
+{"p":"There isn't [[much]] traffic this morning.","w":"<i>Traffic</i> es incontable y va en singular."},
+{"p":"We can't all sit down. We don't have [[many]] chairs.","w":"Las sillas se cuentan: <i>many</i>."},
+{"p":"She doesn't have [[many]] friends at her new school.","w":"<i>Friends</i> es plural: <i>many</i>."},
+{"p":"How [[much]] rice do you want?","w":"<i>Rice</i> es incontable: no dices <i>two rices</i>."}]},
+{"tipo":"huecos","titulo":"¿A few o a little?","instr":"Elige a few o a little. Cada uno se usa tres veces.","banco":["a few","a little"],"items":[
+{"p":"Can I ask you [[a few]] questions?","w":"<i>Questions</i> es plural: <i>a few</i>."},
+{"p":"I speak [[a little]] Italian.","w":"Los nombres de idiomas, como <i>Italian</i>, son incontables: <i>a little</i>."},
+{"p":"This soup needs [[a little]] salt.","w":"<i>Salt</i> es incontable: <i>a little</i>."},
+{"p":"We stayed in Dublin for [[a few]] days.","w":"Los días se cuentan: <i>a few</i>."},
+{"p":"Would you like [[a little]] milk in your coffee?","w":"<i>Milk</i> es incontable: <i>a little</i>."},
+{"p":"There are [[a few]] apples in the kitchen.","w":"<i>There are</i> y <i>apples</i> van en plural: <i>a few</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Decide si el nombre se puede contar. Fíjate también en las expresiones para preguntar el precio y dar las gracias.","items":[
+{"p":"We had ___ fun at the party.","o":["many","a lot of","a few"],"a":1,"w":"<i>Fun</i> es incontable. En afirmativa, lo normal es <i>a lot of</i>."},
+{"p":"There are ___ tourists here in August.","o":["a lot of","much","a little"],"a":0,"w":"<i>Tourists</i> es plural: no admite <i>much</i> ni <i>a little</i>."},
+{"p":"I can't make many sandwiches. There's only ___ bread.","o":["a few","many","a little"],"a":2,"w":"<i>Bread</i> es incontable: <i>a little</i>."},
+{"p":"How ___ are these trainers?","o":["many","much","a lot"],"a":1,"w":"Para preguntar el precio, <i>how much</i>, también con plurales."},
+{"p":"Do you have ___ homework today?","o":["much","many","a few"],"a":0,"w":"«Deberes» es plural en español, pero <i>homework</i> es incontable."},
+{"p":"Thanks ___ for your help!","o":["a lot of","many","a lot"],"a":2,"w":"No hay un nombre detrás, así que <i>a lot</i> sin <i>of</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta en cada hueco.","texto":[
+"My flatmates and I cook [[a lot::a lot of/many/a lot]], because restaurants are expensive. On Saturdays we go to the market. There are [[a lot of::much/a lot of/a little]] fruit shops there and you don't need [[much::many/a few/much]] money.",
+"This week we only need [[a few::a few/a little/much]] things: onions, tomatoes and [[a little::a few/a little/many]] cheese. We don't buy [[many::a little/much/many]] biscuits because they aren't healthy.",
+"Last Friday we made soup for ten friends. We put [[a lot of::many/a lot of/a few]] garlic in it. In fact, we used too [[much::much/many/a lot]] garlic! Nobody wanted to sit near us the next day."],
+"porque":["Detrás no hay un nombre: <i>a lot</i> sin <i>of</i>.","<i>Shops</i> es plural y la frase es afirmativa.","<i>Money</i> es incontable, aunque los euros se cuenten.","<i>Things</i> es plural: <i>a few</i>.","<i>Cheese</i> es incontable: <i>a little</i>.","<i>Biscuits</i> es plural y la frase es negativa: <i>many</i>.","<i>Garlic</i> es incontable y la frase es afirmativa.","«Demasiado» con incontables es <i>too much</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Usa cada letra una vez.","opciones":["Only a few: one on Monday and two on Thursday.","Just a little, thanks.","It's twelve pounds.","Five: three girls and two boys."],"items":[
+{"p":"How much is this T-shirt? [[C]]","w":"<i>How much is…?</i> pregunta el precio."},
+{"p":"How many cousins do you have? [[D]]","w":"<i>How many</i> pide un número de personas."},
+{"p":"How much sugar do you want in your tea? [[B]]","w":"<i>Sugar</i> es incontable, por eso la respuesta es <i>a little</i>."},
+{"p":"How many lessons do you have this week? [[A]]","w":"<i>Lessons</i> es plural, por eso la respuesta es <i>a few</i>."}]}
+]}

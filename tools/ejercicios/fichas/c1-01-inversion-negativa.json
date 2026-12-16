@@ -1,0 +1,46 @@
+{
+"slug":"inversion-negativa","nivel":"C1","destreza":"Gramática","examenes":["C1 Advanced"],"truco":"inversion-negativa",
+"h1":"Inversión negativa","gancho":"Never have I seen… Practica el orden que más puntos da en un writing formal.",
+"titulo":"Inversión negativa en inglés: ejercicios C1 con soluciones",
+"desc":"Practica la inversión negativa (never have I, hardly, no sooner, not until) con ejercicios C1 corregidos al instante y explicados en español.",
+"claves":"negative inversion never hardly scarcely no sooner not only not until little seldom rarely enfasis",
+"intro":"Si la frase empieza con una expresión negativa o restrictiva, el verbo se ordena como en una pregunta. Suena formal y enfático.",
+"reglas":[
+{"t":"El orden","d":"Expresión negativa + auxiliar + sujeto + verbo.<br><i>Never have I felt so tired.</i>"},
+{"t":"Sin auxiliar a la vista","d":"Añade <i>do, does</i> o <i>did</i>, como en una pregunta: <i>Rarely does he complain.</i>"},
+{"t":"Parejas fijas","d":"<i>Hardly / Scarcely… when</i>, <i>No sooner… than</i>, <i>Not only… but also.</i>"},
+{"t":"Ojo","d":"Con <i>only when, only after</i> y <i>not until</i>, la inversión va en la segunda parte: <i>Only when he spoke did I recognise him.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige la letra que completa cada frase. Cada letra se usa una vez.","opciones":["should you share your password.","than it started raining again.","when the lights went out.","did I realise my wallet was missing.","but he also refused to apologise."],"items":[
+{"p":"Hardly had we sat down [[C]]","w":"La pareja es <i>hardly… when</i>: apenas nos sentamos cuando…"},
+{"p":"Not only did he arrive an hour late, [[E]]","w":"<i>Not only… but also</i>: la segunda parte mantiene el orden normal."},
+{"p":"Only when I reached the till [[D]]","w":"Con <i>only when</i> se invierte la oración principal: <i>did I realise</i>."},
+{"p":"No sooner had the sun come out [[B]]","w":"<i>No sooner</i> lleva <i>than</i>, porque <i>sooner</i> es un comparativo."},
+{"p":"Under no circumstances [[A]]","w":"«Bajo ningún concepto» es negativo, así que el modal va antes del sujeto."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción respeta el orden de la inversión.","items":[
+{"p":"Never before ___ such a moving speech.","o":["I had heard","had I heard","I heard"],"a":1,"w":"<i>Never before</i> abre la frase: auxiliar <i>had</i> delante del sujeto."},
+{"p":"Rarely ___ her opinion in meetings.","o":["does she give","she gives","gives she"],"a":0,"w":"En presente simple hace falta <i>does</i>; el verbo principal no se mueve."},
+{"p":"No sooner had I closed the door ___ I remembered my keys.","o":["as","that","than"],"a":2,"w":"<i>Sooner</i> es comparativo y pide <i>than</i>."},
+{"p":"Not until the next morning ___ how serious the damage was.","o":["we discovered","we did discover","did we discover"],"a":2,"w":"<i>Not until</i> + momento, y después la inversión con <i>did</i>."},
+{"p":"Only after he had read the contract twice ___ it.","o":["he signed","did he sign","signed he"],"a":1,"w":"La inversión no va detrás de <i>only after</i>, sino en la oración principal."},
+{"p":"At no time ___ in any danger.","o":["were the passengers","the passengers were","did the passengers be"],"a":0,"w":"El verbo <i>be</i> se invierte solo, sin <i>do</i>."},
+{"p":"Little ___ that the whole office was planning a party for him.","o":["he knew","he did know","did he know"],"a":2,"w":"<i>Little</i> al principio equivale a «poco» o «nada»: <i>little did he know</i>."}]},
+{"tipo":"huecos","titulo":"Escribe el auxiliar","instr":"Completa con una sola palabra: un auxiliar o una forma de be.","items":[
+{"p":"Seldom [[have]] I felt as proud as I do today.","w":"El participio <i>felt</i> y <i>today</i> piden present perfect: <i>have</i>."},
+{"p":"Not only [[is]] she a brilliant surgeon, but she also paints in her free time.","w":"No hay otro verbo: es <i>she is a surgeon</i> con el orden invertido."},
+{"p":"On no account [[are]] visitors allowed to touch the exhibits, as the sign clearly says.","w":"Viene de <i>visitors are allowed</i>: se adelanta <i>are</i>."},
+{"p":"Scarcely [[had]] the match begun when the referee showed a red card.","w":"La primera de dos acciones pasadas va en past perfect: <i>had begun</i>."},
+{"p":"Not once [[did]] he thank me during the whole trip last summer.","w":"El infinitivo <i>thank</i> y <i>last summer</i> piden <i>did</i>."},
+{"p":"Rarely [[does|will]] it snow here in April, so today's weather has surprised everyone.","w":"Es un hecho habitual con <i>it</i>: presente simple, <i>does</i>."}]},
+{"tipo":"huecos","titulo":"Di lo mismo con más énfasis","instr":"Completa la segunda frase con tres palabras (cuatro en la frase 5) para que signifique lo mismo.","items":[
+{"orig":"I have never tasted such a delicious cheesecake.","p":"Never [[have I tasted]] such a delicious cheesecake.","w":"Mismo tiempo verbal, pero con <i>have</i> delante de <i>I</i>."},
+{"orig":"She didn't only write the script, she also directed the film.","p":"Not only [[did she write]] the script, but she also directed the film.","w":"Pasado simple: <i>did</i> lleva el tiempo y <i>write</i> queda en infinitivo."},
+{"orig":"I only understood the joke when Tom explained it.","p":"Only when Tom explained the joke [[did I understand]] it.","w":"Se invierte <i>I understood</i>, no <i>Tom explained</i>."},
+{"orig":"You must not open this valve under any circumstances.","p":"Under no circumstances [[must you open|should you open|may you open|can you open]] this valve.","w":"La negación ya está en <i>no</i>, así que el modal va en afirmativo."},
+{"orig":"As soon as the band started playing, it began to rain.","p":"No sooner [[had the band started|did the band start]] playing than it began to rain.","w":"Lo habitual con <i>no sooner</i> es el past perfect: <i>had started</i>."},
+{"orig":"He didn't realise how ill he was until he saw the doctor.","p":"Not until he saw the doctor [[did he realise|did he realize]] how ill he was.","w":"<i>Not</i> pasa al principio y el verbo queda en afirmativo."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"Little [[did::had/did/was]] I know what was waiting for us when I signed up for a night hike. Hardly [[had::did/have/had]] we left the car park [[when::when/than/that]] the guide's torch stopped working. Not only [[was::did/was/had]] it completely dark, but it was also getting foggy.",
+"Not until we reached the top [[did we see::we saw/we did see/did we see]] a single light. Only then [[did the sky clear::did the sky clear/the sky cleared/cleared the sky]], and thousands of stars appeared above us. Never in my life [[have I seen::I have seen/have I seen/I saw]] anything so beautiful, nor [[do I expect::do I expect/I expect/expect I]] to see anything like it again."],
+"porque":["<i>Little did I know</i>: no tenía ni idea. <i>Know</i> es infinitivo, así que <i>did</i>.","<i>Left</i> es participio: <i>hardly had we left</i>.","La pareja de <i>hardly</i> es <i>when</i>.","<i>It was dark</i>: con <i>be</i> no se usa <i>did</i>.","<i>Not until</i> provoca la inversión en la oración principal.","<i>Only then</i> también pide inversión.","<i>Never in my life</i> al principio: auxiliar antes del sujeto.","<i>Nor</i> es negativo y también invierte el orden."]}
+]}

@@ -1,0 +1,46 @@
+{
+"slug":"wish-if-only","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],"truco":"wish-if-only",
+"h1":"Wish e if only","gancho":"Ojalá tuviera, ojalá hubiera, ojalá pares ya: tres deseos, tres tiempos.",
+"titulo":"Wish e if only: ejercicios B2 de inglés con soluciones",
+"desc":"Ejercicios de wish e if only para B2: deseos sobre el presente, arrepentimientos y quejas con would, corregidos al instante y explicados en español.",
+"claves":"ojalá deseos arrepentimiento hope wishes regrets would past perfect",
+"intro":"Con <i>wish</i> e <i>if only</i> el verbo da un paso atrás en el tiempo: para hablar de ahora usas el pasado.",
+"reglas":[
+{"t":"Deseo sobre ahora","d":"Wish + past simple o <i>could</i>.<br><i>I wish I had more time.</i>"},
+{"t":"Arrepentimiento","d":"Wish + past perfect.<br><i>If only I had listened to you.</i>"},
+{"t":"Queja","d":"Wish + otra persona o cosa + would.<br><i>I wish you would turn that down.</i>"},
+{"t":"Ojo","d":"No digas <i>I wish I would</i>: usa <i>could</i>. Y para algo posible en el futuro, <i>hope</i>: <i>I hope you win.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"¿Qué diría cada persona?","instr":"Elige el deseo que corresponde a cada situación. Cada letra se usa una vez.","opciones":["If only I'd brought an umbrella.","I wish you wouldn't do that.","I wish I could swim.","I wish I hadn't said anything.","I wish it were Friday."],"items":[
+{"p":"It's only Tuesday and I'm already exhausted. [[E]]","w":"Deseo sobre el presente: <i>wish</i> + <i>were</i>."},
+{"p":"My friends are all having fun in the deep end of the pool. [[C]]","w":"Una habilidad que no tienes: <i>wish</i> + <i>could</i>."},
+{"p":"I'm completely wet. [[A]]","w":"No lo trajiste y ya no tiene remedio: past perfect."},
+{"p":"I told Rita the truth and now she's angry. [[D]]","w":"Te arrepientes de algo que dijiste: past perfect."},
+{"p":"You're tapping your pen on the table again. [[B]]","w":"Te molesta lo que hace otra persona: <i>wish</i> + <i>wouldn't</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Piensa si es un deseo sobre ahora, un arrepentimiento, una queja o una esperanza.","items":[
+{"p":"I wish I ___ taller. I can't reach the top shelf.","o":["am","were","would be"],"a":1,"w":"Deseo sobre el presente: pasado. <i>Were</i> es la forma cuidada de <i>was</i>."},
+{"p":"I wish I ___ that second coffee. Now I can't sleep.","o":["hadn't had","haven't had","wouldn't have"],"a":0,"w":"Ya te lo tomaste: arrepentimiento con past perfect."},
+{"p":"If only the neighbours ___ making so much noise every night.","o":["will stop","have stopped","would stop"],"a":2,"w":"Te quejas de la conducta de otros: <i>would</i>."},
+{"p":"I ___ you have a great time in Rome next week.","o":["wish","hope","would like"],"a":1,"w":"Es posible y futuro: <i>hope</i> + presente."},
+{"p":"I wish I ___ play the piano, but I've never had lessons.","o":["would","can","could"],"a":2,"w":"Sobre ti, usa <i>could</i>, nunca <i>would</i>."},
+{"p":"Marta wishes she ___ to the party last night.","o":["had gone","has gone","would go"],"a":0,"w":"<i>Last night</i> ya pasó: past perfect."},
+{"p":"If only we ___ nearer to the city centre. The journey to work is awful.","o":["live","lived","would live"],"a":1,"w":"Vivís lejos ahora: past simple."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Pon el verbo entre paréntesis en la forma correcta. Puedes usar contracciones.","items":[
+{"p":"I wish I [[knew]] the answer, but I have no idea. (know)","w":"No lo sabes ahora: past simple."},
+{"p":"If only I [[had studied|'d studied]] harder for yesterday's test. (study)","w":"El examen fue ayer: past perfect."},
+{"p":"I wish you [[wouldn't leave|would not leave|didn't leave|did not leave]] your shoes in the hall every day. (not / leave)","w":"Queja por una costumbre: <i>wouldn't</i>. También vale el past simple."},
+{"p":"I wish we [[had booked|'d booked]] a hotel before we left home. Everything is full now. (book)","w":"No reservasteis a tiempo: past perfect."},
+{"p":"I wish it [[weren't|wasn't|were not|was not]] so cold in here. (not / be)","w":"Hace frío ahora: pasado. <i>Wasn't</i> es más informal."},
+{"p":"She wishes she [[hadn't sold|had not sold|'d not sold]] her bike last month, because she needs it now. (not / sell)","w":"La venta fue el mes pasado: past perfect en negativa."},
+{"p":"We've been waiting for half an hour. I wish the bus [[would hurry|'d hurry]] up. (hurry)","w":"Quieres que algo cambie ya: <i>would</i>."}]},
+{"tipo":"huecos","titulo":"Di lo mismo con wish o if only","instr":"Completa la segunda frase para que signifique lo mismo que la primera. Usa el mismo verbo.","items":[
+{"orig":"I'm sorry I shouted at you.","p":"I wish I [[hadn't shouted|had not shouted|'d not shouted]] at you.","w":"Gritaste y te arrepientes: <i>hadn't</i> + participio."},
+{"orig":"It's a pity I don't speak Italian.","p":"I wish I [[spoke|could speak]] Italian.","w":"Realidad presente en negativa, deseo en pasado afirmativo. <i>Could speak</i> también vale."},
+{"orig":"I regret not taking more photos.","p":"If only I [[had taken|'d taken]] more photos.","w":"No las hiciste: <i>had taken</i>."},
+{"orig":"He never answers my messages, and it annoys me.","p":"I wish he [[would answer|'d answer|answered]] my messages.","w":"Queja sobre otra persona: <i>would</i>. El past simple también es correcto."},
+{"orig":"What a shame our team lost.","p":"I wish our team [[hadn't lost|had not lost|'d not lost|had won|'d won]].","w":"El partido terminó: past perfect. <i>Had won</i> dice lo mismo."}]},
+{"tipo":"texto","titulo":"Completa el texto: My first flat","instr":"Elige la opción correcta para cada hueco.","texto":[
+"I moved into my first flat in May. It's lovely, but I wish I [[had asked::have asked/would ask/had asked]] more questions before I signed the contract. The kitchen is tiny: if only it [[had::has/had/will have]] space for a table. And I wish the man upstairs [[wouldn't practise::wouldn't practise/won't practise/doesn't practise]] the drums at midnight.",
+"My friends [[hope::wish/want/hope]] I find something bigger soon. I wish it [[were::were/is/will be]] that easy. Still, I don't wish I [[had stayed::stay/had stayed/would stay]] at my parents' house. I just wish I [[could::can/would/could]] afford a bit more space."],
+"porque":["Firmó sin preguntar: arrepentimiento con past perfect.","La cocina no tiene sitio ahora: past simple.","Se queja de lo que hace otra persona: <i>wouldn't</i>.","Es algo posible en el futuro: <i>hope</i> + presente.","No es fácil ahora: <i>wish</i> + <i>were</i>.","Se fue de casa en el pasado: past perfect.","Hablas de ti mismo: <i>could</i>, nunca <i>would</i>."]}
+]}

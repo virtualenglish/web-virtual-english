@@ -1,0 +1,45 @@
+{
+"slug":"adjetivos-ed-ing","nivel":"B1","destreza":"Vocabulario","examenes":["B1 Preliminary","Aptis"],
+"h1":"Adjetivos en -ed y en -ing","gancho":"I'm bored o I'm boring: una terminación cambia todo el mensaje.",
+"titulo":"Adjetivos en -ed y -ing: ejercicios B1 con soluciones",
+"desc":"Ejercicios B1 de adjetivos en -ed y -ing (bored o boring, interested o interesting) con corrección al instante y explicaciones claras en español.",
+"claves":"adjectives bored boring interested interesting sentimientos participio feelings",
+"intro":"Pregúntate si hablas de lo que alguien siente (-ed) o de lo que provoca ese sentimiento (-ing).",
+"reglas":[
+{"t":"-ed: lo que sientes","d":"<i>I'm tired. She was surprised.</i>"},
+{"t":"-ing: lo que lo provoca","d":"<i>The journey was tiring. It was surprising news.</i>"},
+{"t":"Con preposición","d":"<i>interested in, excited about, worried about, bored with</i>"},
+{"t":"Ojo","d":"«Estoy aburrido» es <i>I'm bored</i>. <i>I'm boring</i> significa que aburres a los demás."}],
+"actividades":[
+{"tipo":"opcion","titulo":"¿-ed o -ing?","instr":"Piensa si la palabra describe un sentimiento o lo que lo provoca.","items":[
+{"p":"I'm ___. There's nothing to do here.","o":["bored","boring"],"a":0,"w":"Es lo que siento porque no hay nada que hacer: -ed."},
+{"p":"The film was so ___ that I fell asleep.","o":["bored","boring"],"a":1,"w":"La película provoca el aburrimiento: -ing."},
+{"p":"Are you ___ in photography?","o":["interested","interesting"],"a":0,"w":"Pregunta por lo que sientes tú: <i>interested in</i>."},
+{"p":"Climbing that mountain was really ___. My legs still hurt.","o":["tired","tiring"],"a":1,"w":"La subida provoca el cansancio: -ing."},
+{"p":"We were very ___ when we heard the news.","o":["surprised","surprising"],"a":0,"w":"Es lo que sentimos nosotros: -ed."},
+{"p":"The children are ___ about the trip to the zoo.","o":["exciting","excited"],"a":1,"w":"Los niños sienten la emoción: <i>excited about</i>."},
+{"p":"My exam results were ___. I expected better marks.","o":["disappointing","disappointed"],"a":0,"w":"Las notas provocan la decepción: -ing."}]},
+{"tipo":"parejas","titulo":"¿Qué significa cada frase?","instr":"Elige la letra con el significado de cada frase.","opciones":["Es una persona que despierta interés.","Aburre a los demás.","Quiere saber más de algo.","No se divierte."],"items":[
+{"p":"He's bored. [[D]]","w":"Lo siente él: está aburrido."},
+{"p":"He's interesting. [[A]]","w":"Lo provoca en los demás: es interesante."},
+{"p":"He's boring. [[B]]","w":"Lo provoca en los demás: es aburrido."},
+{"p":"He's interested. [[C]]","w":"Lo siente él: está interesado."}]},
+{"tipo":"huecos","titulo":"Forma el adjetivo","instr":"Escribe el adjetivo en -ed o en -ing que se forma con el verbo entre paréntesis.","items":[
+{"p":"It's very [[confusing]] when two people in a class have the same name. (confuse)","w":"La situación causa la confusión: -ing, sin la <i>e</i> final."},
+{"p":"I felt so [[embarrassed]] when I forgot her name. (embarrass)","w":"Es lo que sentí yo: vergüenza. Se escribe con doble <i>r</i> y doble <i>s</i>."},
+{"p":"A hot bath is very [[relaxing]] after a long day. (relax)","w":"El baño provoca la relajación: -ing."},
+{"p":"Dad gets [[annoyed]] when we leave the lights on. (annoy)","w":"Papá siente el enfado: <i>get annoyed</i>, molestarse."},
+{"p":"It was a [[shocking]] story. Nobody could believe it. (shock)","w":"La historia provoca la impresión: -ing."},
+{"p":"I'm [[worried]] about my grandfather. He isn't very well. (worry)","w":"Es lo que siento yo. La <i>y</i> cambia a <i>i</i>: <i>worried</i>."}]},
+{"tipo":"texto","titulo":"Completa la historia","instr":"Escribe el adjetivo en -ed o en -ing que se forma con el verbo entre paréntesis.","texto":[
+"My first surfing lesson was [[exciting]] (excite), but also a bit [[frightening]] (frighten), because the waves were huge. I was [[surprised]] (surprise) to see that most of the students were older than me. The teacher told us lots of funny stories, so nobody got [[bored]] (bore).",
+"I fell into the water about thirty times, which was quite [[embarrassing]] (embarrass). After two hours I was completely [[exhausted]] (exhaust), but I didn't feel [[disappointed]] (disappoint). The most [[amazing]] (amaze) moment was when I finally stood up for three seconds."],
+"porque":["La clase provoca la emoción: -ing.","La clase también daba miedo: -ing.","Es lo que sentí yo: -ed.","Nadie sintió aburrimiento: <i>get bored</i>.","La situación daba vergüenza: -ing.","Es como estaba yo: agotado, -ed.","<i>Feel</i> habla de un sentimiento: -ed.","El momento provocó el asombro: -ing."]},
+{"tipo":"huecos","titulo":"Di lo mismo con un adjetivo","instr":"Completa la segunda frase con un adjetivo en -ed o en -ing formado con el verbo de la primera.","items":[
+{"orig":"The documentary interested me a lot.","p":"I thought the documentary was very [[interesting]].","w":"Describe el documental, que provoca el interés: -ing."},
+{"orig":"That noise annoys my neighbours.","p":"My neighbours think that noise is [[annoying]].","w":"Describe el ruido, que causa la molestia: -ing."},
+{"orig":"The ending of the book surprised everyone.","p":"The book had a [[surprising]] ending.","w":"Describe el final, que provoca la sorpresa: -ing."},
+{"orig":"My results pleased my parents.","p":"My parents were [[pleased]] with my results.","w":"Mis padres sienten la satisfacción: <i>pleased with</i>."},
+{"orig":"The map confused the tourists.","p":"The tourists were [[confused]] by the map.","w":"Los turistas sienten la confusión: -ed."},
+{"orig":"Long journeys tire me.","p":"I always feel [[tired]] after a long journey.","w":"<i>Feel</i> habla de lo que siento yo: -ed."}]}
+]}

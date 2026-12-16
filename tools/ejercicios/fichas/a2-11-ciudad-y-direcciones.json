@@ -1,0 +1,51 @@
+{
+"slug":"ciudad-y-direcciones","nivel":"A2","destreza":"Vocabulario","examenes":["A2 Key","Aptis"],
+"h1":"La ciudad y cómo llegar","gancho":"Pregunta el camino, entiende la respuesta y no te pierdas.",
+"titulo":"La ciudad y direcciones en inglés: ejercicios A2",
+"desc":"Vocabulario de la ciudad y frases para preguntar y explicar cómo llegar a un sitio en inglés. Ejercicios A2 con corrección al instante y explicaciones.",
+"claves":"giving directions city town places lugares calle street turn left straight on how do I get to",
+"intro":"Con unas pocas palabras puedes preguntar el camino y entender lo que te dicen. Empieza por los lugares y sigue con las indicaciones.",
+"reglas":[
+{"t":"Preguntar","d":"<i>How do I get to the beach?</i><br><i>Is there a bank near here?</i>"},
+{"t":"Indicar","d":"<i>Go straight on. Turn left. Take the first street on the right.</i>"},
+{"t":"Situar","d":"<i>It's on the left, on the corner, next to the bank, opposite the park.</i>"},
+{"t":"Ojo","d":"<i>Library</i> es biblioteca; la librería es <i>bookshop</i>. Y un <i>parking</i> es <i>a car park</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Qué lugar es?","instr":"Lee la definición y completa la palabra. Te damos la primera letra. Dos respuestas tienen dos palabras.","inicial":true,"items":[
+{"p":"You can read and borrow books here, but you can't buy them: [[library]]","w":"<i>Library</i> es un falso amigo: significa biblioteca."},
+{"p":"You buy medicine here: [[chemist's|chemist|chemists]]","w":"<i>Chemist's</i> es la farmacia en inglés británico. También existe <i>pharmacy</i>."},
+{"p":"You can see very old objects here: [[museum]]","w":"<i>Museum</i> se pronuncia con el acento en la <i>e</i>."},
+{"p":"You send letters and parcels here: [[post office]]","w":"<i>Post</i> es el correo: <i>post office</i> es la oficina de Correos."},
+{"p":"You leave your car here: [[car park]]","w":"«Un parking» es <i>a car park</i> en inglés británico."},
+{"p":"You go here to catch a train: [[station]]","w":"<i>Station</i> es para trenes; la parada de autobús es <i>bus stop</i>."},
+{"p":"Cars and people go over the river on this: [[bridge]]","w":"<i>Bridge</i> es el puente."},
+{"p":"You buy fresh bread here: [[bakery|baker's|baker|bakers]]","w":"<i>Bake</i> es hornear: <i>bakery</i> es la panadería."}]},
+{"tipo":"opcion","titulo":"Frases para orientarte","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"Excuse me, how do I ___ to the castle?","o":["arrive","get","reach"],"a":1,"w":"«Llegar a» es <i>get to</i>. <i>Arrive</i> no va con <i>to</i>."},
+{"p":"Go ___ on until you see a church.","o":["straight","direct","front"],"a":0,"w":"«Seguir recto» es <i>go straight on</i>."},
+{"p":"Turn left ___ the traffic lights.","o":["in","on","at"],"a":2,"w":"El semáforo es un punto del camino: <i>at</i>."},
+{"p":"The museum is ___ the right, after the bank.","o":["in","on","by"],"a":1,"w":"«A la derecha» es <i>on the right</i>."},
+{"p":"___ the second street on the left.","o":["Make","Turn","Take"],"a":2,"w":"«Coge la segunda calle» es <i>take the second street</i>."},
+{"p":"We don't need a taxi. It's only a ten-minute ___.","o":["walk","walking","foot"],"a":0,"w":"<i>A ten-minute walk</i>: un paseo de diez minutos."}]},
+{"tipo":"huecos","titulo":"En la calle","instr":"Completa con una palabra del recuadro. Usa cada una una vez.","banco":["corner","crossing","map","pavement","roundabout","traffic lights"],"items":[
+{"p":"When the [[traffic lights]] are red, cars have to stop.","w":"<i>Traffic lights</i> es el semáforo, casi siempre en plural."},
+{"p":"Drive round the [[roundabout]] and take the third exit.","w":"La rotonda tiene varias salidas: <i>roundabout</i>."},
+{"p":"Don't walk in the road! Walk on the [[pavement]].","w":"<i>Pavement</i> es la acera, no el pavimento."},
+{"p":"Cars must stop for people at a zebra [[crossing]].","w":"<i>Cross</i> es cruzar: <i>zebra crossing</i> es el paso de cebra."},
+{"p":"The café is on the [[corner]] of King Street and Mill Road.","w":"El café está donde se juntan dos calles: en la esquina."},
+{"p":"Let's look at the [[map]] to find our hotel.","w":"<i>Map</i> es el plano de una ciudad o un mapa."}]},
+{"tipo":"texto","titulo":"Completa la conversación","instr":"Completa con las palabras del recuadro. Usa cada una una vez.","banco":["end","far","minutes","miss","near","next","past","turn","welcome"],"texto":[
+"Woman: Excuse me, is there a supermarket [[near]] here?",
+"Man: Yes, there's one in Park Street.",
+"Woman: Is it [[far]]?",
+"Man: No, it's only about five [[minutes]] on foot.",
+"Woman: Great! How do I get there?","Man: Walk along this street and go [[past]] the cinema, but don't stop there. Continue to the [[end]] of the street and then [[turn]] right. The supermarket is [[next]] to a big hotel. It's a tall yellow building, so you can't [[miss]] it!",
+"Woman: Thank you very much.",
+"Man: You're [[welcome]]."],
+"porque":["<i>Near here</i>: cerca de aquí.","Responde que no, que son cinco minutos: preguntó si está lejos.","<i>Five minutes on foot</i>: cinco minutos a pie.","<i>Go past</i>: pasar por delante sin parar.","<i>The end of the street</i>: el final de la calle.","<i>Turn right</i>: girar a la derecha.","<i>Next to</i>: al lado de. <i>Near</i> ya hace falta en el primer hueco.","<i>You can't miss it</i>: lo verás seguro.","<i>You're welcome</i> es «de nada»."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Usa cada letra una vez.","opciones":["Number 12.","Every fifteen minutes.","About half an hour.","Just outside the bank."],"items":[
+{"p":"How long does the journey to the airport take? [[C]]","w":"<i>How long</i> pregunta por la duración."},
+{"p":"Where's the nearest cash machine? [[D]]","w":"<i>Where</i> pregunta por el lugar. <i>Cash machine</i> es el cajero."},
+{"p":"How often do the buses run? [[B]]","w":"<i>How often</i> pregunta por la frecuencia: <i>every</i> es «cada»."},
+{"p":"Which bus goes to the beach? [[A]]","w":"<i>Which bus</i> pregunta por la línea."}]}
+]}

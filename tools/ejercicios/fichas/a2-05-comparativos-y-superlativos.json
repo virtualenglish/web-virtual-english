@@ -1,0 +1,49 @@
+{
+"slug":"comparativos-y-superlativos","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Comparativos y superlativos","gancho":"Ni more big ni the most big. Aprende a comparar sin dudar.",
+"titulo":"Comparativos y superlativos: ejercicios A2 con soluciones",
+"desc":"Ejercicios de comparativos y superlativos en inglés para A2: -er, more, the most, than e irregulares, con corrección al instante y explicaciones claras.",
+"claves":"comparatives superlatives than more most better best worse worst adjetivos comparar",
+"intro":"En español casi siempre decimos «más». En inglés depende de la longitud del adjetivo: los cortos cambian de final y los largos llevan <i>more</i>.",
+"reglas":[
+{"t":"Adjetivos cortos","d":"-er y the -est: <i>old, older, the oldest.</i> Los que acaban en -y: <i>happy, happier, the happiest.</i>"},
+{"t":"Adjetivos largos","d":"more y the most: <i>famous, more famous, the most famous.</i>"},
+{"t":"Irregulares","d":"<i>good, better, the best</i><br><i>bad, worse, the worst</i><br><i>far, further, the furthest</i> (también <i>farther, the farthest</i>)"},
+{"t":"Ojo","d":"«Que» es <i>than</i>, no <i>that</i>: <i>older than me</i>. No juntes <i>more</i> y <i>-er</i>. Y el superlativo lleva <i>the</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"Forma el comparativo","instr":"Escribe el comparativo de cada adjetivo, sin than.","items":[
+{"p":"cheap → [[cheaper]]","w":"Adjetivo de una sílaba: añade <i>-er</i>."},
+{"p":"big → [[bigger]]","w":"Una vocal y una consonante al final: se dobla la <i>g</i>."},
+{"p":"easy → [[easier]]","w":"La <i>-y</i> final cambia a <i>-ier</i>."},
+{"p":"expensive → [[more expensive]]","w":"Tiene tres sílabas: <i>more</i> delante y el adjetivo no cambia."},
+{"p":"good → [[better]]","w":"Es irregular, igual que «bueno, mejor»."},
+{"p":"bad → [[worse]]","w":"Es irregular. <i>Worst</i> es el superlativo."},
+{"p":"nice → [[nicer]]","w":"Ya termina en <i>-e</i>, así que solo añade <i>-r</i>."},
+{"p":"interesting → [[more interesting]]","w":"Es un adjetivo largo: siempre con <i>more</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"My flat is ___ than yours.","o":["more small","smaller","smallest"],"a":1,"w":"<i>Small</i> es corto: <i>-er</i>, sin <i>more</i>."},
+{"p":"This is ___ restaurant in the city.","o":["the better","best","the best"],"a":2,"w":"Es el número uno de toda la ciudad: superlativo con <i>the</i>."},
+{"p":"Is your brother older ___ you?","o":["than","that","as"],"a":0,"w":"Detrás de un comparativo, «que» es <i>than</i>."},
+{"p":"Yesterday was the ___ day of the year.","o":["hottest","hotter","most hot"],"a":0,"w":"<i>Hot</i> es corto y dobla la <i>t</i>: <i>the hottest</i>."},
+{"p":"The film was good, but the book was ___ better.","o":["very","much","more"],"a":1,"w":"«Mucho mejor» es <i>much better</i>. <i>Very</i> no va con comparativos."},
+{"p":"This bag is ___ useful than that one.","o":["the most","most","more"],"a":2,"w":"Comparas dos cosas con <i>than</i>: <i>more</i>, no <i>most</i>."}]},
+{"tipo":"huecos","titulo":"¿Comparativo o superlativo?","instr":"Escribe la forma correcta del adjetivo entre paréntesis. Añade the cuando haga falta.","items":[
+{"p":"Mia is [[taller]] than her mother now. (tall)","w":"<i>Than</i> te pide un comparativo."},
+{"p":"Yesterday I lost my phone and my keys. It was [[the worst]] day of my life! (bad)","w":"Un día entre todos los de tu vida: superlativo irregular."},
+{"p":"For me, maths is [[more difficult]] than history. (difficult)","w":"Comparas dos asignaturas y el adjetivo es largo: <i>more</i>."},
+{"p":"Sit here. This is [[the most comfortable]] chair in the house. (comfortable)","w":"Una silla entre todas las de la casa: superlativo largo."},
+{"p":"My new laptop is [[thinner]] than my old one. (thin)","w":"Hay <i>than</i>, y <i>thin</i> dobla la <i>n</i>."},
+{"p":"Who is [[the funniest]] person in your family? (funny)","w":"Una persona entre toda la familia. La <i>-y</i> cambia a <i>-iest</i>."},
+{"p":"Planes are [[faster]] than trains. (fast)","w":"Comparas dos transportes y el adjetivo es corto: <i>-er</i>."}]},
+{"tipo":"huecos","titulo":"Dale la vuelta","instr":"Completa la segunda frase para que signifique lo mismo. Usa el adjetivo contrario, sin less. Añade the si hace falta.","items":[
+{"orig":"My car is older than your car.","p":"Your car is [[newer]] than my car.","w":"Para cosas, lo contrario de <i>old</i> es <i>new</i>, no <i>young</i>."},
+{"orig":"The bus is cheaper than the taxi.","p":"The taxi is [[more expensive|dearer|pricier]] than the bus.","w":"<i>Cheap</i> y <i>expensive</i> son contrarios. <i>Expensive</i> es largo: <i>more</i>."},
+{"orig":"The kitchen is bigger than the bathroom.","p":"The bathroom is [[smaller]] than the kitchen.","w":"Lo contrario de <i>big</i> es <i>small</i>: <i>smaller</i>."},
+{"orig":"Russian is more difficult than English.","p":"English is [[easier|simpler]] than Russian.","w":"Lo contrario de <i>difficult</i> es <i>easy</i>: <i>easier</i>."},
+{"orig":"Everybody in the class is taller than Pau.","p":"Pau is [[the shortest|the smallest]] person in the class.","w":"Todos son más altos, así que él es el más bajo: superlativo con <i>the</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe el comparativo o el superlativo del adjetivo entre paréntesis. Añade the en los superlativos.","texto":[
+"We're looking for a hotel in Lisbon and we have three options. The first one is [[the cheapest]] (cheap) of the three: only forty euros a night. But it's [[further|farther]] (far) from the centre than the others.",
+"The second one is [[more modern]] (modern) than the first one. The rooms are also [[cleaner]] (clean), but the street is [[noisier]] (noisy) because there are lots of bars.",
+"The third one is [[the most expensive]] (expensive) of the three, but my sister says it's [[the most beautiful]] (beautiful) hotel in the city. For me, the price is [[more important]] (important) than the view, so I prefer the first one!"],
+"porque":["Uno entre tres: superlativo. <i>Cheap</i> es corto.","Es irregular: <i>further</i> o <i>farther</i>. Hay <i>than</i>.","<i>Modern</i> lleva <i>more</i>. Comparas dos hoteles.","Sigues comparando con el primero. Adjetivo corto: <i>-er</i>.","Comparas las dos calles. La <i>-y</i> cambia a <i>-ier</i>.","Uno entre tres y adjetivo largo: <i>the most</i>.","Un hotel entre todos los de la ciudad: superlativo.","Comparas dos cosas con <i>than</i>: <i>more</i>."]}
+]}

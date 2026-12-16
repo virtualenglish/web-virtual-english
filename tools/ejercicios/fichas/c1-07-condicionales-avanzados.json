@@ -1,0 +1,50 @@
+{
+"slug":"condicionales-avanzados","nivel":"C1","destreza":"Gramática","examenes":["C1 Advanced"],
+"h1":"Condicionales avanzados","gancho":"Had I known, should you need, but for… Condicionales sin usar if.",
+"titulo":"Condicionales avanzados: ejercicios C1 con soluciones",
+"desc":"Practica los condicionales sin if (had I known, should you need, but for, provided, otherwise) con ejercicios C1 corregidos y explicados en español.",
+"claves":"advanced conditionals inverted conditionals inversion had I should you were I provided but for otherwise unless in case",
+"intro":"En C1 se espera que varíes: puedes quitar if con una inversión o cambiarlo por otro conector.",
+"reglas":[
+{"t":"Inversión sin if","d":"<i>Had I known… Should you need help… Were he to leave…</i>"},
+{"t":"Siempre que","d":"<i>Provided (that), as long as</i> y <i>on condition that</i> ponen una condición."},
+{"t":"But for y otherwise","d":"<i>But for</i> + nombre: de no ser por. <i>Otherwise</i>: si no, de lo contrario."},
+{"t":"Ojo","d":"En la inversión negativa, <i>not</i> va detrás del sujeto: <i>Had I not called</i>, nunca <i>Hadn't I called.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige la letra que completa cada frase. Cada letra se usa una vez.","opciones":["I would have baked you a cake.","you're back by midnight.","please contact reception.","we would have been on time.","we'd have to move out."],"items":[
+{"p":"Should you need extra towels, [[C]]","w":"<i>Should you need</i> = <i>if you need</i>, en tono formal."},
+{"p":"Had I known it was your birthday, [[A]]","w":"<i>Had I known</i> = <i>if I had known</i>: tercer condicional."},
+{"p":"You can borrow the car provided [[B]]","w":"<i>Provided</i> + oración en presente: siempre que vuelvas."},
+{"p":"But for the traffic jam, [[D]]","w":"<i>But for</i>: de no ser por el atasco."},
+{"p":"Were they to raise the rent again, [[E]]","w":"<i>Were they to raise</i> = <i>if they raised</i>: hipótesis poco probable."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"___ I known about the strike, I would have driven.","o":["Had","If","Should"],"a":0,"w":"El participio <i>known</i> pide <i>had</i>: equivale a <i>if I had known</i>."},
+{"p":"___ you change your mind, just give me a ring.","o":["Had","Were","Should"],"a":2,"w":"Posibilidad futura con infinitivo: <i>should you change</i>."},
+{"p":"Take a map; ___, you'll get lost.","o":["unless","otherwise","provided"],"a":1,"w":"<i>Otherwise</i>: si no, te perderás."},
+{"p":"You can stay out late ___ you tell us where you are.","o":["as long as","unless","otherwise"],"a":0,"w":"<i>As long as</i>: siempre y cuando."},
+{"p":"___ for the lifeguard, the boy would have drowned.","o":["Unless","Without","But"],"a":2,"w":"La expresión es <i>but for</i>; <i>without</i> iría sin <i>for</i>."},
+{"p":"___ the government to lower taxes, spending would rise.","o":["Were","Had","Should"],"a":0,"w":"La pista es <i>to lower</i>: <i>were</i> + sujeto + <i>to</i> + infinitivo."},
+{"p":"___ the instructions more carefully, this wouldn't have happened.","o":["Hadn't we read","Had we read","We had read"],"a":1,"w":"Equivale a <i>if we had read</i>: se invierten <i>had</i> y <i>we</i>."}]},
+{"tipo":"huecos","titulo":"¿Qué conector falta?","instr":"Elige un conector del banco. Cada uno se usa dos veces.","banco":["but for","in case","otherwise","provided","unless"],"items":[
+{"p":"I'll lend you my laptop [[provided]] you give it back tomorrow.","w":"Es la condición para prestarlo: siempre que me lo devuelvas."},
+{"p":"The alarm won't stop [[unless]] you enter the code.","w":"<i>Unless</i>: a menos que metas el código."},
+{"p":"Take a jumper [[in case]] it gets cold later.","w":"<i>In case</i>: por si acaso refresca."},
+{"p":"The party would have been a disaster [[but for]] Nina's playlist.","w":"Delante de un nombre: de no ser por."},
+{"p":"We must book today; [[otherwise]], there won't be any seats left.","w":"Une dos frases completas: de lo contrario."},
+{"p":"You can't enter the site [[unless]] you're wearing a helmet.","w":"No puedes entrar a menos que lleves casco."},
+{"p":"I'd have given up [[but for]] your encouragement.","w":"<i>But for</i> + nombre: si no llega a ser por tus ánimos."},
+{"p":"Dogs are welcome [[provided]] they are kept on a lead.","w":"Se admiten con una condición: siempre que vayan atados."},
+{"p":"Set off early; [[otherwise]], you'll get stuck in the rush hour.","w":"«Si no»: introduce la consecuencia de no hacerlo."},
+{"p":"I'll write down the address [[in case]] you forget it.","w":"Es una precaución: por si se te olvida."}]},
+{"tipo":"huecos","titulo":"Di lo mismo sin if","instr":"Completa la segunda frase para que signifique lo mismo. Faltan dos o tres palabras.","items":[
+{"orig":"If I had seen your message, I'd have replied.","p":"Had [[I seen]] your message, I'd have replied.","w":"<i>Had</i> ya está delante: siguen el sujeto y el participio."},
+{"orig":"If you require further information, please call us.","p":"Should [[you require|you need]] further information, please call us.","w":"<i>Should</i> + sujeto + infinitivo sin <i>to</i>."},
+{"orig":"If they hadn't helped us, we would have lost everything.","p":"Had [[they not helped]] us, we would have lost everything.","w":"<i>Not</i> se queda detrás del sujeto, sin contraerse."},
+{"orig":"If it hadn't been for the rain, we would have won.","p":"But [[for the rain]], we would have won.","w":"<i>But for</i> resume <i>if it hadn't been for</i>."},
+{"orig":"If she were to resign, the project would collapse.","p":"Were [[she to resign]], the project would collapse.","w":"Desaparece <i>if</i> y <i>were</i> pasa al principio."},
+{"orig":"He wasn't honest, so the deal failed.","p":"Had [[he been]] honest, the deal wouldn't have failed.","w":"Imaginas otro pasado: <i>if he had been honest</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"Thank you for booking a cabin with us. [[Should::Had/Should/Were]] you arrive after ten, please use the key box next to the door. Guests may light a fire, [[provided that::provided that/unless/otherwise]] they never leave it unattended. Please keep the gate closed; [[otherwise::unless/provided/otherwise]], the goats will eat your breakfast.",
+"Some of you have asked about last winter's floods. [[Had::Had/Should/If]] we not built the new wall, the cabins would have been badly damaged, and [[but for::unless/but for/in case of]] the volunteers who worked all night, we [[would have lost::had lost/will lose/would have lost]] the barn too. [[Were::Had/Should/Were]] a similar storm to hit the valley again, we would be ready."],
+"porque":["<i>Should you arrive</i>: si llegan. Fórmula típica de avisos formales.","Condición para encender el fuego: siempre que.","<i>Otherwise</i>: de lo contrario.","<i>Had we not built</i> = <i>if we hadn't built</i>.","<i>But for</i> + nombre: de no ser por los voluntarios.","Consecuencia irreal en el pasado: <i>would have</i> + participio.","<i>Were</i> + sujeto + <i>to hit</i>: hipótesis futura."]}
+]}

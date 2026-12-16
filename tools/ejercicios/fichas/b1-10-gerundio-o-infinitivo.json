@@ -1,0 +1,49 @@
+{
+"slug":"gerundio-o-infinitivo","nivel":"B1","destreza":"Gramática","examenes":["B1 Preliminary","Aptis"],
+"h1":"Gerundio o infinitivo","gancho":"¿Enjoy doing o enjoy to do? Qué forma pide cada verbo y qué va tras una preposición.",
+"titulo":"Gerundio o infinitivo en inglés: ejercicios B1 resueltos",
+"desc":"Ejercicios B1 de gerundio o infinitivo en inglés: enjoy doing, want to do, preposición + -ing, con corrección al instante y explicaciones en español.",
+"claves":"gerund infinitive ing to verb patterns enjoy want decide preposiciones",
+"intro":"En español casi siempre va infinitivo: «evito conducir», «quiero conducir». En inglés depende de la palabra anterior, así que aprende cada verbo con su forma.",
+"reglas":[
+{"t":"Verbo + -ing","d":"<i>enjoy, finish, avoid, mind, keep, suggest, give up</i><br><i>I enjoy reading.</i>"},
+{"t":"Verbo + to","d":"<i>want, decide, hope, promise, offer, agree, learn, plan, refuse, would like</i>"},
+{"t":"Preposición + -ing","d":"Siempre: <i>good at drawing, before leaving, interested in learning.</i>"},
+{"t":"Ojo","d":"<i>Like, love, start</i> y <i>begin</i> admiten las dos formas. <i>Would like</i> y <i>would love</i>, solo <i>to</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Qué forma va detrás?","instr":"Elige la forma del verbo que sigue a cada expresión. Cada opción se usa cuatro veces.","banco":["-ing","to + infinitivo"],"items":[
+{"p":"enjoy [[-ing]]","w":"<i>I enjoy cooking</i>: disfruto cocinando."},
+{"p":"want [[to + infinitivo]]","w":"<i>I want to go</i>: quiero ir."},
+{"p":"decide [[to + infinitivo]]","w":"<i>We decided to stay</i>: decidimos quedarnos."},
+{"p":"be good at [[-ing]]","w":"<i>At</i> es una preposición, y detrás de preposición va -ing."},
+{"p":"hope [[to + infinitivo]]","w":"<i>I hope to see you soon</i>: espero verte pronto."},
+{"p":"finish [[-ing]]","w":"<i>Have you finished eating?</i>: ¿has terminado de comer?"},
+{"p":"avoid [[-ing]]","w":"<i>I avoid driving at night</i>: evito conducir de noche."},
+{"p":"promise [[to + infinitivo]]","w":"<i>He promised to write</i>: prometió escribir."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Fíjate en la palabra que va justo antes del hueco.","items":[
+{"p":"Would you mind ___ the window?","o":["to open","open","opening"],"a":2,"w":"<i>Mind</i> va con -ing. Es una forma educada de pedir algo."},
+{"p":"We agreed ___ at six outside the station.","o":["to meet","meeting","meet"],"a":0,"w":"<i>Agree to do something</i>: acordar hacer algo."},
+{"p":"I'd like ___ a table for two, please.","o":["booking","to book","book"],"a":1,"w":"<i>I'd like</i> es <i>I would like</i> y va siempre con <i>to</i>."},
+{"p":"My uncle gave up ___ last year.","o":["smoking","to smoke","smoke"],"a":0,"w":"<i>Give up</i> (dejar un hábito) va con -ing."},
+{"p":"Thanks for ___ me with my homework.","o":["help","to help","helping"],"a":2,"w":"<i>For</i> es preposición: detrás va -ing."},
+{"p":"You should ___ more water.","o":["to drink","drink","drinking"],"a":1,"w":"Detrás de <i>should, can</i> o <i>must</i> va el infinitivo sin <i>to</i>."}]},
+{"tipo":"huecos","titulo":"Escribe el verbo","instr":"Pon el verbo entre paréntesis en -ing o en infinitivo con to.","items":[
+{"p":"My little brother keeps [[asking]] me the same question. (ask)","w":"<i>Keep</i> + -ing: no parar de hacer algo."},
+{"p":"A kind man offered [[to carry]] my suitcase. (carry)","w":"<i>Offer to do something</i>: ofrecerse a hacer algo."},
+{"p":"Are you interested in [[joining]] our book club? (join)","w":"<i>In</i> es preposición: -ing."},
+{"p":"I'm learning [[to drive]]. My first lesson was on Monday. (drive)","w":"<i>Learn to do something</i>: aprender a hacer algo."},
+{"p":"He left without [[saying]] goodbye. (say)","w":"<i>Without</i> es preposición. En español diríamos «sin decir»."},
+{"p":"We can't afford [[to buy]] a new car this year. (buy)","w":"<i>Can't afford to</i>: no poder permitirse algo."},
+{"p":"What are you planning [[to do]] this weekend? (do)","w":"<i>Plan to do something</i>: tener pensado hacer algo."},
+{"p":"My cousin is afraid of [[flying]], so she always goes by train. (fly)","w":"<i>Afraid of</i> termina en preposición: -ing."}]},
+{"tipo":"texto","titulo":"Completa el correo","instr":"Pon el verbo entre paréntesis en -ing o en infinitivo con to.","texto":[
+"Hi Sofia,",
+"Guess what! I've decided [[to take]] (take) cooking lessons. I was tired of [[eating]] (eat) pasta every night, so I joined a class near my house. I was nervous before [[going]] (go) to the first lesson, but the teacher promised [[to help]] (help) everybody.",
+"Now I really enjoy [[trying]] (try) new recipes, although I'm still not very good at [[making]] (make) bread. I'd love [[to cook]] (cook) something for you. Do you want [[to come]] (come) to dinner on Friday?"],
+"porque":["<i>Decide</i> va con <i>to</i>.","<i>Tired of</i> termina en preposición: -ing.","<i>Before</i> funciona aquí como preposición: -ing.","<i>Promise</i> va con <i>to</i>.","<i>Enjoy</i> va siempre con -ing.","<i>Good at</i> termina en preposición: -ing.","<i>I'd love</i> es <i>I would love</i>: solo <i>to</i>.","<i>Want</i> va con <i>to</i>."]},
+{"tipo":"huecos","titulo":"Di lo mismo de otra forma","instr":"Completa la segunda frase con el verbo principal de la idea (order, pay, be, swim), en -ing o en infinitivo con to.","items":[
+{"orig":"“Let's order a pizza,” said Nico.","p":"Nico suggested [[ordering]] a pizza.","w":"<i>Suggest</i> va con -ing, nunca con <i>to</i>."},
+{"orig":"Ben said that he wouldn't pay.","p":"Ben refused [[to pay]].","w":"<i>Refuse to do something</i>: negarse a hacer algo."},
+{"orig":"I don't want to be late again.","p":"I'm worried about [[being]] late again.","w":"<i>About</i> es preposición: <i>be</i> pasa a <i>being</i>."},
+{"orig":"She can swim very well.","p":"She's great at [[swimming]].","w":"<i>Great at</i> funciona como <i>good at</i>: -ing, con doble <i>m</i>."}]}
+]}

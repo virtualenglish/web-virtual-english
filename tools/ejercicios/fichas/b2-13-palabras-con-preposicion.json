@@ -1,0 +1,43 @@
+{
+"slug":"palabras-con-preposicion","nivel":"B2","destreza":"Vocabulario","examenes":["B2 First","Aptis"],
+"h1":"Adjetivos, verbos y sustantivos con preposición","gancho":"Married with, consist in, depend of… Corrige las preposiciones que traduces del español.",
+"titulo":"Palabras con preposición en inglés: ejercicios B2",
+"desc":"Ejercicios B2 de adjetivos, verbos y sustantivos con preposición (aware of, rely on, increase in), corregidos al instante y explicados en español.",
+"claves":"prepositions dependent prepositions preposiciones adjectives verbs nouns use of english",
+"intro":"La preposición casi nunca se puede adivinar desde el español. Apréndela pegada a su palabra: no <i>aware</i>, sino <i>aware of</i>.",
+"reglas":[
+{"t":"Adjetivos","d":"<i>aware of, keen on, similar to, responsible for, patient with.</i>"},
+{"t":"Verbos","d":"<i>rely on, succeed in, belong to, consist of, apply for.</i>"},
+{"t":"Sustantivos","d":"<i>an increase in, the reason for, a solution to, an effect on.</i>"},
+{"t":"Ojo","d":"Detrás de una preposición, el verbo va en -ing, también si la preposición es <i>to</i>: <i>I object to paying.</i>"}],
+"actividades":[
+{"tipo":"huecos","titulo":"Adjetivo y preposición","instr":"Elige la preposición. Cada una se usa dos veces.","banco":["for","of","on","to"],"items":[
+{"p":"keen [[on]] sport","w":"<i>Keen on</i>: aficionado a algo."},
+{"p":"aware [[of]] the danger","w":"<i>Aware of</i>: consciente de. Aquí coincide con el español."},
+{"p":"married [[to]] a dentist","w":"<i>Married to</i>, aunque en español sea «casado con»."},
+{"p":"suitable [[for]] children","w":"<i>Suitable for</i>: adecuado para."},
+{"p":"capable [[of]] anything","w":"<i>Capable of</i>: capaz de."},
+{"p":"based [[on]] a true story","w":"<i>Based on</i>: basado en."},
+{"p":"similar [[to]] mine","w":"<i>Similar to</i>: parecido a."},
+{"p":"responsible [[for]] the accident","w":"<i>Responsible for</i> algo, aunque en español sea «responsable de»."}]},
+{"tipo":"opcion","titulo":"Verbo y preposición","instr":"Solo una preposición es correcta.","items":[
+{"p":"You can always rely ___ Elena.","o":["in","on","of"],"a":1,"w":"<i>Rely on</i>: confiar en, contar con alguien."},
+{"p":"They succeeded ___ finding a cheaper flat.","o":["in","to","on"],"a":0,"w":"<i>Succeed in</i> + -ing: conseguir hacer algo."},
+{"p":"This bag belongs ___ my aunt.","o":["of","at","to"],"a":2,"w":"<i>Belong to</i>: pertenecer a."},
+{"p":"She objected ___ paying twice.","o":["to","against","of"],"a":0,"w":"<i>Object to</i> + -ing: oponerse a."},
+{"p":"The course consists ___ ten lessons.","o":["in","on","of"],"a":2,"w":"<i>Consist of</i>: constar de. No traduzcas «consistir en»."},
+{"p":"The fence prevents the dog ___ running away.","o":["to","from","of"],"a":1,"w":"<i>Prevent someone from</i> + -ing: impedir que alguien haga algo."},
+{"p":"I can't concentrate ___ my work.","o":["on","in","at"],"a":0,"w":"<i>Concentrate on</i>: concentrarse en."}]},
+{"tipo":"huecos","titulo":"Sustantivo y preposición","instr":"Escribe la preposición que falta. Una palabra por hueco.","items":[
+{"p":"What's the reason [[for|behind]] the delay?","w":"<i>The reason for</i>: el motivo de. También se dice <i>behind</i>."},
+{"p":"There has been a sharp increase [[in]] prices this year.","w":"<i>An increase in</i>: lo que sube va con <i>in</i>."},
+{"p":"We need to find a solution [[to|for]] this problem.","w":"Lo habitual es <i>a solution to</i>. <i>For</i> también se usa."},
+{"p":"The demand [[for]] electric bikes is growing.","w":"<i>Demand for</i>: demanda de."},
+{"p":"He has no respect [[for]] the rules.","w":"<i>Respect for</i>: respeto por."},
+{"p":"What effect does coffee have [[on|upon]] you?","w":"<i>Have an effect on</i>: tener un efecto en alguien."},
+{"p":"Can you give me some advice [[on|about|regarding|concerning]] renting a flat?","w":"<i>Advice on</i> o <i>about</i> + -ing: consejos sobre."}]},
+{"tipo":"texto","titulo":"Completa el texto: At the animal shelter","instr":"Escribe una preposición en cada hueco.","texto":[
+"I have always been fond [[of]] animals, so last spring I applied [[for]] a volunteer job at a shelter. On my first day I was nervous, because I wasn't used [[to]] looking after large dogs. I thought I would be terrible [[at]] it, but my new colleagues were very patient [[with]] me.",
+"Now I'm in charge [[of]] the morning walks, and I'm proud [[of]] everything I've learnt. Taking part [[in]] a project like this has changed my weekends completely, and I'd recommend it [[to]] anyone."],
+"porque":["<i>Fond of</i>: tener cariño a algo.","<i>Apply for a job</i>: solicitar un trabajo.","<i>Be used to</i> + -ing: estar acostumbrado a.","<i>Terrible at</i>, como <i>good at</i> y <i>bad at</i>.","<i>Patient with</i> alguien.","<i>In charge of</i>: a cargo de.","<i>Proud of</i>: orgulloso de.","<i>Take part in</i>: participar en.","<i>Recommend something to someone</i>."]}
+]}

@@ -1,0 +1,45 @@
+{
+"slug":"posesivos-en-ingles","nivel":"A1","destreza":"Gramática","examenes":[],
+"h1":"Posesivos: my, your, his y 's","gancho":"«Su» puede ser his, her, its, their o your. Aprende a elegir.",
+"titulo":"Posesivos en inglés: ejercicios A1 con soluciones",
+"desc":"Practica los posesivos en inglés (my, your, his, her, its, our, their) y el genitivo sajón con ejercicios A1 corregidos y explicados en español.",
+"claves":"genitivo sajón possessive adjectives my your his her its our their apóstrofo",
+"intro":"En inglés el posesivo depende de quién es el dueño, no de la cosa. Y «el coche de Ana» se dice al revés: <i>Ana's car</i>.",
+"reglas":[
+{"t":"Los posesivos","d":"<i>I, my; you, your; he, his; she, her; it, its; we, our; they, their.</i>"},
+{"t":"No cambian","d":"Son iguales en singular y en plural: <i>my book, my books.</i>"},
+{"t":"El dueño con 's","d":"Dueño + 's + cosa: <i>Ana's car.</i><br>Si el plural acaba en -s, solo apóstrofo: <i>my parents' car.</i>"},
+{"t":"Ojo","d":"«Su» no es siempre <i>your</i>. Si el dueño es él, <i>his</i>; si es ella, <i>her</i>; si son ellos, <i>their</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"Un posesivo para cada persona","instr":"Elige el posesivo de la persona que aparece primero. Cada uno se usa una vez.","banco":["her","its","my","our","his","their","your"],"items":[
+{"p":"she → [[her]] car","w":"El dueño es <i>she</i>: <i>her</i>."},
+{"p":"we → [[our]] house","w":"El posesivo de <i>we</i> es <i>our</i>."},
+{"p":"I → [[my]] friends","w":"El posesivo de <i>I</i> es <i>my</i>, aunque <i>friends</i> sea plural."},
+{"p":"they → [[their]] teacher","w":"El posesivo de <i>they</i> es <i>their</i>."},
+{"p":"he → [[his]] mother","w":"El dueño es <i>he</i>: <i>his</i>, aunque <i>mother</i> sea femenino."},
+{"p":"you → [[your]] phone","w":"El posesivo de <i>you</i> es <i>your</i>."},
+{"p":"it → [[its]] name","w":"El posesivo de <i>it</i> es <i>its</i>, sin apóstrofo."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Piensa primero quién es el dueño.","items":[
+{"p":"This is my brother. ___ name is Hugo.","o":["Her","His","Its"],"a":1,"w":"El nombre es de él: <i>his</i>."},
+{"p":"Julia is married. ___ husband is a chef.","o":["His","She","Her"],"a":2,"w":"La dueña es Julia: <i>her</i>, aunque <i>husband</i> sea masculino."},
+{"p":"We love ___ new flat.","o":["our","us","we"],"a":0,"w":"Delante de un nombre va el posesivo: <i>our</i>."},
+{"p":"This is ___ bag.","o":["of Laura","Laura's","the Laura's"],"a":1,"w":"Dueño + 's + cosa, y sin <i>the</i> delante de un nombre de persona."},
+{"p":"The cat is drinking ___ milk.","o":["its","it's","it"],"a":0,"w":"<i>Its</i> es posesivo. <i>It's</i> es <i>it is</i>."},
+{"p":"Mum and Dad are out. This is my ___ room.","o":["parent's","parents","parents'"],"a":2,"w":"Son dos y el plural acaba en -s: solo apóstrofo detrás."}]},
+{"tipo":"huecos","titulo":"Escribe el dueño con 's o '","instr":"Completa la segunda frase con el dueño. Escribe una palabra con 's o solo con apóstrofo.","items":[
+{"orig":"Marta has got a car. It's red.","p":"[[Marta's]] car is red.","w":"El coche es de Marta: <i>Marta's car</i>."},
+{"orig":"My brother has got a dog. It's very old.","p":"My [[brother's]] dog is very old.","w":"Un solo hermano: <i>brother's</i>."},
+{"orig":"The teacher has got a bag. It's blue.","p":"The [[teacher's]] bag is blue.","w":"Un solo profesor: <i>teacher's</i>."},
+{"orig":"My grandparents have got a house. It's near the sea.","p":"My [[grandparents']] house is near the sea.","w":"Es un plural acabado en -s: solo se añade el apóstrofo."},
+{"orig":"Ben has got a sister. She's a nurse.","p":"[[Ben's]] sister is a nurse.","w":"También sirve para la familia: <i>Ben's sister</i>."},
+{"orig":"The children have got a ball. It's green.","p":"The [[children's]] ball is green.","w":"<i>Children</i> es plural, pero no acaba en -s: añade 's."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Escribe un posesivo en cada hueco: my, your, his, her, its, our o their.","texto":[
+"Hi! [[My]] name is Nico and I'm from Valencia. I've got a sister. [[Her]] name is Alba and she's a photographer. She's married, and [[her]] husband is from Chile. [[His]] name is Diego. They've got two children, and [[their]] favourite food is pizza.",
+"I live with two friends. We love [[our]] flat because it's quiet and it's near the beach. My parents live in the mountains. [[Their]] house is small, but it's very beautiful. And you? Have you got a big family? Tell me about [[your]] parents!"],
+"porque":["Habla de sí mismo (<i>I</i>): <i>my</i>.","El nombre es de su hermana: <i>her</i>.","El marido es de ella: <i>her</i>.","El nombre es de Diego: <i>his</i>.","La comida favorita de ellos, los niños: <i>their</i>.","El piso es de <i>we</i>: <i>our</i>.","La casa es de los padres, <i>they</i>: <i>their</i>.","Te pregunta a ti (<i>you</i>): <i>your</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Elige la letra que corresponde.","opciones":["He's a bus driver.","It's David's.","Her birthday is in May.","She's Sam's daughter."],"items":[
+{"p":"Whose phone is this? [[B]]","w":"<i>Whose</i> pregunta de quién es algo: <i>David's</i>."},
+{"p":"When is your sister's birthday? [[C]]","w":"El cumpleaños de ella: <i>her birthday</i>."},
+{"p":"Who's that girl? [[D]]","w":"<i>Who's</i> es <i>who is</i>: la hija de Sam."},
+{"p":"What's your dad's job? [[A]]","w":"Pregunta por el trabajo de tu padre."}]}
+]}

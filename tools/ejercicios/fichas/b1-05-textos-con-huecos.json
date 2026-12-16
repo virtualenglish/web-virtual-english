@@ -1,0 +1,33 @@
+{
+"slug":"textos-con-huecos-b1-preliminary","nivel":"B1","destreza":"Reading","examenes":["B1 Preliminary"],
+"h1":"Textos con huecos: B1 Preliminary","gancho":"Entrena las partes 5 y 6 del Reading con dos textos cortos.",
+"titulo":"Textos con huecos B1 Preliminary (PET) con soluciones",
+"desc":"Practica los textos con huecos del Reading de B1 Preliminary (partes 5 y 6) con ejercicios originales, corrección al instante y explicaciones en español.",
+"claves":"PET cloze open cloze Cambridge examen use of english preposiciones",
+"intro":"En la parte 5 eliges entre cuatro palabras; en la 6 escribes tú una sola palabra. Estos textos son originales, con el mismo tipo de tarea.",
+"reglas":[
+{"t":"Lee primero todo","d":"Entiende de qué va el texto antes de rellenar nada."},
+{"t":"Mira los dos lados","d":"La pista suele estar justo antes o justo después: <i>interested ___ music.</i>"},
+{"t":"Parte 5: vocabulario","d":"Las cuatro opciones se parecen. Busca cuál encaja con las palabras vecinas."},
+{"t":"Parte 6: gramática","d":"Suelen faltar palabras pequeñas: <i>the, for, been, which, if.</i>"}],
+"actividades":[
+{"tipo":"opcion","titulo":"Calentamiento: ¿qué palabra va detrás?","instr":"Estas parejas salen mucho en los textos con huecos.","items":[
+{"p":"Are you worried ___ the exam?","o":["about","in","on"],"a":0,"w":"<i>Worried about</i>: preocupado por."},
+{"p":"It depends ___ the weather.","o":["of","on","from"],"a":1,"w":"<i>Depend on</i>, aunque en español sea «depender de»."},
+{"p":"She's very good ___ languages.","o":["in","on","at"],"a":2,"w":"<i>Good at</i>: se te da bien algo."},
+{"p":"The town is famous ___ its beaches.","o":["for","by","of"],"a":0,"w":"<i>Famous for</i>: famoso por."},
+{"p":"I spend a lot of time ___.","o":["to read","reading","read"],"a":1,"w":"<i>Spend time</i> + -ing."}]},
+{"tipo":"texto","titulo":"Parte 5: A library of things","instr":"Elige la palabra correcta para cada hueco.","texto":[
+"Most people have a few objects at home that they hardly [[ever::never/ever/always/yet]] use, such as a tent or a drill. In my town, a group of neighbours decided to [[solve::solve/answer/repair/agree]] this problem by opening a “library of things”. Instead [[of::from/that/of/for]] borrowing books, members can borrow tools, games and sports equipment.",
+"It only [[costs::pays/costs/spends/buys]] ten euros a year to [[join::connect/meet/unite/join]], and you can keep each object for a week. The idea has been a great [[success::win/luck/success/result]], and more than two hundred families already use it."],
+"porque":["<i>Hardly ever</i>: casi nunca. <i>Hardly</i> ya es negativo.","<i>Solve a problem</i>: resolver un problema.","<i>Instead of</i> + -ing: en vez de.","<i>It costs… to</i>: cuesta. <i>Pay</i> y <i>spend</i> necesitan una persona.","<i>Join</i>: hacerse socio.","<i>Be a great success</i>: ser un gran éxito."]},
+{"tipo":"texto","titulo":"Parte 6: My new hobby","instr":"Escribe una sola palabra en cada hueco.","texto":[
+"I started climbing two years [[ago]]. Before that, I wasn't very interested [[in]] sport, but a friend invited me to a climbing centre and I loved it.",
+"Climbing is more difficult [[than]] it looks, and you have [[to]] be patient. At first I was afraid [[of]] falling, but my teacher showed me [[how]] to use the ropes safely. If you are looking for something new, why [[not]] try it?"],
+"porque":["<i>Two years ago</i>: hace dos años.","<i>Interested in</i>.","Comparativo: <i>more difficult than</i>.","<i>Have to</i>: tener que.","<i>Afraid of</i> + -ing.","<i>Show someone how to</i>: enseñar cómo hacer algo.","<i>Why not</i> + infinitivo: ¿por qué no…?"]},
+{"tipo":"opcion","titulo":"¿Has entendido los textos?","instr":"Vuelve a leerlos y elige la respuesta correcta.","items":[
+{"p":"What is the library of things for?","o":["Selling old objects","Borrowing things you rarely need","Learning to repair tools"],"a":1,"w":"Los socios toman prestadas cosas que casi nunca usarían."},
+{"p":"How long can members keep an object?","o":["A week","Ten days","A year"],"a":0,"w":"<i>You can keep each object for a week.</i>"},
+{"p":"Why did the writer of the second text start climbing?","o":["They had always loved sport.","A teacher recommended it.","A friend invited them."],"a":2,"w":"<i>A friend invited me to a climbing centre.</i>"},
+{"p":"How did the writer feel at first?","o":["Bored","Scared","Completely confident"],"a":1,"w":"<i>Afraid of falling</i>: <i>scared</i> es un sinónimo de <i>afraid</i>."}]}
+]}

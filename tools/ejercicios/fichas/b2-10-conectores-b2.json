@@ -1,0 +1,47 @@
+{
+"slug":"conectores-b2","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Conectores: although, despite, however, whereas","gancho":"«Despite of» no existe. Aprende qué estructura pide cada conector.",
+"titulo":"Conectores en inglés B2: ejercicios con soluciones",
+"desc":"Ejercicios de conectores B2 en inglés: although, despite, however, whereas, so that e in order to, con corrección al instante y explicaciones en español.",
+"claves":"linkers connectors linking words in spite of even though contraste finalidad aunque a pesar de writing",
+"intro":"Muchos conectores significan casi lo mismo, pero no llevan lo mismo detrás. Mira si sigue un sustantivo, un -ing o una frase entera.",
+"reglas":[
+{"t":"Although, even though","d":"+ sujeto y verbo.<br><i>Although it was late, we went out.</i>"},
+{"t":"Despite, in spite of","d":"+ sustantivo o -ing.<br><i>Despite the rain. In spite of being tired.</i>"},
+{"t":"However y whereas","d":"<i>However</i> contrasta con la frase anterior y va entre comas. <i>Whereas</i> (mientras que) une dos partes de la misma frase."},
+{"t":"Ojo","d":"Nunca <i>despite of</i>. Y «para que» es <i>so that</i> + sujeto: <i>so that you can see</i>, no <i>for that you see</i>."}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige el conector","instr":"Fíjate en la estructura y en la puntuación.","items":[
+{"p":"___ the rain, we enjoyed the walk.","o":["Although","Despite","However"],"a":1,"w":"Detrás hay solo un sustantivo: <i>despite</i>."},
+{"p":"___ it was very windy, the boat left on time.","o":["Even though","In spite of","Despite"],"a":0,"w":"Detrás hay sujeto y verbo: <i>even though</i>."},
+{"p":"The hotel was cheap. ___, the rooms were spotless.","o":["Although","Despite","However"],"a":2,"w":"Empieza frase nueva y lleva coma detrás: <i>however</i>."},
+{"p":"My brother loves the city, ___ I prefer the countryside.","o":["despite","whereas","in spite of"],"a":1,"w":"Compara a dos personas y le sigue una frase entera: <i>whereas</i>."},
+{"p":"She spoke slowly ___ everyone could understand.","o":["so that","in order to","despite"],"a":0,"w":"Finalidad con otro sujeto y <i>could</i>: <i>so that</i>."},
+{"p":"I used a map so as ___ get lost.","o":["that not","for not","not to"],"a":2,"w":"Finalidad negativa: <i>so as not to</i> + infinitivo."},
+{"p":"In spite ___ tired, he kept running.","o":["being","of being","of be"],"a":1,"w":"<i>In spite of</i> lleva <i>of</i>, y detrás va -ing."},
+{"p":"He got the job ___ he had no experience.","o":["even though","despite","however"],"a":0,"w":"Le sigue una frase con sujeto y verbo."}]},
+{"tipo":"huecos","titulo":"Elige del banco","instr":"Completa cada frase. Cada conector se usa una vez.","banco":["because of","despite","however","in order to","so that","whereas"],"items":[
+{"p":"The flight was delayed [[because of]] the fog.","w":"La niebla es la causa y es un sustantivo: <i>because of</i>."},
+{"p":"They finished the marathon [[despite]] the terrible heat.","w":"El calor lo ponía difícil: contraste + sustantivo."},
+{"p":"I've left the door open [[so that]] the cat can come in.","w":"Finalidad con otro sujeto (<i>the cat</i>): <i>so that</i>."},
+{"p":"The north of the island is green, [[whereas]] the south is almost a desert.","w":"Compara dos zonas en la misma frase: <i>whereas</i>."},
+{"p":"The plan is good. It is, [[however]], very expensive.","w":"Entre comas y en una frase nueva: <i>however</i>."},
+{"p":"She moved to Leeds [[in order to]] be closer to her family.","w":"Finalidad con el mismo sujeto: <i>in order to</i> + infinitivo."}]},
+{"tipo":"huecos","titulo":"Falta una palabra","instr":"Escribe una sola palabra en cada hueco. Si hay un verbo entre paréntesis, ponlo en la forma correcta.","items":[
+{"p":"In [[spite]] of the long queue, we got in quickly.","w":"<i>In spite of</i>: a pesar de. Son siempre tres palabras."},
+{"p":"Even [[though]] Carmen is only nine, she beat all the adults yesterday.","w":"<i>Even though</i> es un <i>although</i> con más fuerza."},
+{"p":"He saved for months so [[that]] he could buy a guitar.","w":"<i>So that</i> + sujeto + <i>could</i>: para poder."},
+{"p":"I set two alarms in [[order]] to wake up on time.","w":"<i>In order to</i> + infinitivo: para."},
+{"p":"Despite [[being]] ill, she finished her presentation. (be)","w":"Detrás de <i>despite</i>, el verbo va en -ing."},
+{"p":"We talked quietly so as [[not]] to wake the baby.","w":"«Para no despertar»: <i>so as not to</i>."}]},
+{"tipo":"huecos","titulo":"Di lo mismo con otro conector","instr":"Completa la segunda frase con una palabra para que signifique lo mismo que la primera.","items":[
+{"orig":"Although he was nervous, he spoke very well.","p":"Despite [[being|feeling]] nervous, he spoke very well.","w":"<i>Although</i> + frase pasa a <i>despite</i> + -ing."},
+{"orig":"Despite the noise, I slept well.","p":"Although it [[was]] noisy, I slept well.","w":"<i>Although</i> necesita un verbo conjugado: <i>it was</i>."},
+{"orig":"I wrote the address down because I didn't want to forget it.","p":"I wrote the address down so that I [[wouldn't|didn't|couldn't|won't|don't]] forget it.","w":"<i>So that</i> en pasado suele llevar <i>would</i> o <i>could</i>; <i>didn't</i> también vale."},
+{"orig":"It was snowing, but they went out.","p":"They went out in spite of the [[snow|snowfall]].","w":"Detrás de <i>the</i> hace falta el sustantivo: <i>snow</i>."},
+{"orig":"We arrived late, but we got good seats.","p":"Even though we [[arrived|were]] late, we got good seats.","w":"<i>Even though</i> lleva sujeto y verbo, como <i>but</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto: Working from home","instr":"Elige la opción correcta para cada hueco.","texto":[
+"Three years ago my company closed its office [[so that::in order to/so that/despite]] everybody could work from home. [[Although::Despite/However/Although]] I was happy at first, I soon missed my colleagues. [[Despite::Despite/Although/However]] the daily video calls, I felt lonely.",
+"My wife, who also works from home, loves it. She concentrates better in silence, [[whereas::despite/in spite of/whereas]] I need a bit of noise around me. In the end I rented a desk in a shared office [[in order to::so that/in order to/whereas]] have some company. It isn't cheap. [[However::However/Although/Whereas]], I have never worked so well."],
+"porque":["Finalidad + sujeto (<i>everybody</i>) + <i>could</i>.","Le sigue una frase con verbo: <i>although</i>.","Le sigue solo un sustantivo: <i>despite</i>.","Compara a dos personas en una misma frase.","Finalidad + infinitivo (<i>have</i>).","Frase nueva seguida de coma: <i>however</i>."]}
+]}

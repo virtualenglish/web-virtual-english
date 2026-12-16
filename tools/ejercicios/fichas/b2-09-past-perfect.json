@@ -1,0 +1,41 @@
+{
+"slug":"past-perfect","nivel":"B2","destreza":"Gramática","examenes":["B2 First","Aptis"],
+"h1":"Past perfect simple y continuous","gancho":"Había hecho o había estado haciendo: el pasado que va antes del pasado.",
+"titulo":"Past perfect simple y continuous: ejercicios B2",
+"desc":"Ejercicios B2 de past perfect simple y past perfect continuous: had done o had been doing, con corrección al instante y explicaciones en español.",
+"claves":"pluscuamperfecto past perfect progressive had been doing narrative tenses tiempos narrativos",
+"intro":"Cuando ya estás contando algo en pasado y necesitas retroceder un poco más, usas el past perfect.",
+"reglas":[
+{"t":"Simple: had + participio","d":"Algo terminado antes de otro momento pasado.<br><i>The train had left when I arrived.</i>"},
+{"t":"Continuous: had been + -ing","d":"Una actividad que duró hasta ese momento.<br><i>I had been waiting for an hour.</i>"},
+{"t":"Cantidad o duración","d":"Cuántos: simple, <i>I'd written three emails.</i> Cuánto tiempo: continuous, <i>I'd been writing all day.</i>"},
+{"t":"Ojo","d":"Con verbos de estado (<i>know, have, be</i>) no uses continuous: <i>We had known each other for years.</i>"}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Todas las frases cuentan algo pasado. Decide qué ocurrió antes.","items":[
+{"p":"When we got to the cinema, the film ___, so we missed the beginning.","o":["had already started","has already started","already starts"],"a":0,"w":"Empezó antes de que llegarais: past perfect."},
+{"p":"Her eyes were red because she ___.","o":["has cried","cries","had been crying"],"a":2,"w":"Los ojos rojos son el efecto de una actividad anterior: continuous."},
+{"p":"We ___ each other for years when we started the business.","o":["had been knowing","had known","have known"],"a":1,"w":"<i>Know</i> es un verbo de estado: solo past perfect simple."},
+{"p":"By midday, she ___ five emails.","o":["had been writing","has written","had written"],"a":2,"w":"Dices cuántos: past perfect simple."},
+{"p":"It was the first time I ___ snow.","o":["had seen","have seen","see"],"a":0,"w":"<i>It was the first time</i> pide past perfect. Con <i>it is</i>, present perfect."},
+{"p":"How long ___ when the lift finally started working again?","o":["have you been waiting","had you been waiting","are you waiting"],"a":1,"w":"Preguntas la duración hasta un momento pasado: <i>had been</i> + -ing."},
+{"p":"I was exhausted last night because I ___ the house all day.","o":["had been cleaning","have been cleaning","am cleaning"],"a":0,"w":"<i>All day</i> marca la duración, y todo es pasado."}]},
+{"tipo":"huecos","titulo":"¿Simple o continuous?","instr":"Pon el verbo entre paréntesis en past perfect simple o continuous. Usa el continuous si importan la duración o la actividad.","items":[
+{"p":"I couldn't get in because I [[had lost|'d lost]] my keys. (lose)","w":"Un hecho puntual y completo: simple."},
+{"p":"The kitchen smelt wonderful because Dad [[had been baking|'d been baking]] since six in the morning. (bake)","w":"<i>Since six</i>: actividad larga con efecto visible, continuous."},
+{"p":"We [[had been driving|'d been driving|had driven|'d driven]] for two hours before we noticed our mistake. (drive)","w":"Con <i>for two hours</i> lo natural es el continuous; el simple también se acepta."},
+{"p":"She [[had never eaten|'d never eaten]] sushi before that night. (never / eat)","w":"Experiencias hasta ese momento: simple, con <i>never</i> en medio."},
+{"p":"By the time the guests arrived, he [[had cooked|'d cooked]] three different dishes. (cook)","w":"Dices cuántos platos: simple."},
+{"p":"They were covered in mud because they [[had been playing|'d been playing|had played|'d played]] football in the rain. (play)","w":"El barro viene de la actividad: continuous. El simple se admite."},
+{"p":"I didn't recognise Hugo because he [[had shaved|'d shaved]] off his beard. (shave)","w":"Importa el resultado, ya no lleva barba: simple."}]},
+{"tipo":"huecos","titulo":"Une las dos ideas","instr":"Completa la segunda frase con un past perfect, simple o continuous. Usa el verbo entre paréntesis.","items":[
+{"orig":"The match finished. Ten minutes later, we arrived.","p":"When we arrived, the match [[had finished|'d finished|had already finished|'d already finished]]. (finish)","w":"Terminó antes de llegar vosotros: past perfect simple."},
+{"orig":"Lara started learning Greek in 2015. She moved to Athens in 2018.","p":"When Lara moved to Athens, she [[had been learning|'d been learning]] Greek for three years. (learn)","w":"Llevaba tres años aprendiendo: continuous."},
+{"orig":"I left my wallet at home. I realised this when I tried to pay.","p":"When I tried to pay, I realised that I [[had left|'d left]] my wallet at home. (leave)","w":"El olvido es anterior a darte cuenta: simple."},
+{"orig":"They ate all the pizza. Then Sam came.","p":"When Sam came, they [[had eaten|'d eaten|had already eaten|'d already eaten]] all the pizza. (eat)","w":"Ya no quedaba nada: acción completa, simple."},
+{"orig":"It began to rain at six. At nine it was still raining.","p":"At nine, it [[had been raining|'d been raining]] for three hours. (rain)","w":"Llevaba tres horas lloviendo: duración, continuous."}]},
+{"tipo":"texto","titulo":"Completa el texto: The wrong suitcase","instr":"Elige la opción correcta para cada hueco. No todos son past perfect.","texto":[
+"Last October I flew to Lisbon for a job interview. I [[had been preparing::have been preparing/had been preparing/am preparing]] for weeks, and I felt confident. When I opened my suitcase at the hotel, though, I found a wetsuit and three pairs of swimming goggles. Someone [[had taken::had taken/has taken/was taking]] my suitcase by mistake, and I [[hadn't noticed::haven't noticed/don't notice/hadn't noticed]].",
+"By the time I got back to the airport, the lost luggage office [[had closed::had closed/has closed/closes]]. Luckily, the hotel receptionist [[had once worked::has once worked/had once worked/once works]] in a theatre and still [[had::had had/has had/had]] a few costumes. The next morning she [[lent::lent/had lent/has lent]] me a grey suit, and I arrived on time.",
+"I got the job. Later, my new boss told me that she [[had never seen::never seen/was never seeing/had never seen]] such an elegant candidate."],
+"porque":["Semanas de preparación antes del viaje: continuous.","El cambio de maletas fue anterior a abrirla: past perfect simple.","Tampoco se dio cuenta antes: <i>hadn't noticed</i>.","<i>By the time</i> + pasado: cerró antes de su llegada.","Su trabajo en el teatro es anterior a la historia.","Los disfraces los tenía en ese momento: past simple.","Es el siguiente paso de la historia, no algo anterior: past simple.","<i>Never</i> hasta ese momento pasado: <i>had never seen</i>."]}
+]}

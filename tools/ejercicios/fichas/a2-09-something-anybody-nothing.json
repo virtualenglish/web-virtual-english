@@ -1,0 +1,46 @@
+{
+"slug":"something-anybody-nothing","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Something, anybody, nowhere…","gancho":"I don't know nobody suena a español. Arréglalo en cinco minutos.",
+"titulo":"Something, anybody, nothing: ejercicios A2 resueltos",
+"desc":"Ejercicios de something, anybody, nothing, nowhere y compañía para A2: cuándo usar some, any y no, con corrección al instante y explicaciones en español.",
+"claves":"indefinidos indefinite pronouns somebody someone anyone anything anywhere nobody no one algo alguien nada nadie",
+"intro":"Combina <i>some-</i>, <i>any-</i> o <i>no-</i> con <i>-thing</i> (cosas), <i>-body</i> (personas) o <i>-where</i> (lugares) y ya tienes toda la familia.",
+"reglas":[
+{"t":"some-","d":"En afirmativas y al ofrecer algo: <i>I saw somebody. Would you like something to eat?</i>"},
+{"t":"any-","d":"En negativas y en la mayoría de las preguntas: <i>I didn't see anybody. Is anybody there?</i>"},
+{"t":"no-","d":"Con el verbo en afirmativo: <i>I saw nobody. There's nothing here.</i>"},
+{"t":"Ojo","d":"No uses dos negaciones: <i>I don't want anything</i>, no <i>I don't want nothing</i>. <i>-one</i> equivale a <i>-body</i>: <i>someone, anyone, no one</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Cosa, persona o lugar?","instr":"Completa con una palabra del recuadro. Cada una se usa dos veces.","banco":["something","somebody","somewhere"],"items":[
+{"p":"I think [[somebody]] is calling you on the phone.","w":"Quien llama es una persona: <i>-body</i>."},
+{"p":"I'd like to eat [[something]] sweet.","w":"Lo que comes es una cosa: <i>-thing</i>."},
+{"p":"I want to live [[somewhere]] warm and sunny.","w":"Hablas de un lugar para vivir: <i>-where</i>."},
+{"p":"There's [[something]] in my shoe. I think it's a small stone.","w":"Una piedra es una cosa: <i>-thing</i>."},
+{"p":"My sister is married to [[somebody]] from Brazil.","w":"Se casó con una persona: <i>-body</i>."},
+{"p":"I left my glasses [[somewhere]] in the house, but I can't remember the room.","w":"No recuerda el sitio: <i>-where</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Comprueba primero si el verbo es afirmativo, negativo o una pregunta.","items":[
+{"p":"It's my first day, so I don't know ___ here.","o":["nobody","anybody","somebody"],"a":1,"w":"El verbo ya es negativo (<i>don't</i>), así que <i>any-</i>."},
+{"p":"The fridge is empty. There's ___ to eat.","o":["nothing","anything","something"],"a":0,"w":"La nevera está vacía y el verbo es afirmativo: <i>nothing</i>."},
+{"p":"Did you go ___ nice last weekend?","o":["nowhere","anything","anywhere"],"a":2,"w":"Es una pregunta sobre un lugar: <i>anywhere</i>."},
+{"p":"Would you like ___ to drink?","o":["nothing","somebody","something"],"a":2,"w":"Cuando ofreces algo, se usa <i>some-</i> también en preguntas."},
+{"p":"___ likes him because he's always rude.","o":["Anybody","Nobody","Nothing"],"a":1,"w":"«No le cae bien a nadie»: <i>nobody</i> con el verbo en afirmativo."},
+{"p":"Everybody ___ happy with the result.","o":["is","are","be"],"a":0,"w":"Con <i>everybody</i> el verbo va en singular, aunque signifique «todos»."},
+{"p":"I'm bored. There isn't ___ to do here.","o":["nothing","anything","nobody"],"a":1,"w":"<i>Isn't</i> ya es negativo, así que no puede ir con <i>nothing</i>."}]},
+{"tipo":"huecos","titulo":"Di lo mismo de otra forma","instr":"Completa la segunda frase con una palabra de la familia para que signifique lo mismo.","items":[
+{"orig":"There's nobody in the kitchen.","p":"There isn't [[anybody|anyone]] in the kitchen.","w":"Con <i>isn't</i>, <i>nobody</i> cambia a <i>anybody</i>."},
+{"orig":"I didn't buy anything.","p":"I bought [[nothing]].","w":"El verbo pasa a afirmativo, así que la negación va en <i>nothing</i>."},
+{"orig":"We have nowhere to sit.","p":"We don't have [[anywhere]] to sit.","w":"Con <i>don't</i>, <i>nowhere</i> cambia a <i>anywhere</i>."},
+{"orig":"She didn't tell anybody.","p":"She told [[nobody|no one|no-one]].","w":"<i>Told</i> es afirmativo: la negación va en <i>nobody</i>."},
+{"orig":"He said nothing.","p":"He didn't say [[anything]].","w":"<i>Didn't</i> ya niega, así que <i>anything</i>."},
+{"orig":"They didn't go anywhere.","p":"They went [[nowhere]].","w":"<i>Went</i> es afirmativo: la negación va en <i>nowhere</i>."}]},
+{"tipo":"texto","titulo":"Completa la historia","instr":"Usa cada palabra del recuadro una sola vez.","banco":["anybody","anything","anywhere","nobody","nothing","nowhere","somebody","something"],"texto":[
+"Last night I was at home and I heard a noise. “There's [[somebody]] in the living room!” I thought. “Is it a thief?” I was so scared that I couldn't say [[anything]]. I went to look, but I was alone: there was [[nobody]] else in the flat.",
+"Then I looked under the sofa and saw [[something]] small, soft and black. It was a kitten! He looked hungry. There was [[nothing]] in the fridge for a cat, so I gave him some water.",
+"In the morning I spoke to my neighbour. “That's my kitten! I looked for him all night, but I couldn't find him [[anywhere]],” she said. “Poor thing! He was outside in the cold and he had [[nowhere]] to go.” I didn't tell [[anybody]] at work about the “thief”, because I felt a bit silly."],
+"porque":["Piensa en un ladrón: una persona, en frase afirmativa.","<i>Couldn't</i> es negativo y hablas de una cosa: <i>anything</i>.","Estaba solo. <i>There was</i> es afirmativo: <i>nobody</i>.","Todavía no sabe qué es: una cosa, en afirmativa.","No había comida para gatos. <i>There was</i> es afirmativo: <i>nothing</i>.","«En ningún sitio», con <i>couldn't</i>: <i>anywhere</i>.","«No tenía adónde ir». <i>Had</i> es afirmativo: <i>nowhere</i>.","Se lo cuentas a personas, y <i>didn't</i> ya niega: <i>anybody</i>."]},
+{"tipo":"parejas","titulo":"Une cada pregunta con su respuesta","instr":"Usa cada letra una vez.","opciones":["Nothing. Everything was too expensive.","Yes, my umbrella.","Nowhere. We stayed at home.","Nobody. I saw it on the news."],"items":[
+{"p":"Where did you go on Saturday? [[C]]","w":"<i>Where</i> pregunta por un lugar: <i>nowhere</i>."},
+{"p":"Who told you about the accident? [[D]]","w":"<i>Who</i> pregunta por una persona: <i>nobody</i>."},
+{"p":"What did you buy? [[A]]","w":"<i>What</i> pregunta por una cosa: <i>nothing</i>."},
+{"p":"Are you looking for something? [[B]]","w":"Es una pregunta de sí o no, y buscas una cosa concreta."}]}
+]}

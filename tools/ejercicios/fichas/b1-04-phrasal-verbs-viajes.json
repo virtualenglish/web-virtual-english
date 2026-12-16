@@ -1,0 +1,45 @@
+{
+"slug":"phrasal-verbs-viajes","nivel":"B1","destreza":"Vocabulario","examenes":["B1 Preliminary","Aptis"],
+"h1":"Phrasal verbs para viajar","gancho":"Set off, get on, run out of… los que necesitas en cualquier viaje.",
+"titulo":"Phrasal verbs de viajes: ejercicios B1 con soluciones",
+"desc":"Practica los phrasal verbs de viajes del nivel B1 (set off, take off, get back, run out of) con ejercicios corregidos al instante y explicados en español.",
+"claves":"viajes travel transporte avion coche vacaciones",
+"intro":"Apréndelos en el orden de un viaje: sales, subes, despegas, llegas y vuelves.",
+"reglas":[
+{"t":"set off · get back","d":"Salir de viaje y volver.<br><i>We set off at six and got back at ten.</i>"},
+{"t":"get on · get off","d":"Subir y bajar de bus, tren o avión.<br><i>Get off at the next stop.</i>"},
+{"t":"take off · check in","d":"Despegar y registrarse.<br><i>Check in before the plane takes off.</i>"},
+{"t":"Ojo","d":"Después de <i>look forward to</i> va -ing: <i>I'm looking forward to seeing you.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"Une cada phrasal verb con su significado","instr":"Elige la letra que corresponde.","opciones":["volver","recoger a alguien","averiarse","quedarse sin algo","salir, empezar un viaje","tener muchas ganas de algo"],"items":[
+{"p":"set off [[E]]","w":"<i>We set off early</i>: salimos temprano."},
+{"p":"break down [[C]]","w":"<i>The car broke down</i>: el coche se averió."},
+{"p":"get back [[A]]","w":"<i>We got back late</i>: volvimos tarde."},
+{"p":"look forward to [[F]]","w":"<i>I'm looking forward to the trip</i>: tengo muchas ganas del viaje."},
+{"p":"run out of [[D]]","w":"<i>We ran out of petrol</i>: nos quedamos sin gasolina."},
+{"p":"pick someone up [[B]]","w":"<i>I'll pick you up at six</i>: te recojo a las seis."}]},
+{"tipo":"huecos","titulo":"Elige la partícula","instr":"Usa cada partícula una sola vez.","banco":["back","down","in","off","on","up"],"items":[
+{"p":"Our plane takes [[off]] at 9.40.","w":"<i>Take off</i>: despegar."},
+{"p":"We got [[on]] the bus and sat near the driver.","w":"<i>Get on</i> con bus, tren y avión. Con coche es <i>get in</i>."},
+{"p":"You need to check [[in]] two hours before your flight.","w":"<i>Check in</i>: facturar o registrarse."},
+{"p":"My dad's going to pick us [[up]] from the station.","w":"<i>Pick up</i>: recoger. El pronombre va en medio: <i>pick us up</i>."},
+{"p":"Our car broke [[down]] on the motorway.","w":"<i>Break down</i>: averiarse."},
+{"p":"We got [[back]] from our holiday yesterday.","w":"<i>Get back from</i>: volver de."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"We ___ early to avoid the traffic.","o":["broke down","set off","ran out of"],"a":1,"w":"<i>Set off</i> es salir de viaje. <i>Break down</i> es averiarse y <i>run out of</i>, quedarse sin algo."},
+{"p":"I'm really looking forward to ___ you.","o":["see","saw","seeing"],"a":2,"w":"Este <i>to</i> es preposición, por eso le sigue -ing."},
+{"p":"Oh no, we've ___ petrol!","o":["run out of","broken down","got off"],"a":0,"w":"<i>Run out of</i> + lo que se acaba."},
+{"p":"This is our stop. Let's ___.","o":["get on","take off","get off"],"a":2,"w":"Es nuestra parada, así que bajamos: <i>get off</i>."},
+{"p":"Can you ___ me up at six outside the gym?","o":["pick","look","check"],"a":0,"w":"<i>Pick someone up</i>: recoger a alguien."},
+{"p":"What time does your flight ___?","o":["break down","take off","get on"],"a":1,"w":"<i>Take off</i>: despegar."}]},
+{"tipo":"texto","titulo":"Completa la historia","instr":"Usa cada expresión una sola vez.","banco":["broke down","checked in","got back","looking forward to","picked up","ran out of","set off"],"texto":[
+"It was the first day of our holiday and we were all [[looking forward to]] a week in the mountains. We [[set off]] at six in the morning, but an hour later the car [[broke down]] near a small village. Luckily, a farmer [[picked up]] the whole family in his van and took us to a garage.",
+"We finally [[checked in]] at the hotel at midnight. The next day we walked for hours in the sun and we [[ran out of]] water. When we [[got back]] home the following Sunday, we needed another holiday!"],
+"porque":["<i>Be looking forward to</i>: tener muchas ganas de.","<i>Set off</i>: salir. No cambia en pasado.","<i>Break down</i>: averiarse. Pasado, <i>broke</i>.","<i>Pick up</i>: recoger.","<i>Check in at a hotel</i>: registrarse.","<i>Run out of water</i>: quedarse sin agua. Pasado, <i>ran</i>.","<i>Get back home</i>: volver a casa."]},
+{"tipo":"huecos","titulo":"Di lo mismo con un phrasal verb","instr":"Completa la segunda frase con una palabra. Te damos la primera letra.","inicial":true,"items":[
+{"orig":"We left at dawn.","p":"We [[set]] off at dawn.","w":"<i>Set off</i>: el pasado es igual, <i>set</i>."},
+{"orig":"There isn't any milk left.","p":"We've [[run]] out of milk.","w":"Participio de <i>run</i>: <i>run</i>."},
+{"orig":"I can't wait to see you.","p":"I'm [[looking]] forward to seeing you.","w":"<i>Look forward to</i> + -ing."},
+{"orig":"The bus stopped working.","p":"The bus [[broke]] down.","w":"<i>Break, broke, broken</i>."},
+{"orig":"They returned late last night.","p":"They [[got]] back late last night.","w":"<i>Get back</i>: volver."}]}
+]}

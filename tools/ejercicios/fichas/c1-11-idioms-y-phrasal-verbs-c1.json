@@ -1,0 +1,49 @@
+{
+"slug":"idioms-y-phrasal-verbs-c1","nivel":"C1","destreza":"Vocabulario","examenes":["C1 Advanced"],
+"h1":"Idioms y phrasal verbs C1","gancho":"Cut corners, get cold feet, do away with: expresiones que sí se usan.",
+"titulo":"Idioms y phrasal verbs C1: ejercicios con soluciones",
+"desc":"Practica idioms y phrasal verbs de nivel C1 (cut corners, rule out, bite the bullet) con ejercicios corregidos al instante y explicados en español.",
+"claves":"modismos expresiones frases hechas verbos con particula idiomatic expressions advanced CAE",
+"intro":"Ni los idioms ni los phrasal verbs se entienden palabra por palabra. Apréndelos en una frase y con su contexto.",
+"reglas":[
+{"t":"Los idioms son fijos","d":"No cambies sus palabras: <i>spill the beans</i>, nunca <i>drop the beans.</i>"},
+{"t":"La partícula manda","d":"<i>Call off</i> es cancelar; <i>call for</i>, requerir."},
+{"t":"Con pronombre, en medio","d":"Si el phrasal verb es separable: <i>turn it down</i>, no <i>turn down it.</i>"},
+{"t":"Ojo","d":"No traduzcas los nuestros. «De Pascuas a Ramos» es <i>once in a blue moon.</i>"}],
+"actividades":[
+{"tipo":"parejas","titulo":"¿Qué significa cada idiom?","instr":"Elige la letra del significado. Cada letra se usa una vez.","opciones":["echarse atrás por miedo","ser la gota que colma el vaso","no tomar partido","hacer algo peor para ahorrar tiempo o dinero","hacer de una vez algo desagradable","volver al punto de partida"],"items":[
+{"p":"cut corners [[D]]","w":"Literalmente, «recortar esquinas»: ahorrar a costa de la calidad."},
+{"p":"get cold feet [[A]]","w":"Es perder el valor justo antes de hacer algo importante."},
+{"p":"sit on the fence [[C]]","w":"Quien se sienta en la valla no elige ningún lado."},
+{"p":"be the last straw [[B]]","w":"Viene de la última paja que rompe el lomo del camello."},
+{"p":"bite the bullet [[E]]","w":"Es aceptar algo duro y hacerlo sin más retraso."},
+{"p":"go back to square one [[F]]","w":"<i>Square one</i> es la primera casilla: empezar de cero."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción tiene sentido en la frase.","items":[
+{"p":"The company has ___ 200 workers because of falling sales.","o":["laid off","set off","called off"],"a":0,"w":"<i>Lay off</i>: despedir por falta de trabajo."},
+{"p":"I can't ___ up with this noise any longer.","o":["stand","put","come"],"a":1,"w":"<i>Put up with</i>: aguantar. <i>Stand</i> iría sin <i>up with</i>."},
+{"p":"Negotiations ___ when neither side would compromise.","o":["broke out","broke in","broke down"],"a":2,"w":"<i>Break down</i>: fracasar, si hablamos de negociaciones."},
+{"p":"He tried to ___ our worries, but we insisted.","o":["live up to","brush aside","run out of"],"a":1,"w":"<i>Brush aside</i>: quitar importancia a algo sin escucharlo."},
+{"p":"Sadly, the film didn't ___ up to my expectations.","o":["make","get","live"],"a":2,"w":"<i>Live up to</i>: estar a la altura de."},
+{"p":"I ___ across some old letters while I was tidying the attic.","o":["came","got","put"],"a":0,"w":"<i>Come across</i>: encontrar por casualidad."},
+{"p":"We'd better ___ on eating out until we've saved some money.","o":["cut off","cut down","cut out"],"a":1,"w":"<i>Cut down on</i>: reducir. Solo este va seguido de <i>on</i>."}]},
+{"tipo":"huecos","titulo":"Completa el idiom","instr":"Elige la palabra que falta. Cada una se usa una vez.","banco":["book","bush","candle","chest","head","ice","plate","weather"],"items":[
+{"p":"I'm feeling a bit under the [[weather]], so I'm staying in.","w":"<i>Under the weather</i>: pachucho."},
+{"p":"Her joke helped to break the [[ice]] at the start of the meeting.","w":"<i>Break the ice</i>: romper el hielo. Aquí coincide con el español."},
+{"p":"Just tell me the truth and stop beating about the [[bush]].","w":"<i>Beat about the bush</i>: andarse con rodeos."},
+{"p":"I had kept the secret for weeks, so it felt good to tell someone and get it off my [[chest]].","w":"<i>Get something off your chest</i>: desahogarse."},
+{"p":"You've hit the nail on the [[head]]: that's exactly the problem.","w":"<i>Hit the nail on the head</i>: dar en el clavo."},
+{"p":"With two jobs and a baby, she has a lot on her [[plate]].","w":"<i>Have a lot on your plate</i>: tener muchas cosas entre manos."},
+{"p":"He works all day and studies all night. He's burning the [[candle]] at both ends.","w":"<i>Burn the candle at both ends</i>: agotarse sin descansar."},
+{"p":"He looks unfriendly, but you can't judge a [[book]] by its cover.","w":"Equivale a «las apariencias engañan»."}]},
+{"tipo":"huecos","titulo":"Dilo con un phrasal verb","instr":"Sustituye el verbo de la primera frase por un phrasal verb con el verbo entre paréntesis, en la forma correcta.","items":[
+{"orig":"We can't exclude the possibility of a strike.","p":"We can't [[rule out]] the possibility of a strike. (rule)","w":"<i>Rule out</i>: descartar."},
+{"orig":"They abolished school uniforms last year.","p":"They [[did away with]] school uniforms last year. (do)","w":"<i>Do away with</i>: suprimir. Va en pasado por <i>last year</i>."},
+{"orig":"She resembles her grandmother: they're both very stubborn.","p":"She [[takes after]] her grandmother: they're both very stubborn. (take)","w":"<i>Take after</i>: parecerse a un familiar."},
+{"orig":"He invented the whole story to impress us.","p":"He [[made up]] the whole story to impress us. (make)","w":"<i>Make up</i>: inventarse algo."},
+{"orig":"Eventually, he confessed to breaking the window.","p":"Eventually, he [[owned up]] to breaking the window. (own)","w":"<i>Own up to</i>: admitir que has hecho algo malo."},
+{"orig":"It took her months to recover from the shock.","p":"It took her months to [[get over]] the shock. (get)","w":"<i>Get over</i>: superar o recuperarse de algo."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"When Ines took over her uncle's café, everyone told her she had bitten off more than she could [[chew::swallow/chew/eat]]. The furniture was falling [[apart::apart/through/out]], and the broken oven was only the [[tip::top/edge/tip]] of the iceberg. Still, she refused to throw in the [[towel::blanket/towel/napkin]].",
+"Over the winter, she [[came::went/brought/came]] up with a simple plan: hot breakfasts for night workers. Word got [[around::around/over/along]], and by spring the place was always full. The gamble had paid [[off::up/off/for]]. These days, she is even thinking of branching [[out::out/over/away]] into catering."],
+"porque":["<i>Bite off more than you can chew</i>: querer abarcar demasiado.","<i>Fall apart</i>: caerse a pedazos.","<i>The tip of the iceberg</i>: la punta del iceberg.","<i>Throw in the towel</i>: tirar la toalla.","<i>Come up with</i>: idear un plan o una solución.","<i>Word gets around</i>: se corre la voz.","<i>Pay off</i>: dar resultado, merecer la pena.","<i>Branch out into</i>: ampliar el negocio a otro campo."]}
+]}

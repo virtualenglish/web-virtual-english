@@ -1,0 +1,48 @@
+{
+"slug":"preposiciones-de-lugar","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Preposiciones de lugar y movimiento","gancho":"In, on, at, opposite, through… Todo lo que en español es «en» y mucho más.",
+"titulo":"Preposiciones de lugar en inglés: ejercicios A2",
+"desc":"Ejercicios de preposiciones de lugar y movimiento para A2: in, on, at, next to, opposite, through, across, con corrección al instante y explicaciones.",
+"claves":"prepositions of place movement in on at between behind opposite next to near into across through",
+"intro":"Nuestro «en» puede ser <i>in</i>, <i>on</i> o <i>at</i>. Y para moverte de un sitio a otro, el inglés afina todavía más.",
+"reglas":[
+{"t":"in, on, at","d":"Dentro: <i>in the box</i>. Sobre una superficie: <i>on the shelf</i>. En un punto: <i>at the door</i>."},
+{"t":"Posición","d":"<i>under</i> (debajo), <i>behind</i> (detrás), <i>between</i> (entre dos), <i>next to</i> (al lado), <i>near</i> (cerca)."},
+{"t":"Movimiento","d":"<i>into</i> (hacia dentro), <i>out of</i> (hacia fuera), <i>across</i> (de un lado a otro), <i>through</i> (por dentro), <i>past</i> (por delante, sin parar)."},
+{"t":"Ojo","d":"«Enfrente de», al otro lado de la calle, es <i>opposite</i>, no <i>in front of</i>. Y <i>near</i> no lleva <i>of</i>: <i>near the sea</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿In, on o at?","instr":"Elige la preposición. Cada una se usa tres veces.","banco":["in","on","at"],"items":[
+{"p":"Your keys are [[on]] the table.","w":"Están sobre una superficie: <i>on</i>."},
+{"p":"There's some orange juice [[in]] the fridge.","w":"Está dentro: <i>in</i>."},
+{"p":"Let's meet [[at]] the bus stop.","w":"La parada es un punto de encuentro: <i>at</i>."},
+{"p":"My cousins live [[in]] Portugal.","w":"Países y ciudades van con <i>in</i>."},
+{"p":"There's a spider [[on]] the ceiling!","w":"El techo también es una superficie, aunque esté arriba: <i>on</i>."},
+{"p":"Is your mum [[at]] work today?","w":"<i>At work</i> es fijo, como <i>at home</i> y <i>at school</i>."},
+{"p":"Our flat is [[on]] the second floor.","w":"Las plantas de un edificio van con <i>on</i>."},
+{"p":"Sorry I didn't answer. I was [[at]] the dentist's.","w":"Con <i>the dentist's</i> o <i>the doctor's</i> se usa <i>at</i>."},
+{"p":"There were five people [[in]] the car.","w":"Dentro de un coche: <i>in</i>. Con <i>bus</i> y <i>train</i> es <i>on</i>."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Imagina la escena: solo una opción encaja.","items":[
+{"p":"The bank is ___ the café and the chemist's: one is on its left and the other is on its right.","o":["between","next","under"],"a":0,"w":"Tiene un edificio a cada lado: <i>between</i>."},
+{"p":"Can I sit ___ to you?","o":["between","next","behind"],"a":1,"w":"«Al lado de» es <i>next to</i>, con <i>to</i>."},
+{"p":"The cat is hiding ___ the bed. I can see its eyes near the floor.","o":["on","under","through"],"a":1,"w":"Se esconde cerca del suelo: está debajo, <i>under</i>."},
+{"p":"We can't see the moon because it's ___ a cloud.","o":["in front of","on","behind"],"a":2,"w":"La nube la tapa, así que la luna está detrás: <i>behind</i>."},
+{"p":"The train went ___ a long, dark tunnel.","o":["through","across","on"],"a":0,"w":"Entra por un lado y sale por el otro: <i>through</i>."},
+{"p":"She lives ___ the station, only five minutes on foot.","o":["near of","next","near"],"a":2,"w":"«Cerca de» es <i>near</i>, sin <i>of</i>."}]},
+{"tipo":"huecos","titulo":"En movimiento","instr":"Completa con una preposición del recuadro. Usa cada una una vez.","banco":["across","into","out of","past","round","up"],"items":[
+{"p":"We swam [[across]] the river to the other side.","w":"De una orilla a la otra: <i>across</i>."},
+{"p":"She took her phone [[out of]] her bag and called me.","w":"El teléfono sale de dentro del bolso: <i>out of</i>."},
+{"p":"He jumped [[into]] the swimming pool and got very wet.","w":"Pasa de fuera a dentro del agua: <i>into</i>."},
+{"p":"The lift is broken, so we have to walk [[up]] the stairs to the fifth floor.","w":"Vais hacia arriba, hasta el quinto piso: <i>up</i>."},
+{"p":"I waved at you when I drove [[past]] your house, but you didn't see me.","w":"Ibas en coche por delante de la casa, sin parar: <i>past</i>."},
+{"p":"The Earth goes [[round]] the Sun.","w":"Gira alrededor: <i>round</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta en cada hueco.","texto":[
+"I love my new bedroom. It's [[at::in/at/under]] the top of the building, so I can see the whole town. There's a small table [[next to::next/next to/near of]] my bed, and my desk is [[between::between/through/into]] the door and the wardrobe. I have lots of photos [[on::in/at/on]] the walls.",
+"The only problem is the noise. There's a bar just [[opposite::in front/opposite/opposite of]] my building, on the other side of the street, and people talk very loudly. When I get [[home::to home/at home/home]] at night, I can't sleep!",
+"In summer I open the window, and sometimes a bird comes in [[through::through/across/between]] it. Last week one sat [[on::through/on/into]] my desk for ten minutes!"],
+"porque":["«En lo alto de» es <i>at the top of</i>.","«Al lado de» son dos palabras: <i>next to</i>.","Está en medio de dos cosas: <i>between</i>.","Las paredes son superficies: <i>on</i>.","Al otro lado de la calle: <i>opposite</i>, sin <i>of</i>.","<i>Get home</i> (llegar a casa) no lleva preposición.","Entra por la abertura de la ventana: <i>through</i>.","Se posa sobre la mesa: <i>on</i>."]},
+{"tipo":"parejas","titulo":"¿Dónde está el perro?","instr":"Une cada frase con la que la explica mejor. Usa cada letra una vez.","opciones":["There's one on its left and one on its right.","It's lying on the floor, and we can only see its tail.","Move it, please! We can't see the film.","It's sleeping on my favourite cushion."],"items":[
+{"p":"The dog is under the sofa. [[B]]","w":"Está debajo, en el suelo, y solo asoma la cola."},
+{"p":"The dog is in front of the TV. [[C]]","w":"Está delante de la pantalla y la tapa."},
+{"p":"The dog is on the sofa. [[D]]","w":"Está encima, sobre un cojín."},
+{"p":"The dog is between two chairs. [[A]]","w":"<i>One</i> se refiere a cada silla: hay una a cada lado."}]}
+]}

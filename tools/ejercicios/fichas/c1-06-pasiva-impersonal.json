@@ -1,0 +1,49 @@
+{
+"slug":"pasiva-impersonal","nivel":"C1","destreza":"Gramática","examenes":["C1 Advanced"],
+"h1":"Pasiva impersonal","gancho":"He is said to be rich. Cómo decir «se dice que» sin sonar a traducción.",
+"titulo":"Pasiva impersonal en inglés: ejercicios C1 con soluciones",
+"desc":"Ejercicios de pasiva impersonal para C1: it is said that, he is said to be, is thought to have. Corrección al instante y explicaciones en español.",
+"claves":"impersonal passive reporting verbs said to believed to thought to have se dice que reported speech",
+"intro":"Es la pasiva de las noticias: sirve para contar lo que se dice, se cree o se espera sin nombrar la fuente.",
+"reglas":[
+{"t":"It is said that…","d":"<i>It</i> + pasiva + <i>that</i> + oración: <i>It is said that he lives abroad.</i>"},
+{"t":"He is said to…","d":"Sujeto + pasiva + <i>to</i> + infinitivo: <i>He is said to live abroad.</i>"},
+{"t":"Antes o en curso","d":"Anterior: <i>She is thought to have left.</i> En curso: <i>She is thought to be travelling.</i>"},
+{"t":"Ojo","d":"«Se dice que» necesita sujeto: <i>It is said that</i>, nunca <i>Is said that</i>. Y no mezcles: <i>He is said that he…</i> es incorrecto."}],
+"actividades":[
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Solo una opción completa bien la frase.","items":[
+{"p":"___ that the bridge will reopen in May.","o":["Is expected","There is expected","It is expected"],"a":2,"w":"Delante de <i>that</i> hace falta el sujeto vacío <i>it</i>."},
+{"p":"She ___ the best cellist of her generation.","o":["is said to be","is said that she is","it is said to be"],"a":0,"w":"Con sujeto personal: <i>is said</i> + <i>to</i> + infinitivo."},
+{"p":"The thieves are thought ___ through a window last night.","o":["to enter","to have entered","that they entered"],"a":1,"w":"Entraron antes de que alguien lo pensara: <i>to have</i> + participio."},
+{"p":"The company is believed ___ 900 people at present.","o":["to employ","to have employed","employing"],"a":0,"w":"<i>At present</i>: situación actual, infinitivo simple."},
+{"p":"It ___ that coffee was first grown in Ethiopia.","o":["believes","is believing","is believed"],"a":2,"w":"«Se cree» es pasiva: <i>it is believed</i>."},
+{"p":"The president is reported ___ in talks with the unions right now.","o":["being","to be","that is"],"a":1,"w":"Detrás de <i>is reported</i> va <i>to</i> + infinitivo."},
+{"p":"In ancient times, the heart ___ to control the emotions.","o":["was thought","is thought","thought"],"a":0,"w":"Era una creencia del pasado: <i>was thought</i>."}]},
+{"tipo":"huecos","titulo":"Elige bien el infinitivo","instr":"Escribe to + el verbo entre paréntesis en la forma adecuada: to do, to be doing o to have done.","items":[
+{"p":"The actor is believed [[to be]] worth millions nowadays. (be)","w":"Estado actual: infinitivo simple."},
+{"p":"Two hikers are reported [[to have gone]] missing last Sunday. (go)","w":"<i>Last Sunday</i> es anterior a la noticia: infinitivo perfecto."},
+{"p":"This species is thought [[to live]] only in caves. (live)","w":"Verdad general: infinitivo simple."},
+{"p":"The suspect is understood [[to be hiding]] in the mountains at this very moment. (hide)","w":"Acción en curso: <i>to be</i> + -ing."},
+{"p":"The painting is said [[to have been]] in a garage for fifty years before anyone noticed it. (be)","w":"Ocurrió antes: <i>to have been</i>."},
+{"p":"The minister is alleged [[to have accepted]] a bribe ten years ago. (accept)","w":"<i>Ten years ago</i> pide el infinitivo perfecto."}]},
+{"tipo":"huecos","titulo":"It, that, there o to","instr":"Elige la palabra que falta. Cada una se usa dos veces.","banco":["it","that","there","to"],"items":[
+{"p":"Today [[it]] is widely accepted that exercise improves sleep.","w":"<i>It is accepted that</i>: sujeto vacío obligatorio."},
+{"p":"The tower is known [[to]] attract lightning.","w":"<i>Be known to</i> + infinitivo."},
+{"p":"Experts disagree, but [[there]] are thought to be around fifty wolves in the area.","w":"Equivale a «se cree que hay»: <i>there are thought to be</i>."},
+{"p":"It has been suggested [[that]] the fire started in the kitchen.","w":"<i>It has been suggested</i> + <i>that</i> + oración."},
+{"p":"The manuscript is understood [[to]] have been sold abroad.","w":"Sujeto personal o cosa + pasiva + <i>to</i>."},
+{"p":"In the Middle Ages, [[there]] were said to be two tunnels under the church.","w":"«Se decía que había»: <i>there were said to be</i>."},
+{"p":"It was reported [[that]] no one had been hurt.","w":"Sigue una oración completa: <i>that</i>."},
+{"p":"In my village, [[it]] is said that the old mill is haunted.","w":"«Se dice que»: <i>it is said that</i>."}]},
+{"tipo":"huecos","titulo":"Di lo mismo en pasiva","instr":"Completa la segunda frase con la pasiva del primer verbo (say, report, expect…) y un infinitivo.","items":[
+{"orig":"People say that he owns three castles.","p":"He [[is said to own|'s said to own]] three castles.","w":"Lo dicen ahora y los tiene ahora: <i>to own</i>."},
+{"orig":"Journalists report that the singer has cancelled her tour.","p":"The singer [[is reported to have cancelled|is reported to have canceled]] her tour.","w":"Ya la ha cancelado: <i>to have cancelled</i>."},
+{"orig":"Everyone expects that prices will rise.","p":"Prices [[are expected to rise]].","w":"<i>Expect to</i> ya mira al futuro: no hace falta <i>will</i>."},
+{"orig":"People believed that the ship was unsinkable.","p":"The ship [[was believed to be]] unsinkable.","w":"La creencia es pasada (<i>was believed</i>) y simultánea (<i>to be</i>)."},
+{"orig":"Police think that the driver fell asleep.","p":"The driver [[is thought to have fallen]] asleep.","w":"Piensan ahora, pero ocurrió antes: infinitivo perfecto."},
+{"orig":"People say that there are ghosts in the attic.","p":"There [[are said to be]] ghosts in the attic.","w":"<i>There</i> concuerda con <i>ghosts</i>: <i>are said to be</i>."}]},
+{"tipo":"texto","titulo":"Completa el texto","instr":"Elige la opción correcta para cada hueco.","texto":[
+"A mysterious portrait has been found in a house in the north of England. It is [[thought::thinking/thinks/thought]] to date from the seventeenth century, although nothing is certain yet. The previous owners are said [[to have bought::to have bought/to buy/that they bought]] it at a village sale in the 1950s. [[It is understood::Is understood/It is understood/They are understood]] that they paid less than a pound.",
+"Several museums are [[known to be::known that are/known to be/knowing to be]] interested, and the painting is expected [[to sell::selling/that it sells/to sell]] for a large sum next spring. There [[are believed::are believed/is believed/it is believed]] to be two similar works in private hands. Their owners, however, are reported [[to have refused::that they refused/to have refused/refusing]] to speak to the press."],
+"porque":["<i>It is thought to</i>: se cree que.","Lo compraron en los años cincuenta: infinitivo perfecto.","Delante de <i>that</i>, siempre <i>it</i> + pasiva.","<i>Be known to</i> + infinitivo: se sabe que.","<i>Be expected to</i> + infinitivo para el futuro.","<i>There</i> concuerda con <i>two similar works</i>: plural.","Pasiva + <i>to</i>: ya se han negado."]}
+]}

@@ -1,0 +1,44 @@
+{
+"slug":"past-continuous","nivel":"A2","destreza":"Gramática","examenes":["A2 Key","Aptis"],
+"h1":"Past continuous con when y while","gancho":"Estaba cenando cuando sonó el teléfono: la acción larga y la corta.",
+"titulo":"Past continuous, when y while: ejercicios A2 resueltos",
+"desc":"Ejercicios de past continuous para A2: was y were + -ing, contraste con past simple, when y while, con corrección al instante y explicaciones en español.",
+"claves":"pasado continuo estaba haciendo was were ing when while past simple interrupted",
+"intro":"El past continuous es nuestro «estaba haciendo». Sirve para contar qué estaba pasando cuando ocurrió otra cosa.",
+"reglas":[
+{"t":"Forma","d":"was, were + -ing:<br><i>I was reading. They weren't listening.</i>"},
+{"t":"Acción en curso","d":"Algo que ya había empezado y no había terminado: <i>At six o'clock I was working.</i>"},
+{"t":"La larga y la corta","d":"La acción corta interrumpe y va en past simple: <i>I was reading when you arrived.</i>"},
+{"t":"Ojo","d":"<i>While</i> suele ir con la acción larga. Y los verbos de estado no llevan -ing: <i>I wanted</i>, no <i>I was wanting</i>."}],
+"actividades":[
+{"tipo":"huecos","titulo":"¿Was o were?","instr":"Elige was o were según el sujeto.","banco":["was","were"],"items":[
+{"p":"At eight o'clock I [[was]] having a shower.","w":"Con <i>I</i> va <i>was</i>."},
+{"p":"My parents [[were]] watching TV when I got home.","w":"<i>My parents</i> es plural: <i>were</i>."},
+{"p":"What [[were]] you doing at ten last night?","w":"<i>You</i> siempre lleva <i>were</i>, también en singular."},
+{"p":"It [[was]] raining, so we took a taxi.","w":"Con <i>it</i> va <i>was</i>."},
+{"p":"Lucy and her brother [[were]] waiting at the bus stop.","w":"Son dos personas: <i>were</i>."},
+{"p":"Everybody [[was]] dancing when we arrived.","w":"<i>Everybody</i> es singular en inglés, aunque signifique «todos»."}]},
+{"tipo":"opcion","titulo":"Elige la opción correcta","instr":"Piensa si la acción estaba en curso o si ocurrió en un momento.","items":[
+{"p":"I was cooking when the lights ___ out.","o":["went","were going","go"],"a":0,"w":"Se fue la luz en un instante: past simple."},
+{"p":"While we ___ along the beach, we found a gold ring.","o":["walk","were walking","was walking"],"a":1,"w":"El paseo estaba en curso. Con <i>we</i>, <i>were</i>."},
+{"p":"Sorry, ___ when I called?","o":["did you sleep","are you sleeping","were you sleeping"],"a":2,"w":"Preguntas qué estaba haciendo en ese momento del pasado."},
+{"p":"Ben fell off his bike because he ___ at the road.","o":["isn't looking","wasn't looking","weren't looking"],"a":1,"w":"La caída es pasada (<i>fell</i>) y con <i>he</i> va <i>wasn't</i>."},
+{"p":"When the phone ___, I answered it immediately.","o":["rang","was ringing","rings"],"a":0,"w":"Son dos acciones cortas, una detrás de otra: past simple en las dos."},
+{"p":"I ___ the answer, so I put up my hand.","o":["was knowing","know","knew"],"a":2,"w":"<i>Know</i> es un verbo de estado: past simple, no -ing."}]},
+{"tipo":"huecos","titulo":"La acción larga y la corta","instr":"Pon la acción larga en past continuous y la corta en past simple. Ojo: la larga no siempre va primero.","items":[
+{"p":"I [[was doing]] my homework when Pablo [[sent]] me a message. (do / send)","w":"Los deberes estaban en curso; el mensaje llega en un momento."},
+{"p":"While Nina [[was having]] a shower, somebody [[knocked]] on the door. (have / knock)","w":"<i>While</i> introduce la acción larga; llamar a la puerta es la corta."},
+{"p":"They [[were driving]] home when they [[saw]] a fox. (drive / see)","w":"El viaje estaba en curso cuando apareció el zorro."},
+{"p":"The children [[were playing]] outside when it [[started]] to snow. (play / start)","w":"Jugaban desde antes; la nieve empieza en un momento."},
+{"p":"My mum [[broke]] her arm while she [[was skiing]]. (break / ski)","w":"Aquí la acción corta va primero. <i>Skiing</i> se escribe con dos <i>i</i>."}]},
+{"tipo":"texto","titulo":"Completa la historia","instr":"Usa past continuous para lo que estaba en curso y past simple para lo demás.","texto":[
+"At nine o'clock last night I [[was walking]] (walk) home from work. The street was empty because everybody [[was watching]] (watch) the football final at home. I [[wanted]] (want) to get home quickly because I was hungry.",
+"Suddenly, I [[heard]] (hear) a noise behind me. I stopped and [[turned]] (turn) round. A small white cat [[was sitting]] (sit) on the pavement and looking at me. “Go home!” I said, and I walked on.",
+"But while I [[was opening]] (open) my front door, the cat [[ran]] (run) into the house. Now she lives with me!"],
+"porque":["A las nueve el paseo estaba en curso.","Estaban en mitad del partido. <i>Everybody</i> lleva <i>was</i>.","<i>Want</i> es un verbo de estado: past simple.","<i>Suddenly</i> anuncia una acción corta. <i>Hear</i> es irregular: <i>heard</i>.","Otra acción corta, después de <i>stopped</i>.","El gato ya estaba allí. <i>Was</i> sirve para <i>sitting</i> y <i>looking</i>.","<i>While</i> introduce la acción que estaba en curso.","Acción rápida que interrumpe. <i>Run</i> es irregular: <i>ran</i>."]},
+{"tipo":"parejas","titulo":"Une las dos mitades","instr":"Elige el final más lógico. Usa cada letra una vez.","opciones":["he fell asleep.","I cut my finger with the knife.","I saw a big red fish.","a waiter dropped three plates."],"items":[
+{"p":"While I was making a salad, [[B]]","w":"El corte interrumpe la acción larga: <i>was making</i>, <i>cut</i>."},
+{"p":"We were having dinner in a restaurant when [[D]]","w":"Detrás de <i>when</i> va la acción corta: <i>dropped</i>."},
+{"p":"While I was swimming in the sea, [[C]]","w":"Nadar es la acción larga; ver el pez, la corta."},
+{"p":"Dad was reading in bed when [[A]]","w":"<i>Dad</i> es <i>he</i>. Dormirse interrumpe la lectura."}]}
+]}
