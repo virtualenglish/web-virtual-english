@@ -49,7 +49,7 @@ function getState(cid){
 var SK={u:{n:'Use of English',c:'#1b263b',i:1},g:{n:'Grammar & Vocabulary',c:'#1b263b',i:1},r:{n:'Reading',c:'#3a6ea5',i:2},l:{n:'Listening',c:'#7a5cb0',i:3},w:{n:'Writing con Donky',c:'#e8833a',i:4},s:{n:'Speaking con Donky',c:'#e8833a',i:5}};
 function secKind(t){t=(t||'').toUpperCase();
   if(/^USE OF ENGLISH TEST/.test(t))return 'u';if(/^VOCABULARY TEST/.test(t))return 'v';if(/^GRAMMAR TEST/.test(t))return 'gr';if(/^READING TEST/.test(t))return 'r';
-  if(/^LISTENING/.test(t))return 'l';if(/^WRITING/.test(t))return 'w';if(/^SPEAKING/.test(t))return 's';if(/^SIMULACRO/.test(t))return 'sim';if(/INFORMACI/.test(t))return 'i';return 'o';}
+  if(/^LISTENING/.test(t))return 'l';if(/^WRITING/.test(t))return 'w';if(/^SPEAKING/.test(t))return 's';if(/^SIMULACRO/.test(t))return 'sim';if(/^EX[AÁ]MENES ORALES/.test(t))return 'oral';if(/INFORMACI/.test(t))return 'i';return 'o';}
 
 function model(cid,st){
   var cms={};st.cm.forEach(function(c){cms[c.id]=c;});
@@ -126,6 +126,7 @@ table.vx-mx{border-collapse:separate;border-spacing:5px;width:100%;margin:0}\
 .vx-mx td.d{background:var(--s1);color:#fff}.vx-mx td.h{background:#9fcfa8;color:var(--navy)}.vx-mx td.n{background:var(--navy);color:#fff;box-shadow:0 0 0 3px var(--mint)}.vx-mx td.l{background:repeating-linear-gradient(45deg,#f1f3f5 0 4px,#e3e7eb 4px 8px)}\
 .vx-leg{display:flex;flex-wrap:wrap;gap:12px;margin:10px 2px 0;font-size:14px;color:var(--mut)}\
 .vx-leg b{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px}\
+.vx-orals{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.vx-oral{display:flex;flex-direction:column;align-items:center;gap:6px;background:#1b263b;color:#fff!important;border-radius:14px;padding:14px 10px;text-decoration:none!important;text-align:center}.vx-oral img{width:54px;height:54px;border-radius:50%;background:#b4d4b9;object-fit:cover}.vx-oral b{font-size:15px}.vx-oral small{opacity:.8}.vx-oral span{background:#b4d4b9;color:#1b263b;border-radius:8px;padding:4px 10px;font-weight:700;font-size:13px}.vx-oral span.ok{background:#2f8a5f;color:#fff}.vx-oral:hover{filter:brightness(1.15)}\
 .vx-sims{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}\
 .vx-sim{background:linear-gradient(140deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:16px}\
 .vx-sim h5{margin:0 0 2px;font-size:20px;color:#fff;font-weight:800}.vx-sim small{color:#b9c6d6}\
@@ -253,6 +254,15 @@ function renderMap(cid,md){
         return '<a href="'+esc(url)+'"><span>'+esc(t)+'</span><span class="'+(ok?'ok':'')+'">'+(ok?'✓':(p.i.l?'🔒':'▶'))+'</span></a>';}).join('')+'</div></div>';
     });
     if(cert)h+='<a class="vx-cert" href="'+esc(cert.l||!cert.c.url?secUrl(cid,simSec.s.number):cert.c.url)+'"><i>🎓</i><b>Certificado Virtual English</b><small>'+(cert.l||!cert.c.url?'Se desbloquea al completar el Simulacro 1':'¡Ya puedes descargarlo!')+'</small></a>';
+    h+='</div></details>';
+  }
+  /* examenes orales con Donky */
+  var oralSec=md.secs.filter(function(s){return s.kind==='oral';})[0];
+  if(oralSec&&oralSec.items.length){
+    var spkDone={};if(simSec)simSec.items.forEach(function(i){var m=(i.c.name||'').match(/SIMULACRO\s+(\d+)\s*·\s*\d+\s+SPEAKING/i);if(m&&i.d)spkDone[+m[1]]=1;});
+    h+='<details class="vx-fold" open><summary><div class="vx-hd"><h4>🎙️ Exámenes orales con Donky</h4><span>El speaking completo, de principio a fin, con Donky de examinador</span></div></summary><div class="vx-orals">';
+    oralSec.items.forEach(function(i,ix){var m=(i.c.name||'').match(/(\d+)/),n=m?+m[1]:ix+1,ok=spkDone[n];var url=i.c.url||secUrl(cid,oralSec.s.number);
+      h+='<a class="vx-oral" href="'+esc(url)+'"><img src="'+BASE+'img/donky.png" alt=""><b>Examen oral '+n+'</b><small>Con los tiempos oficiales</small><span class="'+(ok?'ok':'')+'">'+(i.l?'🔒':(ok?'✓ Hecho':'▶ Empezar'))+'</span></a>';});
     h+='</div></details>';
   }
   var box=document.createElement('div');box.className='vx';box.id='vx-root';box.innerHTML=h;
