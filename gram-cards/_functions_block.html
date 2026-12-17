@@ -8,7 +8,7 @@ var CSS='.vf-wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(260
 +'.vf-box h4{margin:0 0 9px;font-family:"League Spartan",sans-serif;font-size:17px;line-height:1.2;color:#1b263b;display:flex;gap:8px;align-items:center}'
 +'.vf-box h4 .n{flex:none;background:#1b263b;color:#b4d4b9;width:24px;height:24px;line-height:25px;text-align:center;border-radius:50%;font-size:12px}'
 +'.vf-ph{display:flex;flex-direction:column;gap:6px}'
-+'.vf-c{background:#f3f6f4;border-radius:10px;padding:6px 10px;font-size:15px;line-height:1.35;color:#1b263b;font-weight:600}'
++'.vf-c{background:#f3f6f4;border-radius:10px;padding:6px 10px;font-size:15px;line-height:1.35;color:#1b263b;font-weight:600}.vf-c em{font-style:normal}'
 +'.vf-c small{display:block;font-weight:400;color:#5b6b7f;font-size:13px}'
 +'.vf-key{grid-column:1/-1;background:#eaf3ec;border:0;border-radius:14px;padding:12px 16px;font-size:15px;color:#1f2a3c}'
 +'.vf-key b{color:#1b263b}'
@@ -23,24 +23,37 @@ function chip(html){
   if(m&&!/<\/?em/.test(m[3])&&/[áéíóúñ]|\b(en|de|se|que|para|no|es|al|un|una|el|la)\b/i.test(m[3]))return '<div class="vf-c">'+m[1]+'<small>'+m[3]+'</small></div>';
   return '<div class="vf-c">'+html+'</div>';
 }
+function body(rest){
+  var note='';
+  var m=rest.match(/^(.*<\/em>)\s*(\([^<]*\))\s*$/);if(m){rest=m[1];note=m[2].replace(/^\(|\)$/g,'');}
+  var parts;
+  if(/<em>/.test(rest)&&rest.replace(/<em>[\s\S]*?<\/em>/g,'').replace(/[\s·\/,]/g,'')===''){
+    parts=[];rest.replace(/<em>([\s\S]*?)<\/em>/g,function(_,x){
+      var sub=/\s–\s/.test(x)?x.split(/\s+\/\s+(?=[^–]*–)/):x.split(/\s+\/\s+/);
+      if(/\s–\s/.test(x))sub=[x];
+      if(sub.length>1&&!/\s–\s/.test(x)){sub.forEach(function(y){parts.push(y)})}else parts.push(x);});
+  } else parts=split(rest);
+  return '<div class="vf-ph">'+parts.map(chip).join('')+(note?'<div class="vf-c" style="background:#fff7e6;font-weight:400;font-size:13.5px">💡 '+note+'</div>':'')+'</div>';
+}
 function tx(doc){
   if(doc.querySelector('.vf-wrap'))return true;
-  var at=[].find.call(doc.querySelectorAll('.h5p-advanced-text'),function(a){return a.querySelector('ul>li>strong')});
+  var at=[].find.call(doc.querySelectorAll('.h5p-advanced-text'),function(a){return a.querySelector('ul>li')&&/frases|phrases|useful/i.test(a.textContent.slice(0,200))})||[].find.call(doc.querySelectorAll('.h5p-advanced-text'),function(a){return a.querySelector('ul>li')});
   if(!at)return false;
   var st=doc.createElement('style');st.textContent=CSS;doc.head.appendChild(st);
   var p=at.querySelector('p');if(p&&p.querySelector('strong')&&p.parentNode==at)p.className='vf-intro';
   [].forEach.call(at.querySelectorAll('ul'),function(ul){
     var out=[],n=0;
     [].forEach.call(ul.children,function(li){
-      var s=li.querySelector('strong');var h=li.innerHTML;
-      if(!s||h.indexOf('<strong>')!==0){out.push('<li class="vf-box vf-key">'+h+'</li>');return}
-      var label=s.innerHTML.replace(/:\s*$/,'');var rest=h.slice(h.indexOf('</strong>')+9).trim();
-      if(/^(Ojo|Nota|Recuerda|Importante)/i.test(label)){out.push('<li class="vf-box vf-key">💡 <b>'+label+':</b> '+rest+'</li>');return}
-      n++;out.push('<li class="vf-box"><h4><span class="n">'+n+'</span>'+label+'</h4><div class="vf-ph">'+split(rest).map(chip).join('')+'</div></li>');
+      var h=li.innerHTML.trim(),label=null,rest='';
+      var s=h.match(/^<strong>([\s\S]*?)<\/strong>\s*([\s\S]*)$/);
+      if(s){label=s[1].replace(/:\s*$/,'');rest=s[2].replace(/^:\s*/,'');}
+      else{var m=h.match(/^([^<:]{2,50}):\s*([\s\S]+)$/);if(m){label=m[1];rest=m[2];}}
+      if(!label){out.push('<li class="vf-box vf-key">'+h+'</li>');return}
+      if(/^(Ojo|Nota|Recuerda|Importante|Atención)/i.test(label)){out.push('<li class="vf-box vf-key">💡 <b>'+label+':</b> '+rest+'</li>');return}
+      n++;out.push('<li class="vf-box"><h4><span class="n">'+n+'</span>'+label+'</h4>'+body(rest)+'</li>');
     });
     ul.className='vf-wrap';ul.innerHTML=out.join('');
   });
-  try{var fr=window.frameElement;}catch(e){}
   return true;
 }
 var tries=0;(function look(){
