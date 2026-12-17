@@ -1,0 +1,22 @@
+<!-- VE LOGIN2JS START -->
+<script>
+(function(){
+ if(!document.body.classList.contains('pagelayout-login'))return;
+ var c=document.querySelector('.login-container'), f=document.getElementById('login');
+ if(!c||!f||document.querySelector('.velg-side'))return;
+ var s=document.createElement('div'); s.className='velg-side';
+ s.innerHTML='<img class="velg-logo" src="https://virtual-english.com/assets/img/logo-wordmark.png" alt="Virtual English">'+
+  '<img class="velg-dk" src="https://virtual-english.com/assets/img/donky-real-home.jpg" alt="Donky">'+
+  '<div class="velg-txt"><h2>Welcome back!</h2><p>Donky y tus cursos te esperan. Sigue justo donde lo dejaste.</p></div>'+
+  '<a href="https://virtual-english.com/cursos-online/" target="_blank" rel="noopener">¿Aún no eres alumno? Ver cursos →</a>';
+ c.insertBefore(s,c.firstChild);
+ var t=document.createElement('div'); t.innerHTML='<div class="velg-title">Entra en tu aula</div><div class="velg-subt">Escribe tu usuario y tu contraseña.</div>';
+ var lf=document.querySelector('.loginform'); var anchor=lf.querySelector('.alert')||f;
+ lf.insertBefore(t,anchor);
+ var hs=document.querySelectorAll('.loginform .login-heading');
+ hs.forEach(function(h){ if(/Registrarse/i.test(h.textContent))h.textContent='¿Aún no tienes cuenta?'; if(/invitad/i.test(h.textContent))h.textContent='¿Solo quieres echar un vistazo?'; });
+ var u=document.getElementById('username'); if(u)u.placeholder='Usuario';
+ document.body.classList.add('velg-on');
+})();
+</script>
+<!-- VE LOGIN2JS END -->
