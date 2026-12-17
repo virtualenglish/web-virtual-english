@@ -1,0 +1,67 @@
+<!-- VE MYPAGES START -->
+<style>
+/* Mis cursos */
+body.pagelayout-mycourses .block_myoverview>.card-body>.card-title{display:none}
+body.pagelayout-mycourses .block_myoverview hr.mt-0{display:none}
+body.pagelayout-mycourses .dashboard-card .categoryname,body.pagelayout-mycourses .dashboard-card [class*=categoryname]{display:none!important}
+body.pagelayout-mycourses .dashboard-card .coursename .multiline{white-space:normal;font-family:"League Spartan",sans-serif;font-size:1.08rem;line-height:1.25;letter-spacing:.01em}
+body.pagelayout-mycourses .dashboard-card .course-info-container{padding-bottom:.4rem}
+.ve-mc-prog{display:flex;align-items:center;gap:.6rem;width:100%}
+.ve-mc-bar{flex:1;height:8px;border-radius:999px;background:#e8efe9;overflow:hidden}
+.ve-mc-bar i{display:block;height:100%;background:#b4d4b9;border-radius:999px}
+.ve-mc-pct{font-weight:700;color:#1b263b;font-size:.9rem;min-width:2.6rem;text-align:right}
+.ve-mc-start{display:inline-block;background:#1b263b;color:#fff;border-radius:999px;padding:.2rem .8rem;font-size:.85rem;font-weight:600}
+/* Área personal */
+.ve-home{font-family:"League Spartan",sans-serif;color:#1b263b;margin:0 0 1.2rem}
+.ve-home-hero{background:#1b263b;border-radius:20px;padding:1.8rem 2rem;display:flex;gap:1.6rem;align-items:center;color:#fff;flex-wrap:wrap}
+.ve-home-dk{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:4px solid #b4d4b9;flex:0 0 auto}
+.ve-home-hi{flex:1 1 260px;min-width:0}
+.ve-home-hi h2{font-family:inherit;color:#fff;font-size:1.9rem;font-weight:700;margin:0 0 .3rem}
+.ve-home-hi p{color:#d9e2ec;margin:0;font-size:1.05rem}
+.ve-home-fire{display:inline-block;margin-top:.6rem;background:rgba(255,178,26,.15);color:#ffcf6b;border-radius:999px;padding:.2rem .8rem;font-weight:600;font-size:.95rem}
+.ve-home-cont{flex:1 1 320px;display:flex;gap:1rem;align-items:center;background:#fff;border-radius:16px;padding:.8rem;text-decoration:none!important;color:#1b263b!important;min-width:0}
+.ve-home-cont img{width:120px;height:66px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.ve-home-cont div{flex:1;min-width:0}
+.ve-home-cont small{display:block;color:#5a6a7a;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.ve-home-cont b{display:block;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:.1rem 0 .4rem}
+.ve-home-cont .ve-mc-bar{height:7px}
+.ve-home-go{background:#b4d4b9;color:#1b263b;border-radius:999px;padding:.55rem 1.1rem;font-weight:700;white-space:nowrap;flex:0 0 auto}
+.ve-home-cont:hover .ve-home-go{background:#c9e2cd}
+.ve-home-quick{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1rem}
+.ve-home-quick a,.ve-home-quick button{background:#fff;border:1px solid #dde9df;border-radius:14px;padding:.9rem 1rem;text-align:left;font-family:inherit;font-weight:700;font-size:1rem;color:#1b263b!important;text-decoration:none!important;display:flex;align-items:center;gap:.6rem;cursor:pointer}
+.ve-home-quick a:hover,.ve-home-quick button:hover{border-color:#b4d4b9;background:#f4f8f5}
+.ve-home-quick span{font-size:1.4rem}
+body.pagelayout-mydashboard .block_calendar_month{display:none!important}
+@media (max-width:760px){.ve-home-quick{grid-template-columns:1fr 1fr}.ve-home-hero{padding:1.3rem}.ve-home-hi h2{font-size:1.5rem}.ve-home-cont img{width:80px;height:50px}}
+</style>
+<script>
+(function(){
+ var W=M.cfg.wwwroot;
+ function ajax(m,a){return fetch(W+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey,{method:'POST',body:JSON.stringify([{index:0,methodname:m,args:a}])}).then(function(r){return r.json()}).then(function(j){if(j[0].error)throw j[0];return j[0].data})}
+ function bar(p){return '<span class="ve-mc-bar"><i style="width:'+Math.max(0,Math.min(100,p))+'%"></i></span>'}
+ function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+ var b=document.body;
+ if(b.classList.contains('pagelayout-mycourses')){
+  var fix=function(){document.querySelectorAll('.dashboard-card .progress-text:not(.ve-done)').forEach(function(t){
+   t.classList.add('ve-done');var m=t.textContent.match(/(\d+)\s*%/);if(!m)return;var p=+m[1];
+   var s=document.createElement('div');s.className='ve-mc-prog';
+   s.innerHTML=p>0?bar(p)+'<span class="ve-mc-pct">'+p+' %</span>':'<span class="ve-mc-start">Empieza ya ▸</span>';
+   t.style.display='none';t.parentNode.insertBefore(s,t);});};
+  fix();new MutationObserver(fix).observe(b,{childList:true,subtree:true});
+ }
+ if(b.classList.contains('pagelayout-mydashboard')&&!document.querySelector('.ve-home')){
+  var reg=document.getElementById('block-region-content');if(!reg)return;
+  var uid=(document.querySelector('[data-userid]')||{}).dataset; uid=uid&&uid.userid;
+  var box=document.createElement('div');box.className='ve-home';
+  box.innerHTML='<div class="ve-home-hero"><img class="ve-home-dk" src="https://virtual-english.com/assets/img/donky-real-home.jpg" alt="Donky"><div class="ve-home-hi"><h2>¡Hola! 👋</h2><p>¿Seguimos con tu inglés?</p></div><a class="ve-home-cont" href="'+W+'/my/courses.php"><div><small>Tus cursos</small><b>Ver todos mis cursos</b></div><span class="ve-home-go">Entrar ▸</span></a></div>'+
+   '<div class="ve-home-quick"><a href="'+W+'/my/courses.php"><span>📚</span>Mis cursos</a><button type="button" class="ve-home-dkbtn"><span>🫏</span>Pregunta a Donky</button><a href="https://virtual-english.com/regala-ingles/" target="_blank" rel="noopener"><span>🎁</span>Regala un curso</a><a href="https://wa.me/34650356286" target="_blank" rel="noopener"><span>💬</span>WhatsApp</a></div>';
+  reg.parentNode.insertBefore(box,reg);
+  box.querySelector('.ve-home-dkbtn').onclick=function(){var f=document.getElementById('ve-dk-fab');if(f)f.click();};
+  if(uid)ajax('core_user_get_users_by_field',{field:'id',values:[uid]}).then(function(u){if(u[0])box.querySelector('h2').textContent='¡Hola, '+u[0].firstname+'! 👋'}).catch(function(){});
+  ajax('core_course_get_recent_courses',{limit:1}).then(function(c){c=c&&c[0];if(!c)return;var a=box.querySelector('.ve-home-cont');a.href=c.viewurl;
+   a.innerHTML=(c.courseimage?'<img src="'+c.courseimage+'" alt="">':'')+'<div><small>Continúa donde lo dejaste</small><b>'+esc(c.fullname)+'</b>'+(c.hasprogress?bar(c.progress||0):'')+'</div><span class="ve-home-go">Continuar ▸</span>';}).catch(function(){});
+  var n=0,iv=setInterval(function(){var p=document.getElementById('ve-ra-pill');n++;if(p&&/(\d+)/.test(p.title||'')){var d=+RegExp.$1;if(d>0){var e=document.createElement('span');e.className='ve-home-fire';e.textContent='🔥 '+d+(d==1?' día':' días')+' seguidos';box.querySelector('.ve-home-hi').appendChild(e);}clearInterval(iv);}if(n>20)clearInterval(iv);},300);
+ }
+})();
+</script>
+<!-- VE MYPAGES END -->
