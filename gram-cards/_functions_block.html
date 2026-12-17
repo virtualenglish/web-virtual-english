@@ -19,6 +19,7 @@ function split(s){
   return parts.map(function(p){return p.trim()}).filter(Boolean);
 }
 function chip(html){
+  html=html.replace(/\s+–\s+/g,'<br><span style="color:#2e7d4f">↳</span> ');
   var m=html.match(/^(.*?)(\s*\(([^()]*)\))\s*$/);
   if(m&&!/<\/?em/.test(m[3])&&/[áéíóúñ]|\b(en|de|se|que|para|no|es|al|un|una|el|la)\b/i.test(m[3]))return '<div class="vf-c">'+m[1]+'<small>'+m[3]+'</small></div>';
   return '<div class="vf-c">'+html+'</div>';
