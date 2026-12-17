@@ -185,7 +185,14 @@ setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;cons
 (function(){document.querySelectorAll('.dkvoice').forEach(function(w){var a=new Audio(w.dataset.src);a.preload='none';var b=w.querySelector('.dkvp'),f=w.querySelector('.dkvb i'),t=w.querySelector('.dkvt'),P='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',S='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
 var fm=function(s){s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)};
 b.onclick=function(){a.paused?a.play():a.pause()};
-a.onplay=function(){w.classList.add('on');b.innerHTML=S;b.setAttribute('aria-label','Pausar')};
+a.onplay=function(){w.classList.add('on');b.innerHTML=S;b.setAttribute('aria-label','Pausar');w.dispatchEvent(new CustomEvent('dkplay',{detail:a}))};
 a.onpause=function(){w.classList.remove('on');b.innerHTML=P;b.setAttribute('aria-label','Escuchar a Donky en inglés')};
 a.ontimeupdate=function(){if(a.duration){f.style.width=(a.currentTime/a.duration*100)+'%';t.textContent=fm(a.duration-a.currentTime)}};
-a.onended=function(){a.currentTime=0;f.style.width='0';t.textContent=fm(a.duration)};});})();
+a.onended=function(){a.currentTime=0;f.style.width='0';t.textContent=fm(a.duration);w.dispatchEvent(new CustomEvent('dkend'))};});})();
+/* subtítulos del mensaje de Donky */
+(function(){document.querySelectorAll('.dkvoice[data-cues]').forEach(function(w){var C=JSON.parse(w.dataset.cues),sub=w.nextElementSibling;if(!sub||!sub.classList.contains('dksub'))return;
+var en=sub.querySelector('b'),es=sub.querySelector('span'),cur=-1,au=null;
+var show=function(t){var k=-1;for(var i=0;i<C.length;i++)if(t>=C[i][0])k=i;if(k!==cur&&k>=0){cur=k;en.textContent=C[k][1];es.textContent=C[k][2];sub.classList.remove('chg');void sub.offsetWidth;sub.classList.add('chg');}};
+var tick=function(){if(au&&!au.paused){show(au.currentTime);requestAnimationFrame(tick)}};
+w.addEventListener('dkplay',function(e){au=e.detail;sub.hidden=false;tick()});
+w.addEventListener('dkend',function(){cur=-1;setTimeout(function(){if(au&&au.paused&&au.currentTime===0)sub.hidden=true},2500)});});})();
