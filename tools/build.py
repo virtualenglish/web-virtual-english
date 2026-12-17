@@ -134,8 +134,10 @@ FEATURED = ['Luis Lopez', 'Nuria', 'luisa', 'Francisco', 'Ainara Ramos', 'Luis']
 NREV = len(REVIEWS)
 
 # ---------------------------------------------------------------- plantilla
-NAV = [('', 'Inicio'), ('cursos-online/', 'Cursos online'), ('clases/', 'Clases'), ('examenes/', 'Exámenes'),
-       ('apoyo-escolar/', 'Apoyo escolar'), ('trucos/', 'Trucos'), ('ejercicios/', 'Ejercicios'), ('opiniones/', 'Opiniones'), ('contacto/', 'Contacto')]
+NAV = [('cursos-online/', 'Cursos online'), ('clases/', 'Clases'), ('examenes/', 'Exámenes'),
+       ('apoyo-escolar/', 'Apoyo escolar'), ('gratis', 'Gratis'), ('opiniones/', 'Opiniones'), ('contacto/', 'Contacto')]
+# Submenú «Gratis»
+FREE = [('test-de-nivel/', 'Test de nivel + 7 días gratis'), ('trucos/', 'Trucos de inglés'), ('ejercicios/', 'Ejercicios de inglés')]
 
 WA_SVG = '<svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>'
 
@@ -149,13 +151,31 @@ ORG = {
 
 PAGES = []
 
+# Código promocional visible en precios (17/12/2026). Pon PROMO = None para quitarlo de toda la web.
+PROMO = ('PROPOSITO2027', 20)
+
+def promo_price(n, big=False):
+    """Precio con el código: <s>89 €</s> 69 € (o solo 89 € si no hay código)."""
+    if not PROMO:
+        return f'{n} €'
+    return f'<s class="was">{n} €</s> {n - PROMO[1]} €'
+
+def promo_note():
+    return f'<p class="promo-note">Con el código <b>{PROMO[0]}</b> al pagar</p>' if PROMO else ''
+
 def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noindex=False):
     depth = path.count('/')
     r = '/' if path == '404.html' else ('../' * depth or './')
     body = body.replace('@/', r)
     url = SITE + '/' + path
     cur = ' aria-current="page"'
-    menu = ''.join(f'<a href="{r}{p}"{cur if nav == p else ""}>{e(t)}</a>' for p, t in NAV)
+    def item(p, t):
+        if p != 'gratis':
+            return f'<a href="{r}{p}"{cur if nav == p else ""}>{e(t)}</a>'
+        on = ' data-on="1"' if nav in [x for x, _ in FREE] else ''
+        sub = ''.join(f'<a href="{r}{x}"{cur if nav == x else ""}>{e(y)}</a>' for x, y in FREE)
+        return f'<div class="dd"{on}><button type="button" class="ddb" aria-expanded="false" aria-haspopup="true">{e(t)} <span aria-hidden="true">▾</span></button><div class="ddm">{sub}</div></div>'
+    menu = ''.join(item(p, t) for p, t in NAV)
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     header = '' if bare else f'''<a class="skip" href="#main">Saltar al contenido</a>
 <header class="nav"><div class="wrap">
@@ -164,12 +184,12 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 <a class="btn m cta sm" href="{r}test-de-nivel/">Test de nivel gratis</a>
 <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i></button>
 </div></header>
-<div class="xmas"><a href="{r}regala-ingles/">🎁 Regala inglés esta Navidad →</a><a href="{r}cursos-online/">🎯 20 € de descuento en los cursos con el código <b>PROPOSITO2027</b></a></div>'''
+<div class="xmas" id="xmas"><a class="on" href="{r}regala-ingles/">🎁 Regala inglés esta Navidad →</a><a href="{r}cursos-online/">🎯 20 € de descuento en los cursos con el código <b>PROPOSITO2027</b></a></div>'''
     dk = '' if path.startswith('test-de-nivel') else f'''<button type="button" class="dkfab" id="dkfab" aria-label="Pregúntale a Donky, tu profe de inglés" aria-controls="dkpanel" aria-expanded="false"><img src="{r}assets/img/donky-real-face.jpg" alt="" width="64" height="64"><span class="dktip">¿Una duda de inglés? <b>Pregúntale a Donky</b></span></button>
 <div class="dkpanel" id="dkpanel" role="dialog" aria-label="Chat con Donky" hidden><div class="dkbar"><span>Donky · 10 preguntas gratis</span><button type="button" class="dkx" aria-label="Cerrar chat">×</button></div><iframe title="Chat con Donky" allow="clipboard-write"></iframe></div>'''
     footer = '' if bare else f'''<footer class="band"><div class="wrap">
 <div class="cols">
-<div><a class="brand" href="{r}" style="color:#fff"><img src="{r}assets/img/logo.png" alt="" width="46" height="46" loading="lazy">Virtual English</a>
+<div><a class="brand" href="{r}" aria-label="Virtual English, inicio"><img class="wm" src="{r}assets/img/logo-wordmark.png" alt="Virtual English" width="86" height="52" loading="lazy"></a>
 <p style="margin-top:12px">Tu academia de inglés, 100 % online. Sin matrícula ni permanencia.</p>
 <p class="small">Lunes a viernes, de 10:00 a 22:00<br><a href="{WA}" style="display:inline">+34 650 35 62 86</a> · <a href="mailto:admin@virtual-english.com" style="display:inline">admin@virtual-english.com</a></p></div>
 <div><h2>Aprende</h2><a href="{r}cursos-online/">Cursos online</a><a href="{r}clases/">Clases con profesor</a><a href="{r}examenes/">Exámenes oficiales</a><a href="{r}apoyo-escolar/">Apoyo escolar y PAU</a><a href="{r}empresas/">Empresas</a></div>
@@ -183,7 +203,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
     extra_js = ''.join(f'<script src="{r}{x}" defer></script>' for x in scripts)
     robots = '<meta name="robots" content="noindex">' if noindex else ''
     doc = f'''<!DOCTYPE html>
-<html lang="es" data-root="{r}" data-donky="{DONKY}"><head><meta charset="utf-8">
+<html lang="es" data-root="{r}" data-donky="{DONKY}" data-promo="{PROMO[1] if PROMO else 0}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -193,7 +213,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 <meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/img/og.jpg">
 <meta property="og:locale" content="es_ES">
 <meta name="theme-color" content="#1B263B">
-<link rel="icon" href="{r}assets/img/favicon.png" type="image/png"><link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png">
+<link rel="icon" href="{r}favicon.ico?v={_ver('img/favicon.png')}" sizes="48x48"><link rel="icon" href="{r}assets/img/favicon.png?v={_ver('img/favicon.png')}" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="{r}assets/img/apple-touch-icon.png?v={_ver('img/apple-touch-icon.png')}">
 <link rel="preload" href="{r}assets/fonts/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{r}assets/site.css?v={_ver('site.css')}">
 {lds}</head><body>
@@ -272,8 +292,8 @@ def course_video(lv, v):
 def course_cards():
     out = []
     for lv, d, buy, v in GEN:
-        out.append(f'''<article class="card course" id="{lv.lower()}"><div class="top"><span class="lv">{lv}</span><span class="pr">89 €</span></div>
-<p>{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar {lv} · 89 €</a><button class="vlink" data-video="{course_video(lv, v)}">Ver vídeo del curso</button></div></article>''')
+        out.append(f'''<article class="card course" id="{lv.lower()}"><div class="top"><span class="lv">{lv}</span><span class="pr">{promo_price(89)}</span></div>
+{promo_note()}<p>{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar {lv}</a><button class="vlink" data-video="{course_video(lv, v)}">Ver vídeo del curso</button></div></article>''')
     return ''.join(out)
 
 EXAM_IDS = {'Aptis General': 'aptis-general', 'Aptis Advanced': 'aptis-advanced', 'Cambridge B2 First': 'cambridge-b2',
@@ -292,8 +312,8 @@ def exam_cards():
     for n, d, buy, v in EXC:
         vid = exam_video(n, v)
         btn = f'<button class="vlink" data-video="{vid}">Ver vídeo del curso</button>' if vid else ''
-        out.append(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">{exprice(n)} €</span></div>
-{lvl(n)}<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar · {exprice(n)} €</a>{btn}</div></article>''')
+        out.append(f'''<article class="card course" id="{EXAM_IDS.get(n, '')}"><div class="top"><h3 style="margin:0">{e(n)}</h3><span class="pr">{promo_price(exprice(n))}</span></div>
+{promo_note()}{lvl(n)}<p class="muted">{e(d)}</p><div class="row"><a class="btn n" href="{buy}">Comprar</a>{btn}</div></article>''')
     return ''.join(out)
 
 VDLG = '<dialog class="vid" id="vdlg" aria-label="Vídeo del curso"><button aria-label="Cerrar vídeo">×</button><video controls playsinline preload="none"></video></dialog>'
@@ -315,8 +335,8 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
      'Academia de inglés 100 % online: clases en directo con profesor, cursos a tu ritmo de A1 a C2 y preparación de Cambridge, Aptis, IELTS, Trinity y PAU. 100 % de aprobados. Test de nivel gratis.',
      f'''
 <section class="hg dark band"><div class="wrap"><div>
-<span class="eyebrow">Academia de inglés online · A1 – C2</span>
-<h1>¿Para qué <span class="hl">necesitas el inglés</span>?</h1>
+<h1 class="eyebrow">Academia de inglés online · de A1 a C2</h1>
+<p class="h1q">¿Para qué <span class="hl">necesitas el inglés</span>?</p>
 <p class="lead">Elige tu objetivo y te llevamos por el camino más corto: con profesor en directo o a tu ritmo.</p>
 <div class="goals">
 <a href="@/examenes/"><i>🎓</i><span>Aprobar un examen oficial<small>Cambridge, Aptis, IELTS, Trinity</small></span></a>
@@ -324,11 +344,10 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <a href="@/empresas/"><i>💼</i><span>Inglés para el trabajo<small>Empresas · bonificable FUNDAE</small></span></a>
 <a href="@/apoyo-escolar/"><i>🎒</i><span>Apoyo escolar<small>ESO, Bachillerato y PAU</small></span></a>
 </div>
-<div class="alt"><a class="btn m" href="@/test-de-nivel/">¿No sabes tu nivel? Test gratis →</a><a class="btn o" href="{WA}" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a></div>
-<div class="trust"><span>100 % aprobados en exámenes oficiales</span><span>{NREV} opiniones reales</span><span>Sin matrícula ni permanencia</span><span>Cursos desde 89 €</span></div>
+<div class="alt"><a class="btn m" href="@/test-de-nivel/">Test de nivel + 7 días gratis →</a><a class="btn o" href="{WA}" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a></div>
+<div class="trust"><span>100 % aprobados en exámenes oficiales</span><span>{NREV} opiniones reales</span><span>Sin matrícula ni permanencia</span><span>Prueba un curso 7 días gratis</span></div>
 </div>
-<div class="ph"><figure><img src="@/assets/img/oscar.jpg" alt="Óscar Besoy, fundador y profesor de Virtual English" width="480" height="480" fetchpriority="high"><figcaption><b>Óscar Besoy</b>Fundador y profesor</figcaption></figure><div class="badge"><big>100 %</big>aprobados</div>
-<div class="q2" id="q2">{hero_quotes()}<a href="@/opiniones/">Ver las {NREV} opiniones →</a></div></div>
+<div class="ph"><figure><img src="@/assets/img/oscar.jpg" alt="Óscar Besoy, fundador y profesor de Virtual English" width="480" height="480" fetchpriority="high"><figcaption><b>Óscar Besoy</b>Fundador y profesor</figcaption></figure><div class="q2" id="q2">{hero_quotes()}<a href="@/opiniones/">Ver las {NREV} opiniones →</a></div></div>
 </div></section>
 
 <section class="mintbg band"><div class="wrap">
@@ -347,9 +366,10 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <ul class="check"><li>Plan a tu medida y profesor especializado</li><li>Exámenes oficiales con simulacros</li><li>Plataforma 24/7 con cientos de ejercicios</li></ul>
 <a class="btn m" href="@/clases/">Calcular mi precio</a></article>
 <article class="card"><span class="tag">A tu ritmo</span><h3>Cursos online de A1 a C2, Aptis y Cambridge</h3>
-<div class="price">89 € <small>pago único</small></div><div class="small muted">12 meses de acceso · exámenes desde 149 € · acceso total {TOTAL_PRICE} €</div>
+<div class="price">{promo_price(89)} <small>pago único</small></div>{promo_note()}<div class="small muted">12 meses de acceso · exámenes desde {promo_price(149)} · acceso total {TOTAL_PRICE} €</div>
 <ul class="check"><li>Donky te corrige writings y speakings y resuelve tus dudas</li><li>Listening con voces naturales y vídeos de gramática</li><li>Certificado y curso de Tiempos verbales de regalo</li></ul>
-<a class="btn n" href="@/cursos-online/">Ver los cursos</a></article>
+<div class="row"><a class="btn n" href="@/cursos-online/">Ver los cursos</a><a class="btn o" href="@/test-de-nivel/">Probar 7 días gratis</a></div>
+<p class="small muted" style="margin:12px 0 0">Haz el test de nivel y te abrimos gratis la Unidad 1 del curso de tu nivel durante 7 días.</p></article>
 </div></div></section>
 
 <section class="mintbg band dkhome"><div class="wrap grid2" style="align-items:center">
@@ -358,6 +378,17 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <p class="muted" style="font-size:19px">Donky es el burrito de Virtual English, y es tan cabezota que no para hasta que lo entiendes. Está dentro de todos nuestros cursos, 24 horas al día.</p>
 <ul class="check"><li>Resuelve tus dudas al momento, con ejemplos</li><li>Corrige tus writings y speakings como en el examen</li><li>Conversa contigo y te habla con acento británico</li></ul>
 <div class="row"><button type="button" class="btn n" data-donky><img class="dkemo" src="@/assets/img/donky-real-face.jpg" alt="" width="26" height="26"> Pruébalo gratis: 10 preguntas</button><a class="btn o" href="@/cursos-online/">Ver los cursos</a></div></div>
+</div></section>
+
+<section class="band campus"><div class="wrap">
+<span class="tag">Por dentro</span><h2>Así es el campus por dentro</h2><p class="muted">Capturas reales del curso General English A1. Toca una para verla en grande.</p>
+<div class="shots">
+<figure><a href="@/assets/img/campus-mapa.webp" target="_blank" rel="noopener"><img src="@/assets/img/campus-mapa.webp" alt="Mapa del curso por bloques y unidades, con el progreso de cada una" width="742" height="556" loading="lazy"></a><figcaption><b>Tu mapa del curso</b>Unidades por bloques, con repasos y tu progreso.</figcaption></figure>
+<figure><a href="@/assets/img/campus-unidad.webp" target="_blank" rel="noopener"><img src="@/assets/img/campus-unidad.webp" alt="Unidad 1 con vídeo de la profesora, pasos Aprende, Practica, Con Donky y Test" width="742" height="556" loading="lazy"></a><figcaption><b>Unidades en 4 pasos</b>Vídeo con profesora, práctica, Donky y test.</figcaption></figure>
+<figure><a href="@/assets/img/campus-progreso.webp" target="_blank" rel="noopener"><img src="@/assets/img/campus-progreso.webp" alt="Barra de progreso por unidades" width="742" height="456" loading="lazy"></a><figcaption><b>Tu progreso, de un vistazo</b>Sabes siempre qué te falta.</figcaption></figure>
+<figure><a href="@/assets/img/campus-errores.webp" target="_blank" rel="noopener"><img src="@/assets/img/campus-errores.webp" alt="Banco de errores con los fallos de los tests para repasar" width="742" height="459" loading="lazy"></a><figcaption><b>Tu banco de errores</b>Repasas solo lo que fallaste.</figcaption></figure>
+</div>
+<div class="row" style="margin-top:22px"><a class="btn n" href="@/test-de-nivel/">Pruébalo 7 días gratis</a><a class="btn o" href="@/cursos-online/">Ver los cursos</a></div>
 </div></section>
 
 <section class="dark band"><div class="wrap">
@@ -380,7 +411,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <section class="band" style="padding-top:0"><div class="wrap">
 <h2>Así empiezas</h2>
 <div class="steps3" style="margin-top:20px">
-<div><h3>Test de nivel gratis</h3><p class="muted">En 10-15 minutos: gramática, vocabulario, lectura y listening. Al terminar sabrás tu nivel (A1–C2).</p></div>
+<div><h3>Test de nivel gratis</h3><p class="muted">En 10-15 minutos: gramática, vocabulario, lectura y listening. Sabrás tu nivel (A1–C2) y te regalamos 7 días para probar la Unidad 1 de tu curso.</p></div>
 <div><h3>Plan personalizado</h3><p class="muted">Te proponemos el programa, el ritmo y el profesor que mejor encajan con tu objetivo.</p></div>
 <div><h3>Clases y campus virtual</h3><p class="muted">Clases en directo por videollamada y plataforma interactiva 24/7 para practicar entre sesiones.</p></div>
 </div>
@@ -399,7 +430,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 
 <section class="dark band"><div class="wrap grid2" style="align-items:center">
 <div><span class="tag">Regala inglés</span><h2>El regalo que dura 12 meses</h2><p class="muted">Elige un curso, pon el nombre de quien lo recibe y le enviamos un vale regalo con sus claves del campus.</p><a class="btn m" href="@/regala-ingles/">Crear mi vale regalo</a></div>
-<div class="gift"><div class="small" style="color:var(--mint)">Vale regalo · Virtual English</div><div class="to">Para ti: 12 meses de inglés</div><div class="small">General English B1 · campus online</div></div>
+<div class="gift"><div class="gtop"><span class="small">Vale regalo</span><img src="@/assets/img/logo.png" alt="" width="44" height="44" loading="lazy"></div><div class="to">Para ti: 12 meses de inglés</div><div class="gbot"><span>General English B1</span><span>Campus online</span></div></div>
 </div></section>
 ''', nav='', ld=[ORG])
 

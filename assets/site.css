@@ -285,3 +285,42 @@ footer .legalrow a{display:inline;padding:0}
 .dkhome .dkvid{display:block;width:100%;max-width:480px;height:auto;margin:0 auto;background:var(--mint);-webkit-mask-image:linear-gradient(#000 72%,transparent 98%);mask-image:linear-gradient(#000 72%,transparent 98%)}
 @media(max-width:700px){.dkhome .dkvid{max-width:300px}}
 .dkemo{width:1.6em;height:1.6em;border-radius:50%;object-fit:cover;vertical-align:-.45em;display:inline-block;margin-right:.3em}
+/* 17/12/2026 mejoras portada */
+.hg h1.eyebrow{font-size:15px;line-height:1.3;letter-spacing:0;margin:0 0 18px}
+.hg .h1q{font-size:clamp(38px,4.6vw,60px);line-height:1.02;margin:0 0 18px;font-weight:800;letter-spacing:-.5px;text-wrap:balance}
+s.was{opacity:.55;font-weight:600;font-size:.7em;text-decoration-thickness:2px}
+.course .pr s.was{font-size:.62em}
+.promo-note{margin:4px 0 8px;font-size:14px;font-weight:600;color:var(--ok)}.promo-note b{background:var(--mint);color:var(--navy);border-radius:6px;padding:1px 6px}
+.dark .promo-note,.card.dark .promo-note{color:var(--mint)}
+/* submenú Gratis */
+.dd{position:relative}
+.ddb{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:10px 11px 7px;border-radius:999px;font-weight:600;font-size:16px;opacity:.92;white-space:nowrap}
+.ddb:hover,.dd.open .ddb{background:var(--navy2);opacity:1}.dd[data-on] .ddb{background:var(--mint);color:var(--navy);opacity:1}
+.ddm{display:none;position:absolute;top:100%;left:0;min-width:250px;background:var(--navy);border-radius:16px;padding:8px;box-shadow:0 14px 34px rgba(0,0,0,.35);z-index:40}
+.ddm a{display:block;border-radius:12px}
+.dd.open .ddm{display:block}
+@media(hover:hover) and (min-width:1181px){.dd:hover .ddm,.dd:focus-within .ddm{display:block}.dd::after{content:"";position:absolute;left:0;right:0;top:100%;height:8px}}
+@media(max-width:1180px){.ddb{display:none}.ddm{display:block;position:static;box-shadow:none;padding:0;min-width:0;background:none}}
+/* footer: logo blanco */
+footer .brand img.wm{height:52px;width:auto;border-radius:0}
+/* vale regalo */
+.gift{background:#fff;color:var(--navy);box-shadow:14px 14px 0 var(--mint);aspect-ratio:1.7}
+.gift::before{right:-70px;top:auto;bottom:-70px;width:200px;height:200px;opacity:.55}
+.gift::after{display:none}
+.gift .gtop{display:flex;justify-content:space-between;align-items:center;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
+.gift .gtop img{width:44px;height:44px;border-radius:50%}
+.gift .gbot{display:flex;justify-content:space-between;gap:10px;border-top:2px dashed #C9D3CB;padding-top:12px;font-size:15px;font-weight:700}
+/* capturas del campus */
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:24px}
+.shots figure{margin:0;background:#fff;border:1.5px solid #E2E8E3;border-radius:18px;overflow:hidden}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top;border-bottom:1.5px solid #E2E8E3;transition:transform .3s}
+.shots a{display:block;overflow:hidden}.shots a:hover img{transform:scale(1.03)}
+.shots figcaption{padding:12px 14px 10px;font-size:15px;line-height:1.35;color:#55627a}.shots figcaption b{display:block;color:var(--navy);font-size:17px;margin-bottom:2px}
+@media(max-width:1000px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.shots{grid-template-columns:minmax(0,1fr)}}
+/* franja de Navidad: en móvil, un mensaje cada vez */
+@media(max-width:700px){.xmas{font-size:15.5px;padding:10px 12px 7px;min-height:44px;justify-content:center}.xmas a{display:none}.xmas a.on{display:block;animation:qin .5s ease both}}
+/* botones flotantes en móvil: aparecen al hacer scroll y más pequeños */
+@media(max-width:860px){.wa,.dkfab{transition:opacity .25s,visibility .25s}body:not(.fab-on) .wa,body:not(.fab-on) .dkfab{opacity:0;visibility:hidden;pointer-events:none}
+.wa{width:52px;height:52px;right:14px;bottom:14px}.wa svg{width:28px;height:28px}.dkfab{right:14px;bottom:76px;width:52px;height:52px}.dkfab img{width:52px;height:52px}}
+.gift::before{display:none}
