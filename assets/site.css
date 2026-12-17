@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 @font-face{font-family:'League Spartan';src:url(fonts/league-spartan.woff2) format('woff2');font-weight:100 900;font-display:swap}
 :root{--navy:#1B263B;--navy2:#24324C;--navy3:#121A29;--mint:#B5D4BA;--mintd:#7FB08A;--coral:#E8836F;--bg:#F4F7F3;--card:#fff;--ink:#1B263B;--soft:#4A5568;--line:#DCE4DC;--ok:#2E7D5B}
 *{box-sizing:border-box;min-width:0}
