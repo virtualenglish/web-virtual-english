@@ -181,3 +181,11 @@ setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;cons
   var upd=function(){var short=document.documentElement.scrollHeight<innerHeight*1.6;b.classList.toggle('fab-on',!mq.matches||short||scrollY>420||!!document.querySelector('.dkpanel:not([hidden])'));};
   addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
 })();
+/* mensaje de voz de Donky */
+(function(){document.querySelectorAll('.dkvoice').forEach(function(w){var a=new Audio(w.dataset.src);a.preload='none';var b=w.querySelector('.dkvp'),f=w.querySelector('.dkvb i'),t=w.querySelector('.dkvt'),P='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',S='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+var fm=function(s){s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)};
+b.onclick=function(){a.paused?a.play():a.pause()};
+a.onplay=function(){w.classList.add('on');b.innerHTML=S;b.setAttribute('aria-label','Pausar')};
+a.onpause=function(){w.classList.remove('on');b.innerHTML=P;b.setAttribute('aria-label','Escuchar a Donky en inglés')};
+a.ontimeupdate=function(){if(a.duration){f.style.width=(a.currentTime/a.duration*100)+'%';t.textContent=fm(a.duration-a.currentTime)}};
+a.onended=function(){a.currentTime=0;f.style.width='0';t.textContent=fm(a.duration)};});})();

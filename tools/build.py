@@ -376,6 +376,7 @@ page('', 'Virtual English · Academia de inglés online: clases, cursos y exáme
 <div class="dkpic"><video class="dkvid" src="@/assets/video/donky/home.mp4" poster="@/assets/img/donky-real-home.jpg" muted autoplay loop playsinline preload="none" aria-label="Donky, el burrito profe de inglés de Virtual English, con su gorra VE" width="560" height="482"></video></div>
 <div><span class="tag">Conoce a Donky</span><h2>Tu profe de inglés que nunca duerme</h2>
 <p class="muted" style="font-size:19px">Donky es el burrito de Virtual English, y es tan cabezota que no para hasta que lo entiendes. Está dentro de todos nuestros cursos, 24 horas al día.</p>
+<div class="dkvoice" data-src="@/assets/audio/donky-hola.mp3"><button type="button" class="dkvp" aria-label="Escuchar a Donky en inglés"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div class="dkvm"><b>Escucha a Donky en inglés</b><span class="dkvb"><i></i></span></div><span class="dkvt">0:22</span></div>
 <ul class="check"><li>Resuelve tus dudas al momento, con ejemplos</li><li>Corrige tus writings y speakings como en el examen</li><li>Conversa contigo y te habla con acento británico</li></ul>
 <div class="row"><button type="button" class="btn n" data-donky><img class="dkemo" src="@/assets/img/donky-real-face.jpg" alt="" width="26" height="26"> Pruébalo gratis: 10 preguntas</button><a class="btn o" href="@/cursos-online/">Ver los cursos</a></div></div>
 </div></section>
