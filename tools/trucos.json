@@ -2488,11 +2488,283 @@
   "duration": 66
  },
  {
-  "slug": "",
+  "slug": "presentarse-en-ingles",
   "level": "A1",
   "cat": "Día a día",
   "title": "Preséntate en 3 frases",
-  "hook": "Preséntate en inglés en 5 segundos"
+  "short": "Presentarte",
+  "hook": "Preséntate en inglés en 5 segundos",
+  "date": "2026-12-17",
+  "voice": "Charon",
+  "seo_title": "Cómo presentarte en inglés en 3 frases: I'm, I'm from, I'm a… (A1)",
+  "desc": "Preséntate en inglés en 5 segundos: tu nombre, de dónde eres y a qué te dedicas, sin el típico «I am of Spain». Con ejercicio. Nivel A1.",
+  "intro": "Nombre, origen y trabajo: tres frases que empiezan por I'm y ya te has presentado en inglés.",
+  "rules": [
+   {
+    "h": "Tu nombre",
+    "t": "Hi, I'm + nombre. Es lo más natural al hablar; My name is… suena más formal.",
+    "ex": "Hi, I'm Laura."
+   },
+   {
+    "h": "De dónde eres",
+    "t": "I'm from + ciudad o país. Nunca «I am of».",
+    "ex": "I'm from Seville. · I'm from Spain."
+   },
+   {
+    "h": "A qué te dedicas",
+    "t": "I'm a / an + profesión. En inglés la profesión lleva siempre a o an.",
+    "ex": "I'm a nurse. · I'm an engineer."
+   },
+   {
+    "h": "Para responder",
+    "t": "Cuando alguien se presenta, contesta Nice to meet you.",
+    "ex": "Nice to meet you, Laura."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "I'm ___ Valencia.",
+    "o": [
+     "of",
+     "from"
+    ],
+    "a": 1,
+    "w": "El origen va con from: I'm from Valencia."
+   },
+   {
+    "p": "I'm ___ engineer.",
+    "o": [
+     "a",
+     "an",
+     "—"
+    ],
+    "a": 1,
+    "w": "An, porque engineer empieza por sonido vocal."
+   },
+   {
+    "p": "She's ___ teacher.",
+    "o": [
+     "—",
+     "a"
+    ],
+    "a": 1,
+    "w": "La profesión lleva a: She's a teacher."
+   },
+   {
+    "p": "—Hi, I'm Ana. —Hi, Ana. ___",
+    "o": [
+     "Nice to know you.",
+     "Nice to meet you."
+    ],
+    "a": 1,
+    "w": "Al conocer a alguien se dice Nice to meet you."
+   }
+  ],
+  "cta": {
+   "h": "¿Empiezas desde cero?",
+   "t": "Curso General English A1 a tu ritmo: presentarte, tu rutina, compras y viajes, con ejercicios interactivos.",
+   "btn": "Curso A1 · 89 €",
+   "href": "@/cursos-online/#a1",
+   "btn2": "Haz el test de nivel",
+   "href2": "@/test-de-nivel/"
+  },
+  "video": {
+   "cta": "Domina el A1",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "Preséntate en *3 frases*"
+      },
+      {
+       "k": "wrong",
+       "v": "I am of Spain",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Preséntate en inglés en cinco segundos, con solo tres frases.",
+      "Y sin decir I am of Spain."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Tu nombre",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "Hi, *I'm* Laura.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Hola, soy Laura.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Uno: tu nombre, con I'm.",
+      {
+       "t": "Hi, I'm Laura.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "De dónde eres: *from*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I'm *from* Seville.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Soy de Sevilla.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Dos: tu ciudad o país, con from.",
+      {
+       "t": "I'm from Seville.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Tu trabajo: *a / an*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I'm *a* nurse.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Soy enfermera.",
+       "at": 1
+      },
+      {
+       "k": "wrong",
+       "v": "I'm nurse.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Tres: tu trabajo, con a delante.",
+      {
+       "t": "I'm a nurse.",
+       "en": true
+      },
+      "Ojo: en inglés la profesión siempre lleva a o an."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "3 frases con I'm",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "I'm *Laura*",
+       "at": 1
+      },
+      {
+       "k": "chip",
+       "v": "I'm *from* Seville",
+       "at": 1
+      },
+      {
+       "k": "chip",
+       "v": "I'm *a* nurse",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: tres frases, y todas empiezan por I'm.",
+      "Nombre, origen y trabajo."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Soy Carlos, soy de Bilbao y soy ingeniero",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I'm Carlos, I'm *from* Bilbao and I'm *an* engineer.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: soy Carlos, soy de Bilbao y soy ingeniero?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "I'm Carlos, I'm from Bilbao and I'm an engineer.",
+       "en": true
+      },
+      "Con an, porque engineer empieza por vocal."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Aprende a presentarte y mucho más con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 60
  },
  {
   "slug": "",
@@ -2521,5 +2793,26 @@
   "cat": "Viajes",
   "title": "Pedir en una cafetería",
   "hook": "Deja de decir 'I want' en el bar"
+ },
+ {
+  "slug": "",
+  "level": "B2",
+  "cat": "Vocabulario",
+  "title": "Make vs do",
+  "hook": "¿Make a mistake o do a mistake?"
+ },
+ {
+  "slug": "",
+  "level": "C1",
+  "cat": "Gramática",
+  "title": "Mixed conditionals",
+  "hook": "Si hubiera estudiado, ahora hablaría inglés"
+ },
+ {
+  "slug": "",
+  "level": "B2",
+  "cat": "Errores típicos",
+  "title": "Actually no es actualmente",
+  "hook": "'Actually' no significa 'actualmente'"
  }
 ]
