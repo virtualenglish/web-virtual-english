@@ -74,10 +74,11 @@ function parse(st,c){
     else if(/^SPEAKING PRACTICE/i.test(t)){kind='x';name='Speaking';sub='Práctica con Donky';img=IMGX+'ex_spk.jpg';}
     else return;
     var list=s.cmlist.map(function(id){return cms[id];}).filter(function(x){return x&&x.uservisible!==false;});
+    var info=null;if(/INFORMACI/i.test(t)){list=list.filter(function(x){return /GU[IÍ]A|V[IÍ]DEO/i.test(unesc(x.name||''))&&x.visible!==false;});info=list;}
     var trk=list.filter(function(x){return ('completionstate' in x)&&x.istrackeduser;});
     var dn=trk.filter(function(x){return +x.completionstate===1||+x.completionstate===2;}).length;
     var nx=trk.filter(function(x){return !(+x.completionstate===1||+x.completionstate===2)&&x.url&&x.accessvisible!==false;})[0];
-    stops.push({n:n,kind:kind,num:num,name:name,img:img,sub:sub,tot:trk.length,dn:dn,nx:nx,acts:list.filter(function(x){return x.module!=='label';}).length});
+    stops.push({n:n,kind:kind,num:num,name:name,img:img,sub:sub,tot:trk.length,dn:dn,nx:nx,acts:list.filter(function(x){return x.module!=='label';}).length,info:info});
   });return stops;}
 function lbl(s){return s.kind==='u'?'Unit '+s.num:(s.kind==='r'?'Repaso '+s.num:(s.kind==='x'?(s.sub+(s.num?' '+s.num:'')):'Final'));}
 function renderSec(c,st,n){
@@ -101,7 +102,7 @@ function pathHtml(c,stops,cur){
     else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+s.img+'" alt=""></div>'+(done?'<span class="vt-ok">✓</span>':'')+(ip?'<span class="vt-ipa">'+esc(ip[0])+'</span>':(s.kind==='x'&&s.num?'<span class="vt-ipa nm">'+s.num+'</span>':''));
     var sub=s.kind==='x'?s.sub:(s.kind==='r'?'Repaso '+s.num:(s.kind==='f'?'Final':'Unit '+s.num));
     var info=s.tot?(done?'✓ Completado':s.dn+' de '+s.tot+' hechas'):s.acts+' actividades';
-    h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+secUrl(c,s.n)+'">'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.name)+'</b>'+(ip?'<span class="ex">'+esc(ip[1])+'</span>':'')+'<span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
+    h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+(s.info?'#':secUrl(c,s.n))+'"'+(s.info?' data-vt-info="1"':'')+'>'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.name)+'</b>'+(ip?'<span class="ex">'+esc(ip[1])+'</span>':'')+'<span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
   });
   return h+'</div>';
 }
@@ -109,7 +110,24 @@ function css(){if(!document.getElementById('vt-css')){var s=document.createEleme
 function mount(box){layout(box);var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){layout(box);},120);});
   [].forEach.call(box.querySelectorAll('img'),function(im){if(!im.complete)im.addEventListener('load',function(){layout(box);},{once:true});});}
 /* usado por ve_mapa / ve_examen: solo el camino, dentro de su portada */
-window.VE_CAMINO_PATH=function(slot,c,st){try{css();var stops=parse(st,c);if(!stops.length)return false;slot.classList.add('vt');slot.innerHTML=pathHtml(c,stops,curOf(stops));mount(slot);return true;}catch(e){if(window.console)console.warn('VE CAMINO',e);return false;}};
+var NAMEX={89:'Cambridge B2 First',51:'Cambridge C1 Advanced',104:'Cambridge C2 Proficiency',37:'Aptis General',100:'Aptis Advanced'};
+function isDone(x){return ('completionstate' in x)&&(+x.completionstate===1||+x.completionstate===2);}
+var INF_CSS='.vt-inf{position:fixed;inset:0;z-index:10000;background:rgba(27,38,59,.6);display:grid;place-items:center;padding:20px}.vt-inf>div{background:#fff;border-radius:20px;max-width:760px;width:100%;max-height:88vh;overflow:auto;padding:22px;position:relative;font-family:"League Spartan",system-ui,sans-serif;color:#1b263b}.vt-inf a{text-decoration:none!important}.vt-inf .x{position:absolute;top:24px;right:24px;z-index:2;border:0;background:#b4d4b9;color:#1b263b;font-weight:800;border-radius:10px;padding:8px 12px;cursor:pointer;font-family:inherit}.vt-inf .hd{display:flex;gap:16px;align-items:center;background:linear-gradient(120deg,#1b263b,#2c3e5c);color:#fff;border-radius:16px;padding:18px 20px;margin:0 0 16px}.vt-inf .hd img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}.vt-inf .hd small{color:#b4d4b9;font-weight:700;letter-spacing:.08em;font-size:12px}.vt-inf .hd h3{color:#fff;margin:2px 0;font-size:22px;font-weight:800}.vt-inf .hd p{margin:0;opacity:.85;font-size:14px}.vt-inf .vd{border-radius:14px;overflow:hidden;margin:0 0 16px}.vt-inf .vd video,.vt-inf .vd iframe{width:100%!important;max-width:100%;border-radius:14px}.vt-inf .cs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.vt-inf .cd{display:flex;gap:12px;align-items:center;border:1.5px solid #e2e9e4;border-radius:14px;padding:14px;color:#1b263b!important;background:#fff;transition:transform .15s}.vt-inf .cd:hover{transform:translateY(-2px)}.vt-inf .cd i{font-style:normal;font-size:26px;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;flex:none}.vt-inf .cd b{display:block;font-size:16px}.vt-inf .cd span{font-size:13px;color:#5b6678}.vt-inf .cd.dn{background:#f3f8f4;border-color:#cfe4d3}.vt-inf .cd.dn b:after{content:" ✓";color:#2f8a5f}@media(max-width:600px){.vt-inf .cs{grid-template-columns:1fr}.vt-inf .hd img{display:none}}';
+function openInfo(c,s){
+  if(!document.getElementById('vt-inf-css')){var st=document.createElement('style');st.id='vt-inf-css';st.textContent=INF_CSS;document.head.appendChild(st);}
+  var vid=s.info.filter(function(x){return x.module==='label';})[0],gd=s.info.filter(function(x){return x.module==='page';})[0],pdf=s.info.filter(function(x){return x.module==='url'||x.module==='resource';})[0];
+  var w=document.createElement('div');w.className='vt-inf';
+  var h='<div><button class="x">Cerrar ✕</button><div class="hd"><img src="'+IMGX+'ex_info.jpg" alt=""><div><small>EMPIEZA AQUÍ</small><h3>Información del examen</h3><p>'+esc(NAMEX[c]?NAMEX[c]+' · ':'')+'formato, partes, puntuación y consejos</p></div></div>';
+  if(vid)h+='<div class="vd" id="vt-inf-vd"></div>';
+  h+='<div class="cs">';
+  if(gd)h+='<a class="cd'+(isDone(gd)?' dn':'')+'" href="'+esc(gd.url)+'"><i style="background:#e3ecf7">🧭</i><div><b>Guía del examen</b><span>Formato, partes, tiempos y consejos</span></div></a>';
+  if(pdf)h+='<a class="cd'+(isDone(pdf)?' dn':'')+'" href="'+esc(pdf.url)+'" target="_blank" rel="noopener"><i style="background:#e6f1e8">📘</i><div><b>Guía en PDF</b><span>Descárgala y tenla siempre a mano</span></div></a>';
+  h+='</div></div>';w.innerHTML=h;
+  if(vid){var el=document.getElementById('module-'+vid.id),bx=w.querySelector('#vt-inf-vd');if(el){var cc=el.querySelector('.no-overflow,.contentwithoutlink,.activity-altcontent')||el;bx.appendChild(cc.cloneNode(true));}else bx.remove();}
+  w.addEventListener('click',function(e){if(e.target===w||e.target.closest('.x')){[].forEach.call(w.querySelectorAll('video'),function(v){v.pause();});w.remove();}});
+  document.body.appendChild(w);
+}
+window.VE_CAMINO_PATH=function(slot,c,st){try{css();var stops=parse(st,c);if(!stops.length)return false;slot.classList.add('vt');slot.innerHTML=pathHtml(c,stops,curOf(stops));mount(slot);var is=stops.filter(function(x){return x.info;})[0];if(is)slot.addEventListener('click',function(e){if(e.target.closest('[data-vt-info]')){e.preventDefault();openInfo(c,is);}});return true;}catch(e){if(window.console)console.warn('VE CAMINO',e);return false;}};
 function render(c,st){
   var stops=parse(st,c);if(!stops.length)return;
   var cur=curOf(stops);
