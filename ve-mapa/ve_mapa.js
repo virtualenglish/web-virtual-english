@@ -291,6 +291,51 @@ function revCard(cid,s,wide){
   var sub=s.complete?'<span class="vm-ok">✓ Medalla conseguida</span>':(s.locked?'Bloqueado':(s.done?s.done+' de '+s.trk.length+' hechas':'Repasa las '+(function(r){var p=r.split('-');return p.length===2?(+p[1]-+p[0]+1):3;})(revRng(s))+' unidades'));
   return '<a class="vm-rev '+st+(wide?' w':'')+'" data-b="'+(s.complete?'done':'pend')+'" href="'+secUrl(cid,s.s.number)+'"><div class="vm-med">R'+s.num+'</div><div><b>Repaso '+s.num+'</b><br><small>Units '+revRng(s)+'</small><br>'+(s.complete?sub:'<small>'+sub+'</small>')+'</div></a>';
 }
+/* TU RUTA visual (modal) */
+var RT_CSS='.rt2{font-family:"League Spartan",system-ui,sans-serif;color:#1b263b}.rt2 *{box-sizing:border-box}.rt2 a{text-decoration:none!important;color:inherit}\
+.rt2-hd{background:linear-gradient(120deg,#1b263b,#2c3e5c);color:#fff;border-radius:16px;padding:18px 20px;margin:0 0 18px}\
+.rt2-hd small{color:#b4d4b9;font-weight:700;letter-spacing:.08em;font-size:12px}.rt2-hd h3{color:#fff;margin:4px 0 2px;font-size:24px;font-weight:800}.rt2-hd p{margin:0;opacity:.85;font-size:14.5px}\
+.rt2-bar{height:8px;border-radius:9px;background:rgba(255,255,255,.18);margin:12px 0 4px;overflow:hidden}.rt2-bar i{display:block;height:100%;background:#b4d4b9;border-radius:9px}\
+.rt2-h4{font-size:15px;font-weight:800;margin:0 0 10px;color:#1b263b}\
+.rt2-days{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 20px}\
+.rt2-day{border-radius:14px;padding:12px;background:#f6f8f7}.rt2-day b{display:block;font-size:13px;color:#5b6678;font-weight:700;margin-bottom:6px}\
+.rt2-ch{display:inline-flex;align-items:center;gap:5px;background:#fff;border-radius:9px;padding:4px 8px;margin:0 4px 4px 0;font-size:13px;font-weight:600}\
+.rt2-mes{margin:0 0 14px}.rt2-mes>small{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;color:#5b6678;margin:0 0 6px}\
+.rt2-wk{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}\
+.rt2-w{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;border:1.5px solid #e2e9e4;border-radius:14px;padding:12px 8px;background:#fff;position:relative;transition:transform .15s}\
+.rt2-w:hover{transform:translateY(-2px)}.rt2-w img,.rt2-w .md{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:none}\
+.rt2-w .md{display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffe9a8,#e0b23a);color:#6b4d00;font-weight:800;font-size:18px}\
+.rt2-w em{font-style:normal;font-size:11.5px;font-weight:700;color:#5b6678}.rt2-w span{font-size:13px;font-weight:700;line-height:1.2}\
+.rt2-w.dn{background:#f3f8f4;border-color:#cfe4d3}.rt2-w.dn:after{content:"✓";position:absolute;top:8px;right:8px;width:20px;height:20px;border-radius:50%;background:#2f8a5f;color:#fff;font-size:12px;display:grid;place-items:center}\
+.rt2-w.now{border-color:#1b263b;box-shadow:0 0 0 3px #b4d4b9}.rt2-w.now em{color:#1b263b}.rt2-w.now em:before{content:"▶ Esta semana · "}\
+.rt2-w.lk{opacity:.55}.rt2-tip{font-size:13px;color:#5b6678;background:#f6f8f7;border-radius:12px;padding:10px 12px;margin-top:6px}\
+@media(max-width:640px){.rt2-days{grid-template-columns:1fr}.rt2-wk{grid-template-columns:repeat(2,1fr)}.rt2-hd h3{font-size:20px}}';
+function rutaHtml(cid,md,el){
+  var txt=(el.textContent||'').replace(/\s+/g,' ');
+  var tm=txt.match(/TU RUTA\s*[·:-]\s*([^✅📅]+?semanas)/i);var ttl=tm?tm[1].trim():'';
+  var rm=txt.match(/1 unidad por semana[^.·]*?(?=Cada semana|$)/i);
+  var days=[];var re=/D[ií]a\s*(\d)\s*[:·]?\s*([^·]+?)(?=D[ií]a\s*\d|📅|Ver el plan|✅|$)/gi,m;
+  while((m=re.exec(txt)))days.push({n:m[1],t:m[2]});
+  var EM=[[/VOC/i,'🧩','Vocabulario'],[/GRAM/i,'📘','Gramática'],[/READ/i,'📖','Reading'],[/LISTEN/i,'🎧','Listening'],[/WRIT/i,'✍️','Writing'],[/SPEAK/i,'🎙️','Speaking'],[/TEST/i,'📝','Test']];
+  var BG=['#e6f1e8','#e3ecf7','#fdeedd'];
+  var dh=days.slice(0,3).map(function(d,i){var ch=EM.filter(function(e){return e[0].test(d.t);}).map(function(e){return '<span class="rt2-ch">'+e[1]+' '+e[2]+'</span>';}).join('');
+    return '<div class="rt2-day" style="background:'+BG[i]+'"><b>Día '+esc(d.n)+'</b>'+(ch||esc(d.t))+'</div>';}).join('');
+  var wk=md.secs.filter(function(s){return s.type!=='f';});
+  var cur=md.next&&md.next.sec;if(!cur)wk.some(function(s){if(!s.complete){cur=s;return true;}});
+  var img=window.VE_CAMINO_IMG;var nd=wk.filter(function(s){return s.complete;}).length;
+  var cards=wk.map(function(s,i){
+    var cl=s.complete?' dn':(s===cur?' now':(s.locked?' lk':''));
+    var pic=s.type==='r'?'<div class="md">R'+s.num+'</div>':(img?'<img src="'+esc(img(+cid,s.num))+'" alt="">':'<div class="md">'+s.num+'</div>');
+    var nm=s.type==='r'?'Repaso '+s.num:'Unit '+s.num+' · '+s.name;
+    return '<a class="rt2-w'+cl+'" href="'+M.cfg.wwwroot+'/course/view.php?id='+cid+'&section='+s.s.number+'">'+pic+'<em>Semana '+(i+1)+'</em><span>'+esc(nm)+'</span></a>';
+  });
+  var ms='';for(var k=0;k<cards.length;k+=4)ms+='<div class="rt2-mes"><small>MES '+(k/4+1)+'</small><div class="rt2-wk">'+cards.slice(k,k+4).join('')+'</div></div>';
+  return '<style>'+RT_CSS+'</style><div class="rt2"><div class="rt2-hd"><small>🗓️ TU RUTA</small><h3>'+esc(ttl||(wk.length+' semanas'))+'</h3><p>'+esc(rm?rm[0].trim():'1 unidad por semana, a tu ritmo')+'</p>'+
+    '<div class="rt2-bar"><i style="width:'+(wk.length?Math.round(nd*100/wk.length):0)+'%"></i></div><p style="font-size:13px">'+nd+' de '+wk.length+' semanas completadas</p></div>'+
+    (dh?'<div class="rt2-h4">Cada semana</div><div class="rt2-days">'+dh+'</div>':'')+
+    '<div class="rt2-h4">Semana a semana</div>'+ms+
+    '<div class="rt2-tip">✅ Al terminar cada actividad, pulsa «Marcar como hecha» y tu ruta se irá completando.</div></div>';
+}
 function bind(box,cid,md){
   box.addEventListener('click',function(e){
     var t=e.target.closest('[data-vm],[data-f]');if(!t)return;
@@ -300,7 +345,7 @@ function bind(box,cid,md){
     var a=t.dataset.vm;
     if(a==='donky'){e.preventDefault();var fab=document.getElementById('ve-dk-fab');if(fab)fab.click();else{var q=s0find(md,/PREGUNTA TU DUDA/);if(q&&q.url)location.href=q.url;}}
     if(a==='lista'){e.preventDefault();ls('vm_lista_'+cid,'1');location.reload();}
-    if(a==='ruta'){e.preventDefault();var el=document.getElementById('module-'+t.dataset.id);if(!el)return;var w=document.createElement('div');w.className='vm-rt';w.innerHTML='<div><button class="vm-btn sm" style="position:absolute;top:12px;right:12px">Cerrar ✕</button></div>';var c=el.querySelector('.contentwithoutlink,.no-overflow,.activity-altcontent')||el;w.firstChild.appendChild(c.cloneNode(true));w.addEventListener('click',function(ev){if(ev.target===w||ev.target.closest('.vm-btn'))w.remove();});document.body.appendChild(w);}
+    if(a==='ruta'){e.preventDefault();var el=document.getElementById('module-'+t.dataset.id);if(!el)return;var w=document.createElement('div');w.className='vm-rt';w.innerHTML='<div><button class="vm-btn sm" style="position:absolute;top:12px;right:12px">Cerrar ✕</button></div>';var c=el.querySelector('.contentwithoutlink,.no-overflow,.activity-altcontent')||el;var bx=document.createElement('div');try{bx.innerHTML=rutaHtml(cid,md,c);}catch(er){bx.appendChild(c.cloneNode(true));}w.firstChild.appendChild(bx);w.addEventListener('click',function(ev){if(ev.target===w||ev.target.closest('.vm-btn'))w.remove();});document.body.appendChild(w);}
   });
 }
 
