@@ -153,6 +153,8 @@ PAGES = []
 
 # Código promocional visible en precios (17/12/2026). Pon PROMO = None para quitarlo de toda la web.
 PROMO = ('PROPOSITO2027', 20)
+# Contador de visitas sin cookies (Cloudflare Web Analytics). None = sin contador.
+CF_BEACON = None
 
 def promo_price(n, big=False):
     """Precio con el código: <s>89 €</s> 69 € (o solo 89 € si no hay código)."""
@@ -162,6 +164,12 @@ def promo_price(n, big=False):
 
 def promo_note():
     return f'<p class="promo-note">Con el código <b>{PROMO[0]}</b> al pagar</p>' if PROMO else ''
+
+def _beacon():
+    if not CF_BEACON:
+        return ''
+    return f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{CF_BEACON}"}}\'></script>'
+
 
 def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noindex=False):
     depth = path.count('/')
@@ -222,7 +230,7 @@ def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noi
 {body}
 </main>
 {footer}
-<script src="{r}assets/site.js?v={_ver('site.js')}" defer></script>{extra_js}
+<script src="{r}assets/site.js?v={_ver('site.js')}" defer></script>{extra_js}{_beacon()}
 </body></html>
 '''
     out = os.path.join(ROOT, path, 'index.html') if path.endswith('/') or path == '' else os.path.join(ROOT, path)
@@ -812,11 +820,11 @@ page('politica-de-privacidad/', 'Política de privacidad · Virtual English', 'P
 <h2>2. ¿Qué datos tratamos y para qué?</h2><div class="scroll"><table><thead><tr><th>Finalidad</th><th>Datos</th><th>Base jurídica</th><th>Conservación</th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2>3. Menores de edad</h2><p>Para el apoyo escolar y la preparación de la PAU, los datos de menores de 14 años solo se tratan con el consentimiento de sus padres, madres o tutores legales (art. 7 LOPDGDD), que serán quienes contraten el servicio.</p>
 <h2>4. ¿A quién comunicamos sus datos?</h2><p>Administraciones públicas cuando exista obligación legal (Agencia Tributaria; en la formación bonificada, la empresa empleadora, FUNDAE, el SEPE y los órganos de control).</p>
-<p>Proveedores que tratan datos por nuestra cuenta (encargados del tratamiento): alojamiento de la web (GitHub Pages, de GitHub Inc.), alojamiento del campus virtual Moodle, test de nivel (Google), videoconferencia (Zoom y Google Meet), correo y almacenamiento, pagos (Stripe) y mensajería (WhatsApp, de Meta).</p>
+<p>Proveedores que tratan datos por nuestra cuenta (encargados del tratamiento): alojamiento de la web (GitHub Pages, de GitHub Inc.), alojamiento del campus virtual Moodle, test de nivel (Google), videoconferencia (Zoom y Google Meet), correo y almacenamiento, pagos (Stripe), mensajería (WhatsApp, de Meta) y estadísticas de visitas (Cloudflare Web Analytics, de Cloudflare Inc.).</p>
 <p>Algunos de estos proveedores pueden tratar datos fuera del Espacio Económico Europeo, por ejemplo en EE. UU. Lo hacen con las garantías del RGPD: Marco de Privacidad de Datos UE-EE. UU. o cláusulas contractuales tipo de la Comisión Europea.</p>
 <h2>5. Sus derechos</h2><p>Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar su consentimiento en cualquier momento, escribiendo a admin@virtual-english.com e indicando qué derecho ejerce. Si considera que no hemos atendido correctamente su solicitud, puede reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
 <h2>6. Seguridad</h2><p>Aplicamos medidas técnicas y organizativas adecuadas: acceso con contraseñas seguras, roles restringidos en Moodle, comunicaciones cifradas y copias de seguridad. Las clases no se graban salvo que se le informe previamente.</p>
-<h2 id="cookies">7. Cookies</h2><p>Esta web no instala cookies propias ni de terceros con fines de análisis o publicidad, por eso no le mostramos ningún aviso de cookies. La tipografía se sirve desde nuestro propio servidor. Si pulsa un enlace externo (Stripe, el test de nivel, WhatsApp, el campus o las redes sociales), esos servicios aplican sus propias políticas.</p><p>En la sección de ejercicios guardamos su mejor nota solo en su navegador, para mostrársela cuando vuelva. No la recibimos ni la compartimos, y puede borrarla desde los ajustes del navegador.</p>
+<h2 id="cookies">7. Cookies</h2><p>Esta web no instala cookies propias ni de terceros con fines de análisis o publicidad, por eso no le mostramos ningún aviso de cookies. Para saber cuántas visitas recibe la web usamos Cloudflare Web Analytics, que no usa cookies ni identifica a las personas: solo cuenta páginas vistas, de qué web llega la visita, el país y el tipo de dispositivo, de forma agregada. La tipografía se sirve desde nuestro propio servidor. Si pulsa un enlace externo (Stripe, el test de nivel, WhatsApp, el campus o las redes sociales), esos servicios aplican sus propias políticas.</p><p>En la sección de ejercicios guardamos su mejor nota solo en su navegador, para mostrársela cuando vuelva. No la recibimos ni la compartimos, y puede borrarla desde los ajustes del navegador.</p>
 <p class="small muted">Última actualización: 13 de diciembre de 2026.</p>
 </div></section>
 ''')
