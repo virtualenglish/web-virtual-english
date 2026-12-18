@@ -106,7 +106,7 @@ function render(c,st){
     else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+BASE+'img/'+s.img+'" alt="" loading="lazy"></div>'+(done?'<span class="vt-ok">✓</span>':'')+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="vt-ipa">'+esc(IPA[c][s.num-1][0])+'</span>':'');
     var sub=s.kind==='r'?'Repaso '+s.num:(s.kind==='f'?'Final':'Unit '+s.num);
     var info=s.tot?(done?'✓ Completada':s.dn+' de '+s.tot+' hechas'):s.acts+' actividades';
-    h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+secUrl(c,s.n)+'">'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.kind==='r'?s.name:s.name)+'</b><span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
+    h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+secUrl(c,s.n)+'">'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.kind==='r'?s.name:s.name)+'</b>'+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="ex">'+esc(IPA[c][s.num-1][1])+'</span>':'')+'<span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
   });
   h+='</div>';
   var box=document.createElement('div');box.className='vt';box.id='vt-root';box.innerHTML=h;
