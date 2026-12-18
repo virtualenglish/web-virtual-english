@@ -307,8 +307,8 @@ var RT_CSS='.rt2{font-family:"League Spartan",system-ui,sans-serif;color:#1b263b
 .rt2-w .md{display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffe9a8,#e0b23a);color:#6b4d00;font-weight:800;font-size:18px}\
 .rt2-w em{font-style:normal;font-size:11.5px;font-weight:700;color:#5b6678}.rt2-w span{font-size:13px;font-weight:700;line-height:1.2}\
 .rt2-w.dn{background:#f3f8f4;border-color:#cfe4d3}.rt2-w.dn:after{content:"✓";position:absolute;top:8px;right:8px;width:20px;height:20px;border-radius:50%;background:#2f8a5f;color:#fff;font-size:12px;display:grid;place-items:center}\
-.rt2-w.now{border-color:#1b263b;box-shadow:0 0 0 3px #b4d4b9}.rt2-w.now em{color:#1b263b}.rt2-w.now em:before{content:"▶ Esta semana · "}\
-.rt2-w.lk{opacity:.55}.rt2-tip{font-size:13px;color:#5b6678;background:#f6f8f7;border-radius:12px;padding:10px 12px;margin-top:6px}\
+.rt2-w.now{border-color:#1b263b;box-shadow:0 0 0 3px #b4d4b9}.rt2-w.now em{color:#1b263b}\
+.rt2-w.lk{opacity:.55}.vm-rt>div>.vm-btn{background:#b4d4b9!important;color:#1b263b!important;top:24px!important;right:24px!important;z-index:2;border:0!important}.rt2-tip{font-size:13px;color:#5b6678;background:#f6f8f7;border-radius:12px;padding:10px 12px;margin-top:6px}\
 @media(max-width:640px){.rt2-days{grid-template-columns:1fr}.rt2-wk{grid-template-columns:repeat(2,1fr)}.rt2-hd h3{font-size:20px}}';
 function rutaHtml(cid,md,el){
   var txt=(el.textContent||'').replace(/\s+/g,' ');
@@ -326,8 +326,8 @@ function rutaHtml(cid,md,el){
   var cards=wk.map(function(s,i){
     var cl=s.complete?' dn':(s===cur?' now':(s.locked?' lk':''));
     var pic=s.type==='r'?'<div class="md">R'+s.num+'</div>':(img?'<img src="'+esc(img(+cid,s.num))+'" alt="">':'<div class="md">'+s.num+'</div>');
-    var nm=s.type==='r'?'Repaso '+s.num:'Unit '+s.num+' · '+s.name;
-    return '<a class="rt2-w'+cl+'" href="'+M.cfg.wwwroot+'/course/view.php?id='+cid+'&section='+s.s.number+'">'+pic+'<em>Semana '+(i+1)+'</em><span>'+esc(nm)+'</span></a>';
+    var nm=s.type==='r'?'Repaso '+s.num+' · units '+revRng(s).replace('-','–'):'Unit '+s.num+' · '+s.name;
+    return '<a class="rt2-w'+cl+'" href="'+M.cfg.wwwroot+'/course/view.php?id='+cid+'&section='+s.s.number+'">'+pic+'<em>'+(s===cur?'▶ Esta semana':'Semana '+(i+1))+'</em><span>'+esc(nm)+'</span></a>';
   });
   var ms='';for(var k=0;k<cards.length;k+=4)ms+='<div class="rt2-mes"><small>MES '+(k/4+1)+'</small><div class="rt2-wk">'+cards.slice(k,k+4).join('')+'</div></div>';
   return '<style>'+RT_CSS+'</style><div class="rt2"><div class="rt2-hd"><small>🗓️ TU RUTA</small><h3>'+esc(ttl||(wk.length+' semanas'))+'</h3><p>'+esc(rm?rm[0].trim():'1 unidad por semana, a tu ritmo')+'</p>'+
