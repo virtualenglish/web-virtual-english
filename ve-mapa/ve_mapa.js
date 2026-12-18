@@ -376,6 +376,7 @@ function celebrate(cid,md){
 function run(){
   if(window.__vmRan)return;var cid=enabled();if(!cid)return;window.__vmRan=1;
   var n=+(new URLSearchParams(location.search).get('section')||0);
+  if(!n&&window.VE_CAMINO&&(VE_CAMINO.courses||[]).indexOf(cid)>=0)return;
   if(!n&&ls('vm_lista_'+cid)==='1'){
     var a=anchor();if(a){var b=document.createElement('div');b.style.cssText='text-align:right;margin:0 0 10px';b.innerHTML='<button style="border:0;background:#1b263b;color:#fff;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;font-family:League Spartan,system-ui,sans-serif">🗺️ Ver el curso como mapa</button>';b.firstChild.onclick=function(){ls('vm_lista_'+cid,'0');location.reload();};a.parentNode.insertBefore(b,a);}
     return;

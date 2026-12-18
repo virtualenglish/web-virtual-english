@@ -1,6 +1,6 @@
 /* VE CAMINO: camino con paradas (Donky 3D) en la portada del curso Tiempos verbales */
 (function(){
-var CFG=window.VE_CAMINO||{courses:[101]};
+var CFG=window.VE_CAMINO||{courses:[101]},CUR=0;
 var BASE=(function(){var s=document.currentScript&&document.currentScript.src;return s?s.replace(/[^\/]*$/,''):'';})();
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function unesc(s){var t=document.createElement('textarea');t.innerHTML=s;return t.value;}
@@ -9,7 +9,9 @@ function enabled(){var c=cid();if(!c||CFG.courses.indexOf(c)<0)return 0;if(docum
 function secNum(){var m=location.search.match(/[?&]section=(\d+)/);return m?+m[1]:0;}
 function getState(c){return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:c}}])}).then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});}
 function secUrl(c,n){return M.cfg.wwwroot+'/course/view.php?id='+c+'&section='+n;}
-function cap(s){s=s.toLowerCase();return s.charAt(0).toUpperCase()+s.slice(1);}
+function cap(s){s=s.toLowerCase();s=s.charAt(0).toUpperCase()+s.slice(1);s=s.replace(/([?!.]\s+)([a-z])/g,function(a,b,c){return b+c.toUpperCase();});return s.replace(/\bi('d)?\b/g,function(a){return a.toUpperCase().replace("'D","'d");}).replace(/\b(spain|espain|jess|l)\b/g,function(w){return w==='l'?'L':w.charAt(0).toUpperCase()+w.slice(1);});}
+function imgOf(c,num){return c===101?'tv_u'+('0'+num).slice(-2)+'.jpg':'pr'+c+'_u'+('0'+num).slice(-2)+'.jpg';}
+var HT={101:'Tu camino por los tiempos verbales',108:'Tu camino de pronunciación',109:'Tu camino de pronunciación avanzada'};
 var CSS='\
 .vt{font-family:"League Spartan",system-ui,sans-serif;color:#1b263b;margin:6px 0 24px}.vt *{box-sizing:border-box}.vt a{text-decoration:none!important}\
 .vt-hero{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:linear-gradient(120deg,#1b263b,#2c3e5c);color:#fff;border-radius:18px;padding:18px 22px}\
@@ -50,7 +52,7 @@ function parse(st){
   st.section.forEach(function(s){
     var n=+s.number;if(!n||s.visible===false)return;
     var t=unesc(s.title||''),m,kind,num,img,name;
-    if((m=t.match(/^UNIT\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='u';num=+m[1];name=cap(m[2]);img='tv_u'+('0'+num).slice(-2)+'.jpg';}
+    if((m=t.match(/^UNIT\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='u';num=+m[1];name=cap(m[2]);img=imgOf(CUR,num);}
     else if((m=t.match(/^REVIEW\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='r';num=+m[1];name=cap(m[2]);}
     else if(/FINAL/i.test(t)){kind='f';name='Examen final';img='tv_fin.jpg';}
     else return;
@@ -76,7 +78,7 @@ function render(c,st){
   st.section.forEach(function(s){
     var n=+s.number;if(!n||s.visible===false)return;
     var t=unesc(s.title||''),m,kind,num,img,name;
-    if((m=t.match(/^UNIT\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='u';num=+m[1];name=cap(m[2]);img='tv_u'+('0'+num).slice(-2)+'.jpg';}
+    if((m=t.match(/^UNIT\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='u';num=+m[1];name=cap(m[2]);img=imgOf(CUR,num);}
     else if((m=t.match(/^REVIEW\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='r';num=+m[1];name=cap(m[2]);}
     else if(/FINAL/i.test(t)){kind='f';name='Examen final';img='tv_fin.jpg';}
     else return;
@@ -89,7 +91,7 @@ function render(c,st){
   if(!stops.length)return;
   var cur=stops.filter(function(s){return s.tot&&s.dn<s.tot;})[0]||null;
   var tot=0,dn=0;stops.forEach(function(s){tot+=s.tot;dn+=s.dn;});var pc=tot?Math.round(dn*100/tot):0;
-  var h='<div class="vt-hero"><div class="rg" style="background:conic-gradient(#b4d4b9 0 '+pc+'%,rgba(255,255,255,.15) 0)"><b>'+pc+'%<small>del curso</small></b></div><div style="min-width:0;flex:1"><h3>Tu camino por los tiempos verbales</h3>'+
+  var h='<div class="vt-hero"><div class="rg" style="background:conic-gradient(#b4d4b9 0 '+pc+'%,rgba(255,255,255,.15) 0)"><b>'+pc+'%<small>del curso</small></b></div><div style="min-width:0;flex:1"><h3>'+esc(HT[c]||'Tu camino')+'</h3>'+
     (cur?'<p>Estás en: <b>'+esc(cur.kind==='u'?'Unit '+cur.num+' · '+cur.name:(cur.kind==='r'?'Repaso '+cur.num:'Examen final'))+'</b></p>':(tot&&dn===tot?'<p><b>¡Has terminado el curso! 🎉</b></p>':'<p>'+stops.filter(function(s){return s.kind==='u';}).length+' unidades, 4 repasos y un examen final</p>'))+
     '</div>'+(cur&&cur.nx?'<a class="go" href="'+esc(cur.nx.url)+'">Continuar ▶</a>':'')+'</div><div class="vt-path"><svg aria-hidden="true"></svg>';
   stops.forEach(function(s,i){
@@ -120,7 +122,7 @@ function layout(box){
   svg.innerHTML='<path d="'+d+'" fill="none" stroke="#c6d8cb" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>';
 }
 function run(){
-  if(window.__vtRan)return;var c=enabled();if(!c)return;window.__vtRan=1;
+  if(window.__vtRan)return;var c=enabled();if(!c)return;CUR=c;if(secNum()&&(CFG.home||[]).indexOf(c)>=0)return;window.__vtRan=1;
   if(!document.getElementById('vt-css')){var s=document.createElement('style');s.id='vt-css';s.textContent=CSS;document.head.appendChild(s);}
   var sn=secNum();if(sn)document.body.classList.add('vt-sec');getState(c).then(function(st){if(sn)renderSec(c,st,sn);else render(c,st);}).catch(function(e){if(window.console)console.warn('VE CAMINO',e);});
 }
