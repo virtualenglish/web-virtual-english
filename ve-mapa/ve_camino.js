@@ -9,7 +9,7 @@ function enabled(){var c=cid();if(!c||CFG.courses.indexOf(c)<0)return 0;if(docum
 function secNum(){var m=location.search.match(/[?&]section=(\d+)/);return m?+m[1]:0;}
 function getState(c){return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:c}}])}).then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});}
 function secUrl(c,n){return M.cfg.wwwroot+'/course/view.php?id='+c+'&section='+n;}
-function cap(s){s=s.toLowerCase();s=s.charAt(0).toUpperCase()+s.slice(1);s=s.replace(/([?!.]\s+)([a-z])/g,function(a,b,c){return b+c.toUpperCase();});return s.replace(/\bi('d)?\b/g,function(a){return a.toUpperCase().replace("'D","'d");}).replace(/\b(spain|espain|jess|l)\b/g,function(w){return w==='l'?'L':w.charAt(0).toUpperCase()+w.slice(1);});}
+function cap(s){s=s.toLowerCase();s=s.charAt(0).toUpperCase()+s.slice(1);s=s.replace(/([?!.]\s+)([a-z])/g,function(a,b,c){return b+c.toUpperCase();});return s.replace(/\bi('d)?\b/g,function(a){return a.toUpperCase().replace("'D","'d");}).replace(/\b(spain|espain|jess|english|l)\b/g,function(w){return w==='l'?'L':w.charAt(0).toUpperCase()+w.slice(1);});}
 function imgOf(c,num){return c===101?'tv_u'+('0'+num).slice(-2)+'.jpg':'pr'+c+'_u'+('0'+num).slice(-2)+'.jpg';}
 var HT={101:'Tu camino por los tiempos verbales',108:'Tu camino de pronunciación',109:'Tu camino de pronunciación avanzada'};
 var CSS='\
