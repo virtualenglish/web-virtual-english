@@ -118,11 +118,10 @@ function openInfo(c,s){
   var vid=s.info.filter(function(x){return x.module==='label';})[0],gd=s.info.filter(function(x){return x.module==='page';})[0],pdf=s.info.filter(function(x){return x.module==='url'||x.module==='resource';})[0];
   var w=document.createElement('div');w.className='vt-inf';
   var h='<div><button class="x">Cerrar ✕</button><div class="hd"><img src="'+IMGX+'ex_info.jpg" alt=""><div><small>EMPIEZA AQUÍ</small><h3>Información del examen</h3><p>'+esc(NAMEX[c]?NAMEX[c]+' · ':'')+'formato, partes, puntuación y consejos</p></div></div>';
-  if(vid)h+='<div class="vd" id="vt-inf-vd"></div>';
   h+='<div class="cs">';
   if(gd)h+='<a class="cd'+(isDone(gd)?' dn':'')+'" href="'+esc(gd.url)+'"><i style="background:#e3ecf7">🧭</i><div><b>Guía del examen</b><span>Formato, partes, tiempos y consejos</span></div></a>';
   if(pdf)h+='<a class="cd'+(isDone(pdf)?' dn':'')+'" href="'+esc(pdf.url)+'" target="_blank" rel="noopener"><i style="background:#e6f1e8">📘</i><div><b>Guía en PDF</b><span>Descárgala y tenla siempre a mano</span></div></a>';
-  h+='</div></div>';w.innerHTML=h;
+  h+='</div>'+(vid?'<div class="vd" id="vt-inf-vd" style="margin:16px 0 0"></div>':'')+'</div>';w.innerHTML=h;
   if(vid){var el=document.getElementById('module-'+vid.id),bx=w.querySelector('#vt-inf-vd');if(el){var cc=el.querySelector('.no-overflow,.contentwithoutlink,.activity-altcontent')||el;bx.appendChild(cc.cloneNode(true));}else bx.remove();}
   w.addEventListener('click',function(e){if(e.target===w||e.target.closest('.x')){[].forEach.call(w.querySelectorAll('video'),function(v){v.pause();});w.remove();}});
   document.body.appendChild(w);
