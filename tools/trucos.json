@@ -2767,11 +2767,315 @@
   "duration": 60
  },
  {
-  "slug": "",
+  "slug": "pick-up-significados",
   "level": "C2",
   "cat": "Vocabulario",
-  "title": "Phrasal verbs con muchos significados",
-  "hook": "'Pick up' tiene al menos 5 significados"
+  "title": "Pick up: 5 significados",
+  "short": "Pick up",
+  "hook": "'Pick up' tiene al menos 5 significados",
+  "date": "2026-12-18",
+  "voice": "Sulafat",
+  "seo_title": "Pick up en inglés: 5 significados que usan los nativos (C2)",
+  "desc": "«Pick up» no es solo recoger: también es aprender de oído, mejorar, coger el teléfono o retomar algo. El truco para acertar siempre y un ejercicio con frases reales. Nivel C2.",
+  "intro": "Un phrasal verb, cinco significados. El truco: piensa en la idea de «levantar algo que estaba abajo o parado» y el contexto hará el resto.",
+  "rules": [
+   {
+    "h": "Recoger (a alguien o algo)",
+    "t": "El significado básico: ir a buscar a una persona o recoger un objeto. También comprar algo de paso.",
+    "ex": "I'll pick you up at eight. · Can you pick up some milk on your way home?"
+   },
+   {
+    "h": "Aprender sin estudiar",
+    "t": "Aprender algo de oído o con la práctica, sin clases: un idioma, un acento, una costumbre.",
+    "ex": "She picked up Italian while living in Rome."
+   },
+   {
+    "h": "Mejorar, reactivarse",
+    "t": "Sin complemento: la economía, las ventas, el tiempo o el viento «se animan».",
+    "ex": "Sales usually pick up before Christmas."
+   },
+   {
+    "h": "Retomar y coger el teléfono",
+    "t": "Pick up where we left off = seguir donde lo dejamos. Pick up (the phone) = contestar una llamada.",
+    "ex": "Let's pick up where we left off. · He never picks up."
+   }
+  ],
+  "quiz": [
+   {
+    "p": "«Aprendió algo de alemán cuando trabajaba en Berlín.»",
+    "o": [
+     "He picked up some German while working in Berlin.",
+     "He picked some German while working in Berlin.",
+     "He picked German up studying in Berlin."
+    ],
+    "a": 0,
+    "w": "Aprender sin clases, de oído = pick up (con up)."
+   },
+   {
+    "p": "Business was slow in January, but it's starting to ___ now.",
+    "o": [
+     "pick on",
+     "pick up",
+     "pick out"
+    ],
+    "a": 1,
+    "w": "Sin complemento, pick up = mejorar, reactivarse."
+   },
+   {
+    "p": "I called her three times, but she didn't ___.",
+    "o": [
+     "pick up",
+     "pick it",
+     "take up"
+    ],
+    "a": 0,
+    "w": "Contestar el teléfono = pick up (the phone)."
+   },
+   {
+    "p": "«Mañana seguimos donde lo dejamos.»",
+    "o": [
+     "Tomorrow we'll pick up where we left off.",
+     "Tomorrow we'll follow where we left it.",
+     "Tomorrow we'll pick it where we stopped."
+    ],
+    "a": 0,
+    "w": "Retomar algo = pick up where we left off."
+   },
+   {
+    "p": "Can you pick ___ at the station? (a mí)",
+    "o": [
+     "up me",
+     "me up"
+    ],
+    "a": 1,
+    "w": "Con un pronombre, va en medio: pick me up, pick it up."
+   }
+  ],
+  "cta": {
+   "h": "¿Vas a por el C2?",
+   "t": "Curso General English C2 a tu ritmo, o el curso Cambridge C2 Proficiency con tests tipo examen.",
+   "btn": "Curso C2 · 89 €",
+   "href": "@/cursos-online/#c2",
+   "btn2": "Preparar el examen",
+   "href2": "@/examenes/"
+  },
+  "video": {
+   "cta": "Domina el C2",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pick up*: 5 significados"
+      },
+      {
+       "k": "sub",
+       "v": "Phrasal verbs · C2",
+       "at": 1
+      }
+     ],
+     "say": [
+      "¿Crees que pick up solo significa recoger? Pues tiene, como mínimo, cinco significados distintos.",
+      "Y los nativos usan los cinco a diario, sin pensarlo."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Recoger",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I'll *pick you up* at eight.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Te recojo a las ocho.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Uno: recoger a alguien, o hacer una compra de paso.",
+      {
+       "t": "I'll pick you up at eight.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Aprender *de oído*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "She *picked up* Italian in Rome.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Aprendió italiano en Roma, sin clases.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Dos: aprender un idioma sin hacer cursos, solo escuchando a la gente.",
+      {
+       "t": "She picked up Italian in Rome.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Mejorar",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "Sales *pick up* before Christmas.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Las ventas se animan antes de Navidad.",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Tres: mejorar o animarse, como las ventas en diciembre.",
+      {
+       "t": "Sales pick up before Christmas.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "note",
+       "v": "4 · coger el teléfono",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "He never *picks up*.",
+       "at": 1
+      },
+      {
+       "k": "note",
+       "v": "5 · retomar",
+       "at": 2
+      },
+      {
+       "k": "ex",
+       "v": "Let's *pick up* where we left off.",
+       "at": 3
+      }
+     ],
+     "say": [
+      "Cuatro: coger el teléfono.",
+      {
+       "t": "He never picks up.",
+       "en": true
+      },
+      "Y cinco: retomar una conversación donde la dejaste.",
+      {
+       "t": "Let's pick up where we left off.",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "Levantar algo que estaba *parado*",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "el contexto decide el *significado*",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: piensa siempre en levantar algo que estaba abajo o parado.",
+      "Una persona, un idioma, las ventas, el teléfono... el contexto hace el resto."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Aprendió algo de alemán trabajando en Berlín",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "He *picked up* some German working in Berlin.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: aprendió algo de alemán trabajando en Berlín?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "He picked up some German working in Berlin.",
+       "en": true
+      },
+      "Aprender de oído: pick up."
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Sube al C2 con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 85
  },
  {
   "slug": "",
