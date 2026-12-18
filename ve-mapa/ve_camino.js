@@ -8,7 +8,7 @@ function cid(){var b=document.body;if(!b||!/\bpath-course-view\b/.test(b.classNa
 function enabled(){var c=cid();if(!c||CFG.courses.indexOf(c)<0)return 0;if(/[?&]section=/.test(location.search))return 0;if(document.body.classList.contains('editing'))return 0;return c;}
 function getState(c){return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:c}}])}).then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});}
 function secUrl(c,n){return M.cfg.wwwroot+'/course/view.php?id='+c+'&section='+n;}
-function cap(s){s=s.toLowerCase().replace(/(^|[\s(,&\/-])([a-z])/g,function(a,b,c){return b+c.toUpperCase();});return s.replace(/\b(And|Or|To|In|Of|The|All)\b/g,function(w){return w.toLowerCase();}).replace(/^./,function(x){return x.toUpperCase();});}
+function cap(s){s=s.toLowerCase();return s.charAt(0).toUpperCase()+s.slice(1);}
 var CSS='\
 .vt{font-family:"League Spartan",system-ui,sans-serif;color:#1b263b;margin:6px 0 24px}.vt *{box-sizing:border-box}.vt a{text-decoration:none!important}\
 .vt-hero{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:linear-gradient(120deg,#1b263b,#2c3e5c);color:#fff;border-radius:18px;padding:18px 22px}\
@@ -54,7 +54,7 @@ function render(c,st){
   if(!stops.length)return;
   var cur=stops.filter(function(s){return s.tot&&s.dn<s.tot;})[0]||null;
   var tot=0,dn=0;stops.forEach(function(s){tot+=s.tot;dn+=s.dn;});var pc=tot?Math.round(dn*100/tot):0;
-  var h='<div class="vt-hero"><div class="rg" style="background:conic-gradient(#b4d4b9 0 '+pc+'%,rgba(255,255,255,.15) 0)"><b>'+pc+'%<small>del curso</small></b></div><div style="min-width:0"><h3>Tu camino por los tiempos verbales</h3>'+
+  var h='<div class="vt-hero"><div class="rg" style="background:conic-gradient(#b4d4b9 0 '+pc+'%,rgba(255,255,255,.15) 0)"><b>'+pc+'%<small>del curso</small></b></div><div style="min-width:0;flex:1"><h3>Tu camino por los tiempos verbales</h3>'+
     (cur?'<p>Estás en: <b>'+esc(cur.kind==='u'?'Unit '+cur.num+' · '+cur.name:(cur.kind==='r'?'Repaso '+cur.num:'Examen final'))+'</b></p>':(tot&&dn===tot?'<p><b>¡Has terminado el curso! 🎉</b></p>':'<p>'+stops.filter(function(s){return s.kind==='u';}).length+' unidades, 4 repasos y un examen final</p>'))+
     '</div>'+(cur&&cur.nx?'<a class="go" href="'+esc(cur.nx.url)+'">Continuar ▶</a>':'')+'</div><div class="vt-path"><svg aria-hidden="true"></svg>';
   stops.forEach(function(s,i){
