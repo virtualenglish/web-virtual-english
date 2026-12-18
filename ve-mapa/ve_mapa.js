@@ -17,6 +17,7 @@ function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorag
 function sentence(t){t=String(t).toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1);}
 
 function enabled(){
+  if(!/\/course\/view\.php$/.test(location.pathname))return false;
   if(!/^page-course-view-/.test(document.body.id||''))return false;
   if(document.body.classList.contains('editing'))return false;
   var cid=+(window.M&&M.cfg&&M.cfg.courseId)||0;

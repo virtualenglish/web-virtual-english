@@ -6,6 +6,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 function title(){var h=document.querySelector('.page-header-headings h1, #page-header h1');return h?h.textContent.trim():'';}
 function sec0(){return document.getElementById('section-0');}
 function enabled(){
+  if(!/\/course\/view\.php$/.test(location.pathname))return false;
   if(!/^page-course-view-/.test(document.body.id||''))return false;
   if(document.body.classList.contains('editing'))return false;
   if(new URLSearchParams(location.search).get('section'))return false;

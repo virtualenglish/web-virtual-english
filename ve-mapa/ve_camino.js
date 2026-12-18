@@ -6,7 +6,7 @@ var CFG=window.VE_CAMINO||{courses:[101]},CUR=0;
 var BASE=(function(){var s=document.currentScript&&document.currentScript.src;return s?s.replace(/[^\/]*$/,''):'';})();
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function unesc(s){var t=document.createElement('textarea');t.innerHTML=s;return t.value;}
-function cid(){var b=document.body;if(!b||!/\bpath-course-view\b/.test(b.className))return 0;var m=b.className.match(/\bcourse-(\d+)\b/);return m?+m[1]:0;}
+function cid(){var b=document.body;if(!b||!/\bpath-course-view\b/.test(b.className)||!/\/course\/view\.php$/.test(location.pathname))return 0;var m=b.className.match(/\bcourse-(\d+)\b/);return m?+m[1]:0;}
 function enabled(){var c=cid();if(!c||CFG.courses.indexOf(c)<0)return 0;if(document.body.classList.contains('editing'))return 0;return c;}
 function secNum(){var m=location.search.match(/[?&]section=(\d+)/);return m?+m[1]:0;}
 function getState(c){return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:c}}])}).then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});}

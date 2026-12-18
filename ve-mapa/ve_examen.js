@@ -32,6 +32,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
 function isAdmin(){return !!document.querySelector('a[href*="/admin/search.php"],a[href$="/admin/index.php"]');}
 function enabled(){
+  if(!/\/course\/view\.php$/.test(location.pathname))return false;
   if(!/^page-course-view-/.test(document.body.id||''))return false;
   if(document.body.classList.contains('editing'))return false;
   var cid=+(window.M&&M.cfg&&M.cfg.courseId)||0;
