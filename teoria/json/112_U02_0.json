@@ -1,0 +1,38 @@
+{
+ "intro": "Identificaciones oficiales imprescindibles para trabajar en el extranjero:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "País",
+    "Número oficial"
+   ],
+   "rows": [
+    [
+     "Reino Unido",
+     "<b>National Insurance number</b>"
+    ],
+    [
+     "Irlanda",
+     "<b>PPS number</b>"
+    ]
+   ]
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "How do I apply for a National Insurance number?",
+     "ipa": "",
+     "note": "Pregunta cómo solicitarlo"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Sin este número no puedes cobrar bien."
+  }
+ ],
+ "h": "Los números oficiales",
+ "orig": "En Reino Unido necesitas un <b>National Insurance number</b>; en Irlanda, el <b>PPS number</b>. Sin él no puedes cobrar bien. Pregunta: <i>How do I apply for a National Insurance number?</i>"
+}

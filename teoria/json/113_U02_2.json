@@ -1,0 +1,32 @@
+{
+ "intro": "Claves para entender la cuenta y el momento de pagar.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "En inglés",
+    "Uso"
+   ],
+   "rows": [
+    [
+     "<b>The check</b>",
+     "La cuenta (no <i>the bill</i>)"
+    ],
+    [
+     "<i>Are you paying together or separately?</i>",
+     "¿Pagáis juntos o por separado?"
+    ],
+    [
+     "<i>A five, a ten, a twenty</i>",
+     "Billetes (de 5, 10 o 20)"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Te traen el ticket para escribir la propina y firmar."
+  }
+ ],
+ "h": "Pagar",
+ "orig": "En la cuenta (<b>the check</b>, no <i>the bill</i>) te preguntarán <i>Are you paying together or separately?</i> Te traen el ticket para escribir la propina y firmar. Billetes: <i>a five, a ten, a twenty</i>."
+}

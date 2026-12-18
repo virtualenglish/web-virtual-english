@@ -1,0 +1,32 @@
+{
+ "intro": "Frases esenciales para cobrar y resolver incidencias con el datáfono:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Momento",
+    "Frase"
+   ],
+   "rows": [
+    [
+     "Decir el importe",
+     "<i>That's eight pounds forty, please.</i>"
+    ],
+    [
+     "Preguntar cómo pagan",
+     "<i>Card or cash?</i>"
+    ],
+    [
+     "Ofrecer el recibo",
+     "<i>Would you like a receipt?</i>"
+    ],
+    [
+     "Si el datáfono falla",
+     "<i>Sorry, the card machine isn't working. Have you got cash?</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Cobrar",
+ "orig": "<i>That's eight pounds forty, please.</i>, <i>Card or cash?</i>, <i>Would you like a receipt?</i> Si el datáfono falla: <i>Sorry, the card machine isn't working. Have you got cash?</i>"
+}

@@ -1,0 +1,28 @@
+{
+ "intro": "Fórmulas clave para pedir lo que necesites en la recepción del hotel:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Frase"
+   ],
+   "rows": [
+    [
+     "Para pedir",
+     "<i>Could I have some extra towels?</i>"
+    ],
+    [
+     "Para pedir",
+     "<i>Could you call me a taxi?</i>"
+    ],
+    [
+     "Para dejar las maletas tras el <i>check-out</i>",
+     "<i>Can I leave my luggage here?</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Pedir cosas",
+ "orig": "Para pedir: <i>Could I have some extra towels?</i>, <i>Could you call me a taxi?</i> Para dejar las maletas tras el check-out: <i>Can I leave my luggage here?</i>"
+}

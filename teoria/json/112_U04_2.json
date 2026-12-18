@@ -1,0 +1,34 @@
+{
+ "intro": "",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    "<b>Escucha</b>.",
+    "<b>Discúlpate</b>.",
+    "<b>Ofrece una solución</b>."
+   ]
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "I'm so sorry about that. Let me get you another one.",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "I'll get the manager.",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Nunca discutas con el cliente."
+  }
+ ],
+ "h": "Las quejas",
+ "orig": "Escucha, discúlpate y ofrece una solución: <i>I'm so sorry about that. Let me get you another one.</i> o <i>I'll get the manager.</i> Nunca discutas con el cliente."
+}

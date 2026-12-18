@@ -1,0 +1,32 @@
+{
+ "intro": "Frases clave para comprar entradas y pedir información en atracciones turísticas:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Frase en inglés"
+   ],
+   "rows": [
+    [
+     "Pedir entradas",
+     "<b>Two adults, please.</b>"
+    ],
+    [
+     "Preguntar por descuentos",
+     "<b>Is there a student discount?</b>"
+    ],
+    [
+     "Consultar horarios",
+     "<b>What time does it close?</b>"
+    ],
+    [
+     "Visitas guiadas",
+     "<b>Is there a guided tour in Spanish?</b>"
+    ]
+   ]
+  }
+ ],
+ "h": "Entradas y visitas",
+ "orig": "<i>Two adults, please.</i> Pregunta por descuentos: <i>Is there a student discount?</i>, y por los horarios: <i>What time does it close?</i>, <i>Is there a guided tour in Spanish?</i>"
+}

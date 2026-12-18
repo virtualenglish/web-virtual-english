@@ -1,0 +1,31 @@
+{
+ "intro": "Frases útiles para organizar los planes y gastos con tus amigos:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Let's split the cost.",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Who's booking the tickets?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "I'll pay you back tomorrow.",
+     "ipa": "",
+     "note": "Te lo devuelvo mañana"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Y al final del curso: <i>I'll miss you! Come and visit me in Spain.</i>"
+  }
+ ],
+ "h": "Organizar un viaje en grupo",
+ "orig": "<i>Let's split the cost.</i>, <i>Who's booking the tickets?</i>, <i>I'll pay you back tomorrow.</i> (te lo devuelvo mañana). Y al final del curso: <i>I'll miss you! Come and visit me in Spain.</i>"
+}

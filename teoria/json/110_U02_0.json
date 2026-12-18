@@ -1,0 +1,32 @@
+{
+ "intro": "En el mostrador te pedirán el pasaporte. Vocabulario y frases clave para facturar:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Are you checking any bags?",
+     "ipa": "",
+     "note": "¿Llevas equipaje para facturar?"
+    },
+    {
+     "w": "hand luggage",
+     "ipa": "",
+     "note": "Equipaje de mano"
+    },
+    {
+     "w": "boarding pass",
+     "ipa": "",
+     "note": "Tarjeta de embarque"
+    },
+    {
+     "w": "Could I have a window seat?",
+     "ipa": "",
+     "note": "Para pedir sitio (asiento de ventana)"
+    }
+   ]
+  }
+ ],
+ "h": "Facturar (check in)",
+ "orig": "En el mostrador te pedirán el pasaporte y si llevas equipaje para facturar: <i>Are you checking any bags?</i> Equipaje de mano es <b>hand luggage</b> y la tarjeta de embarque, <b>boarding pass</b>. Puedes pedir sitio: <i>Could I have a window seat?</i>"
+}

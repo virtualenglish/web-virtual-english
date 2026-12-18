@@ -1,0 +1,27 @@
+{
+ "intro": "Dos rasgos clave de la pronunciación americana que notarás al escuchar:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Caso",
+    "Cómo suena",
+    "Ejemplos"
+   ],
+   "rows": [
+    [
+     "<b>t</b> entre vocales",
+     "Casi como una <b>d</b> suave",
+     "<i>water</i> («wáder»), <i>better</i> («béder»)"
+    ],
+    [
+     "La <b>r</b>",
+     "Siempre se pronuncia",
+     "<i>car</i>, <i>here</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Cómo suenan",
+ "orig": "La <b>t</b> entre vocales suena casi como una <b>d</b> suave: <i>water</i> suena «wáder», <i>better</i> «béder». Y la <b>r</b> siempre se pronuncia: <i>car</i>, <i>here</i>."
+}

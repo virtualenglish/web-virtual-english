@@ -1,0 +1,36 @@
+{
+ "intro": "En la <b>freshers' week</b> (semana de bienvenida) hay tours del campus.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "library",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "lecture hall",
+     "ipa": "",
+     "note": "aula grande"
+    },
+    {
+     "w": "students' union",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "canteen",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Para pedir ayuda: <i>Sorry, I'm new here. Where's the library?</i>"
+  }
+ ],
+ "h": "Orientarte",
+ "orig": "En la <b>freshers' week</b> (semana de bienvenida) hay tours del campus. Palabras útiles: <b>library</b>, <b>lecture hall</b> (aula grande), <b>students' union</b>, <b>canteen</b>. Para pedir ayuda: <i>Sorry, I'm new here. Where's the library?</i>"
+}

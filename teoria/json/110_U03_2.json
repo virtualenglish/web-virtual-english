@@ -1,0 +1,32 @@
+{
+ "intro": "Frases imprescindibles para moverte en taxi y transporte público:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Could you take me to...?",
+     "ipa": "",
+     "note": "Al taxista"
+    },
+    {
+     "w": "Keep the change",
+     "ipa": "",
+     "note": "Para pagar: quédese el cambio"
+    },
+    {
+     "w": "Which bus goes to...?",
+     "ipa": "",
+     "note": "Para preguntar el transporte"
+    },
+    {
+     "w": "Where do I change?",
+     "ipa": "",
+     "note": "Dónde hago transbordo"
+    }
+   ]
+  }
+ ],
+ "h": "Taxi y direcciones",
+ "orig": "Al taxista: <i>Could you take me to...?</i> y para pagar: <i>Keep the change</i> (quédese el cambio). Para preguntar el transporte: <i>Which bus goes to...?</i>, <i>Where do I change?</i> (dónde hago transbordo)."
+}

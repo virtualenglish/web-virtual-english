@@ -1,0 +1,32 @@
+{
+ "intro": "Comunica tus necesidades y gestiona la cuenta con soltura:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Expresión útil"
+   ],
+   "rows": [
+    [
+     "Avisa siempre (alergias)",
+     "<i>I'm allergic to nuts</i>"
+    ],
+    [
+     "Avisa siempre (gluten)",
+     "<i>Is this gluten-free?</i>"
+    ],
+    [
+     "Para pagar",
+     "<i>Could we have the bill, please?</i> (en EE. UU. <i>check</i>)"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En Reino Unido la propina suele ser un 10 % y a veces ya viene en la cuenta (<i>service charge</i>)."
+  }
+ ],
+ "h": "Alergias, cuenta y propina",
+ "orig": "Avisa siempre: <i>I'm allergic to nuts</i> o <i>Is this gluten-free?</i> Para pagar: <i>Could we have the bill, please?</i> (en EE. UU. <i>check</i>). En Reino Unido la propina suele ser un 10 % y a veces ya viene en la cuenta (<i>service charge</i>)."
+}

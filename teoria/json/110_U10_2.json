@@ -1,0 +1,36 @@
+{
+ "intro": "Frases clave para hacer planes y mantener el contacto:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Do you fancy a drink later?",
+     "ipa": "",
+     "note": "¿Te apetece...?"
+    },
+    {
+     "w": "Shall we meet at seven?",
+     "ipa": "",
+     "note": "¿Quedamos a las siete?"
+    },
+    {
+     "w": "Can I add you on Instagram?",
+     "ipa": "",
+     "note": "¿Te agrego en Instagram?"
+    },
+    {
+     "w": "Let's keep in touch!",
+     "ipa": "",
+     "note": "¡Seguimos en contacto!"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En el pub, cada uno paga una ronda: <i>It's my round!</i>"
+  }
+ ],
+ "h": "Quedar y despedirte",
+ "orig": "<i>Do you fancy a drink later?</i> (¿te apetece...?), <i>Shall we meet at seven?</i>, <i>Let's keep in touch!</i>, <i>Can I add you on Instagram?</i> En el pub, cada uno paga una ronda: <i>It's my round!</i>"
+}

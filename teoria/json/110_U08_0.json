@@ -1,0 +1,31 @@
+{
+ "intro": "Formas habituales de expresar qué te pasa y tus síntomas:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "I've got...",
+     "title": "Con I've got",
+     "desc": "Para nombrar dolencias y síntomas",
+     "ex": [
+      "<i>I've got a headache</i> (dolor de cabeza)",
+      "<i>a sore throat</i> (dolor de garganta)",
+      "<i>a temperature</i> (fiebre)",
+      "<i>a cold</i> (resfriado)"
+     ]
+    },
+    {
+     "tag": "...hurts",
+     "title": "Con hurts",
+     "desc": "Para indicar la parte que te duele",
+     "ex": [
+      "<i>My back hurts.</i>"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Decir qué te pasa",
+ "orig": "Con <b>I've got</b>: <i>I've got a headache</i> (dolor de cabeza), <i>a sore throat</i> (dolor de garganta), <i>a temperature</i> (fiebre), <i>a cold</i> (resfriado). Con <b>hurts</b>: <i>My back hurts.</i>"
+}

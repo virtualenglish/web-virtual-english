@@ -1,0 +1,32 @@
+{
+ "intro": "Frase de presentación y términos clave para tu primer día:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Hi, I'm Marta, I'm new. I'm starting today.",
+     "ipa": "",
+     "note": "presentación"
+    },
+    {
+     "w": "colleagues",
+     "ipa": "",
+     "note": "compañeros"
+    },
+    {
+     "w": "workmates",
+     "ipa": "",
+     "note": "compañeros (más informal)"
+    },
+    {
+     "w": "manager / supervisor",
+     "ipa": "",
+     "note": "jefe directo"
+    }
+   ]
+  }
+ ],
+ "h": "Presentarte",
+ "orig": "<i>Hi, I'm Marta, I'm new. I'm starting today.</i> Los compañeros son <b>colleagues</b> o, más informal, <b>workmates</b>. El jefe directo es tu <b>manager</b> o <b>supervisor</b>."
+}

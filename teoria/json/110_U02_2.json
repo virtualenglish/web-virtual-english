@@ -1,0 +1,41 @@
+{
+ "intro": "Palabras clave que debes reconocer en los avisos del aeropuerto:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Gate",
+     "ipa": "",
+     "note": "puerta"
+    },
+    {
+     "w": "Boarding",
+     "ipa": "",
+     "note": "embarque"
+    },
+    {
+     "w": "Delayed",
+     "ipa": "",
+     "note": "con retraso"
+    },
+    {
+     "w": "Cancelled",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Final call",
+     "ipa": "",
+     "note": "última llamada"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si oyes tu número de vuelo y <i>final call</i>, ¡corre!"
+  }
+ ],
+ "h": "Los avisos",
+ "orig": "Las palabras clave son <b>gate</b> (puerta), <b>boarding</b> (embarque), <b>delayed</b> (con retraso), <b>cancelled</b> y <b>final call</b> (última llamada). Si oyes tu número de vuelo y <i>final call</i>, ¡corre!"
+}

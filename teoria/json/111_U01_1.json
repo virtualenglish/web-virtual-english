@@ -1,0 +1,44 @@
+{
+ "intro": "Vocabulario y preguntas clave sobre llaves y normas al llegar a la residencia:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "UK",
+     "title": "Halls of residence",
+     "desc": "Residencia universitaria en Reino Unido",
+     "ex": []
+    },
+    {
+     "tag": "EE. UU.",
+     "title": "Dorm",
+     "desc": "Residencia universitaria en Estados Unidos",
+     "ex": []
+    }
+   ]
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Where do I pick up my keys?",
+     "ipa": "",
+     "note": "Para preguntar por las llaves"
+    },
+    {
+     "w": "Is there a laundry room?",
+     "ipa": "",
+     "note": "Para preguntar por la lavandería"
+    },
+    {
+     "w": "Are guests allowed to stay overnight?",
+     "ipa": "",
+     "note": "Normas sobre invitados que se quedan a dormir"
+    }
+   ]
+  }
+ ],
+ "h": "La residencia",
+ "orig": "En la residencia (<b>halls of residence</b> en UK, <b>dorm</b> en EE. UU.) preguntarás por las llaves y las normas: <i>Where do I pick up my keys?</i>, <i>Is there a laundry room?</i>, <i>Are guests allowed to stay overnight?</i>"
+}

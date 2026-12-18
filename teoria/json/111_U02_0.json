@@ -1,0 +1,37 @@
+{
+ "intro": "Vocabulario clave para entender el formato de las clases y entregas:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Lecture",
+     "ipa": "",
+     "note": "Clase magistral"
+    },
+    {
+     "w": "Seminar / Tutorial",
+     "ipa": "",
+     "note": "Grupo pequeño donde se debate"
+    },
+    {
+     "w": "Office hours",
+     "ipa": "",
+     "note": "Horas de tutoría de los profesores"
+    },
+    {
+     "w": "Essay / Assignment",
+     "ipa": "",
+     "note": "Un trabajo"
+    },
+    {
+     "w": "Deadline",
+     "ipa": "",
+     "note": "Fecha de entrega"
+    }
+   ]
+  }
+ ],
+ "h": "Tipos de clase",
+ "orig": "<b>Lecture</b> es la clase magistral; <b>seminar</b> o <b>tutorial</b>, el grupo pequeño donde se debate. Los profesores tienen <b>office hours</b> (horas de tutoría). Un trabajo es un <b>essay</b> o <b>assignment</b> y la fecha de entrega, la <b>deadline</b>."
+}

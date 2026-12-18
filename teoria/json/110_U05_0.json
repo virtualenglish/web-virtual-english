@@ -1,0 +1,28 @@
+{
+ "intro": "Frases clave para pedir mesa o confirmar tu reserva al llegar al restaurante:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Frase"
+   ],
+   "rows": [
+    [
+     "Al llegar",
+     "<i>A table for two, please.</i>"
+    ],
+    [
+     "Si has reservado",
+     "<i>We have a booking for eight o'clock.</i>"
+    ],
+    [
+     "Te preguntarán",
+     "<i>Inside or outside?</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Reservar y llegar",
+ "orig": "Al llegar: <i>A table for two, please.</i> Si has reservado: <i>We have a booking for eight o'clock.</i> Te preguntarán <i>Inside or outside?</i>"
+}

@@ -1,0 +1,41 @@
+{
+ "intro": "Vocabulario clave para abrir tu cuenta y gestionar tu sueldo:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "I'd like to open a current account.",
+     "ipa": "",
+     "note": "abrir una cuenta corriente"
+    },
+    {
+     "w": "ID",
+     "ipa": "",
+     "note": "documento de identidad"
+    },
+    {
+     "w": "proof of address",
+     "ipa": "",
+     "note": "justificante de domicilio"
+    },
+    {
+     "w": "payslip",
+     "ipa": "",
+     "note": "nómina"
+    },
+    {
+     "w": "weekly / monthly",
+     "ipa": "",
+     "note": "el sueldo se cobra semanal o mensualmente"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Te pedirán <b>ID</b> y <b>proof of address</b> al abrir tu <i>current account</i>."
+  }
+ ],
+ "h": "El banco",
+ "orig": "<i>I'd like to open a current account.</i> (cuenta corriente). Te pedirán <b>ID</b> y <b>proof of address</b>. La nómina es <b>payslip</b> y el sueldo se cobra <i>weekly</i> o <i>monthly</i>."
+}

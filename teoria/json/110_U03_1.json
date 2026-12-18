@@ -1,0 +1,31 @@
+{
+ "intro": "Diferencias al pedir billetes según el país y cómo pagar el transporte:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Trayecto",
+    "Reino Unido",
+    "Estados Unidos"
+   ],
+   "rows": [
+    [
+     "Solo ida",
+     "<b>Single</b>",
+     "<i>one-way</i>"
+    ],
+    [
+     "Ida y vuelta",
+     "<b>Return</b>",
+     "<i>round trip</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En Londres se paga el metro (<b>the Tube</b>) con la tarjeta sin contacto: <i>Can I pay by card?</i>"
+  }
+ ],
+ "h": "Comprar billetes",
+ "orig": "<b>Single</b> es solo ida y <b>return</b> ida y vuelta (en Estados Unidos <i>one-way</i> y <i>round trip</i>). En Londres se paga el metro (<b>the Tube</b>) con la tarjeta sin contacto: <i>Can I pay by card?</i>"
+}

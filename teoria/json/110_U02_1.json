@@ -1,0 +1,31 @@
+{
+ "intro": "En el control te darán órdenes directas y cortas:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Put your liquids in a plastic bag",
+     "ipa": "",
+     "note": "Pon tus líquidos en una bolsa de plástico"
+    },
+    {
+     "w": "Take off your belt",
+     "ipa": "",
+     "note": "Quítate el cinturón"
+    },
+    {
+     "w": "Is this your bag?",
+     "ipa": "",
+     "note": "¿Es esta tu bolsa?"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Recuerda que los líquidos deben ir en envases de 100 ml como máximo."
+  }
+ ],
+ "h": "El control de seguridad",
+ "orig": "Te dirán órdenes cortas: <i>Put your liquids in a plastic bag</i>, <i>Take off your belt</i>, <i>Is this your bag?</i> Los líquidos van en envases de 100 ml como máximo."
+}

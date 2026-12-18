@@ -1,0 +1,32 @@
+{
+ "intro": "En EE. UU. la propina (<b>tip</b>) es casi obligatoria. Estas son las referencias habituales:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Servicio",
+    "Propina habitual"
+   ],
+   "rows": [
+    [
+     "Restaurantes",
+     "18-22 %"
+    ],
+    [
+     "Bares",
+     "1-2 dólares por bebida"
+    ],
+    [
+     "Taxis",
+     "15-20 %"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Mira siempre si ya viene incluida en la cuenta: <i>gratuity included</i>."
+  }
+ ],
+ "h": "Las propinas",
+ "orig": "En EE. UU. la propina (<b>tip</b>) es casi obligatoria: un 18-22 % en restaurantes, 1-2 dólares por bebida en un bar y un 15-20 % en taxis. Mira si ya viene incluida: <i>gratuity included</i>."
+}

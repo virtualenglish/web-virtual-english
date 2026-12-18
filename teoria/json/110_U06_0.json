@@ -1,0 +1,28 @@
+{
+ "intro": "Frases clave para interactuar con el dependiente en una tienda:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Frase en inglés"
+   ],
+   "rows": [
+    [
+     "El dependiente dirá",
+     "<i>Can I help you?</i>"
+    ],
+    [
+     "Si solo miras",
+     "<i>I'm just looking, thanks.</i>"
+    ],
+    [
+     "Para tallas",
+     "<i>Have you got this in a medium?</i> o <i>in a bigger size?</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Mirar y preguntar",
+ "orig": "El dependiente dirá <i>Can I help you?</i> Si solo miras: <i>I'm just looking, thanks.</i> Para tallas: <i>Have you got this in a medium?</i> o <i>in a bigger size?</i>"
+}

@@ -1,0 +1,52 @@
+{
+ "intro": "Términos cotidianos que cambian si viajas a Estados Unidos:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "En EE. UU.",
+    "Equivalente"
+   ],
+   "rows": [
+    [
+     "<b>apartment</b>",
+     "flat"
+    ],
+    [
+     "<b>elevator</b>",
+     "lift"
+    ],
+    [
+     "<b>restroom</b>",
+     "toilets"
+    ],
+    [
+     "<b>subway</b>",
+     "underground"
+    ],
+    [
+     "<b>sidewalk</b>",
+     "pavement"
+    ],
+    [
+     "<b>fries</b>",
+     "chips"
+    ],
+    [
+     "<b>check</b>",
+     "bill"
+    ],
+    [
+     "<b>first floor</b>",
+     "planta baja"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Recuerda: en EE. UU., <b>first floor</b> hace referencia a la planta baja."
+  }
+ ],
+ "h": "Palabras distintas",
+ "orig": "En EE. UU.: <b>apartment</b> (flat), <b>elevator</b> (lift), <b>restroom</b> (toilets), <b>subway</b> (underground), <b>sidewalk</b> (pavement), <b>fries</b> (chips), <b>check</b> (bill), <b>first floor</b> = planta baja."
+}

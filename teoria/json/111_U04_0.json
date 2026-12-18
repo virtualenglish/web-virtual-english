@@ -1,0 +1,36 @@
+{
+ "intro": "Frases imprescindibles para proponer planes, unirte a ellos o decir que no puedes asistir.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Expresión en inglés",
+    "Significado / Uso"
+   ],
+   "rows": [
+    [
+     "<i>How about...?</i>",
+     "Para proponer"
+    ],
+    [
+     "<i>Why don't we...?</i>",
+     "Para proponer"
+    ],
+    [
+     "<i>Are you up for a trip to Edinburgh this weekend?</i>",
+     "¿Te apuntas?"
+    ],
+    [
+     "<i>Count me in!</i>",
+     "¡Me apunto!"
+    ],
+    [
+     "<i>I can't make it, sorry.</i>",
+     "No puedo"
+    ]
+   ]
+  }
+ ],
+ "h": "Hacer planes",
+ "orig": "<i>Are you up for a trip to Edinburgh this weekend?</i> (¿te apuntas?), <i>Count me in!</i> (¡me apunto!), <i>I can't make it, sorry.</i> (no puedo). Para proponer: <i>How about...?</i>, <i>Why don't we...?</i>"
+}

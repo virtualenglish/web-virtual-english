@@ -1,0 +1,36 @@
+{
+ "intro": "Frases útiles para romper el hielo y mantener una conversación informal.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Lovely day, isn't it?",
+     "ipa": "",
+     "note": "Los británicos hablan mucho del tiempo"
+    },
+    {
+     "w": "Where are you from?",
+     "ipa": "",
+     "note": "Pregunta típica"
+    },
+    {
+     "w": "Is this your first time in London?",
+     "ipa": "",
+     "note": "Pregunta típica"
+    },
+    {
+     "w": "How long are you here for?",
+     "ipa": "",
+     "note": "Pregunta típica"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "El tiempo es el comodín por excelencia de los británicos para iniciar cualquier charla informal."
+  }
+ ],
+ "h": "El small talk",
+ "orig": "Los británicos hablan mucho del tiempo: <i>Lovely day, isn't it?</i> Las preguntas típicas: <i>Where are you from?</i>, <i>Is this your first time in London?</i>, <i>How long are you here for?</i>"
+}

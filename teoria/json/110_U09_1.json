@@ -1,0 +1,18 @@
+{
+ "intro": "Qué hacer si no encuentras tu equipaje:",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    "Ve al mostrador de <b>lost luggage</b> o <b>baggage reclaim</b>.",
+    "Di: <i>My suitcase hasn't arrived.</i>"
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Te pedirán describirla (color, tamaño, marca) y una dirección para entregarla."
+  }
+ ],
+ "h": "Maleta perdida",
+ "orig": "Ve al mostrador de <b>lost luggage</b> o <b>baggage reclaim</b>: <i>My suitcase hasn't arrived.</i> Te pedirán describirla (color, tamaño, marca) y una dirección para entregarla."
+}

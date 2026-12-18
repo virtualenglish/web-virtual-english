@@ -1,0 +1,28 @@
+{
+ "intro": "Frases clave para pasar el control de aduanas:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Frase"
+   ],
+   "rows": [
+    [
+     "Declara la comida",
+     "<i>I have some cheese and ham.</i>"
+    ],
+    [
+     "Si no llevas nada",
+     "<i>I have nothing to declare.</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Muchos alimentos (embutido, fruta) están prohibidos."
+  }
+ ],
+ "h": "La aduana",
+ "orig": "Declara la comida: <i>I have some cheese and ham.</i> Muchos alimentos (embutido, fruta) están prohibidos. Si no llevas nada: <i>I have nothing to declare.</i>"
+}

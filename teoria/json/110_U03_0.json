@@ -1,0 +1,41 @@
+{
+ "intro": "Preguntas habituales en el control de pasaportes y cómo responder:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "What's the purpose of your visit?",
+     "ipa": "",
+     "note": "Pregunta de siempre (motivo)"
+    },
+    {
+     "w": "How long are you staying?",
+     "ipa": "",
+     "note": "Pregunta de siempre"
+    },
+    {
+     "w": "I'm here on holiday",
+     "ipa": "",
+     "note": "Respuesta corta"
+    },
+    {
+     "w": "For a week",
+     "ipa": "",
+     "note": "Respuesta corta"
+    },
+    {
+     "w": "At the Kingsley Hotel",
+     "ipa": "",
+     "note": "Respuesta corta"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En el control de pasaportes, responde siempre de forma corta y directa."
+  }
+ ],
+ "h": "En el control de pasaportes",
+ "orig": "Las preguntas de siempre: <i>What's the purpose of your visit?</i> (motivo) y <i>How long are you staying?</i> Responde corto: <i>I'm here on holiday</i>, <i>For a week</i>, <i>At the Kingsley Hotel</i>."
+}

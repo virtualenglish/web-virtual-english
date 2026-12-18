@@ -1,0 +1,32 @@
+{
+ "intro": "Frases clave para pedir indicaciones de forma educada:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Momento",
+    "Qué decir"
+   ],
+   "rows": [
+    [
+     "Empieza con",
+     "<i>Excuse me</i>"
+    ],
+    [
+     "Luego",
+     "<i>How do I get to the British Museum?</i>"
+    ],
+    [
+     "O también",
+     "<i>Is it far from here?</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si no entiendes: <i>Sorry, could you say that again more slowly?</i>"
+  }
+ ],
+ "h": "Preguntar el camino",
+ "orig": "Empieza con <i>Excuse me</i>. Luego: <i>How do I get to the British Museum?</i> o <i>Is it far from here?</i> Si no entiendes: <i>Sorry, could you say that again more slowly?</i>"
+}

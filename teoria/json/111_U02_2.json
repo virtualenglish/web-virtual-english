@@ -1,0 +1,32 @@
+{
+ "intro": "Estructura básica para comunicarte formalmente:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Parte del email",
+    "Frase clave"
+   ],
+   "rows": [
+    [
+     "Inicio",
+     "<i>Dear Dr Smith,</i>"
+    ],
+    [
+     "Mensaje (al grano)",
+     "<i>I'm writing to ask about...</i>"
+    ],
+    [
+     "Cierre",
+     "<i>Kind regards,</i> + tu nombre"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Nunca empieces con <i>Hey</i>."
+  }
+ ],
+ "h": "El email formal",
+ "orig": "Empieza con <i>Dear Dr Smith,</i> y termina con <i>Kind regards,</i> + tu nombre. Ve al grano: <i>I'm writing to ask about...</i> Nunca empieces con <i>Hey</i>."
+}

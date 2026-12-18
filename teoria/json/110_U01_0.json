@@ -1,0 +1,40 @@
+{
+ "intro": "Te lo van a pedir siempre: <i>Could you spell that, please?</i>",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Letra",
+    "Pronunciación"
+   ],
+   "rows": [
+    [
+     "<b>a</b>",
+     "/eɪ/"
+    ],
+    [
+     "<b>e</b>",
+     "/iː/"
+    ],
+    [
+     "<b>i</b>",
+     "/aɪ/"
+    ],
+    [
+     "<b>g</b>",
+     "/dʒiː/"
+    ],
+    [
+     "<b>j</b>",
+     "/dʒeɪ/"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Para dos letras iguales se dice <b>double</b>: <i>double l</i>."
+  }
+ ],
+ "h": "Deletrear tu nombre",
+ "orig": "Te lo van a pedir siempre: <i>Could you spell that, please?</i> Repasa el alfabeto: la <b>e</b> se dice /iː/, la <b>i</b> /aɪ/, la <b>a</b> /eɪ/, la <b>g</b> /dʒiː/ y la <b>j</b> /dʒeɪ/. Para dos letras iguales se dice <b>double</b>: <i>double l</i>."
+}

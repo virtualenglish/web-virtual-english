@@ -1,0 +1,27 @@
+{
+ "intro": "Te dirán <i>Do you have any questions?</i> Ten siempre una:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "What are the hours?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "When would I start?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Is there any training?",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "h": "Tus preguntas al final",
+ "orig": "Te dirán <i>Do you have any questions?</i> Ten siempre una: <i>What are the hours?</i>, <i>When would I start?</i>, <i>Is there any training?</i>"
+}

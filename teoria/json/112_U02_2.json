@@ -1,0 +1,31 @@
+{
+ "intro": "Claves imprescindibles a la hora de alquilar piso:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "tenancy agreement",
+     "ipa": "",
+     "note": "contrato (léelo bien)"
+    },
+    {
+     "w": "deposit",
+     "ipa": "",
+     "note": "fianza (pregunta por ella)"
+    },
+    {
+     "w": "bills",
+     "ipa": "",
+     "note": "gastos (consulta si están incluidos)"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Para quejarte al casero: <i>The boiler isn't working. Could you send someone?</i>"
+  }
+ ],
+ "h": "Alquilar",
+ "orig": "Lee el <b>tenancy agreement</b> (contrato). Pregunta por la fianza (<b>deposit</b>) y si los gastos (<b>bills</b>) están incluidos. Para quejarte al casero: <i>The boiler isn't working. Could you send someone?</i>"
+}

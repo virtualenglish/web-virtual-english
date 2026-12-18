@@ -1,0 +1,47 @@
+{
+ "intro": "Expresiones clave que escucharás cuando te den indicaciones para moverte por la ciudad:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Go straight on",
+     "ipa": "",
+     "note": "todo recto"
+    },
+    {
+     "w": "Turn left / right",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Take the second street on the left",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "It's on the corner",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Opposite",
+     "ipa": "",
+     "note": "enfrente"
+    },
+    {
+     "w": "Next to",
+     "ipa": "",
+     "note": "al lado"
+    },
+    {
+     "w": "At the traffic lights",
+     "ipa": "",
+     "note": "en el semáforo"
+    }
+   ]
+  }
+ ],
+ "h": "Entender las indicaciones",
+ "orig": "<b>Go straight on</b> (todo recto), <b>turn left / right</b>, <b>take the second street on the left</b>, <b>it's on the corner</b>, <b>opposite</b> (enfrente), <b>next to</b> (al lado), <b>at the traffic lights</b> (en el semáforo)."
+}

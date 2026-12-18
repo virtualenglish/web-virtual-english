@@ -1,0 +1,36 @@
+{
+ "intro": "Vocabulario y frases clave para hacer un cambio o una devolución:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "receipt",
+     "ipa": "",
+     "note": "ticket (la «p» no suena; ¡guárdalo!)"
+    },
+    {
+     "w": "I'd like to return this, please. It's too small.",
+     "ipa": "",
+     "note": "Quisiera devolver esto, por favor. Es demasiado pequeño."
+    },
+    {
+     "w": "a refund",
+     "ipa": "",
+     "note": "el dinero (reembolso)"
+    },
+    {
+     "w": "exchange",
+     "ipa": "",
+     "note": "un cambio"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Ojo: en EE. UU. los precios no llevan el impuesto incluido."
+  }
+ ],
+ "h": "Devolver",
+ "orig": "Guarda el ticket: <b>receipt</b> (la p no suena). <i>I'd like to return this, please. It's too small.</i> Puedes pedir el dinero (<b>a refund</b>) o un cambio (<b>exchange</b>). Y ojo: en EE. UU. los precios no llevan el impuesto incluido."
+}

@@ -1,0 +1,33 @@
+{
+ "intro": "Claves para sonar siempre educado en inglés al hablar o escribir:",
+ "blocks": [
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "<i>I want</i> (suena brusco)",
+     "ok": "<b>I'd like</b> o <b>Could I...?</b>"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "cols": [
+    "Al escribir un email",
+    "Expresión recomendada"
+   ],
+   "rows": [
+    [
+     "Al principio",
+     "<i>Dear Sir or Madam</i>"
+    ],
+    [
+     "Al final",
+     "<i>Kind regards</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Pedir con educación",
+ "orig": "Para pedir algo usa <b>I'd like</b> o <b>Could I...?</b>, nunca <i>I want</i>, que suena brusco. Y al escribir un email: <i>Dear Sir or Madam</i> al principio y <i>Kind regards</i> al final."
+}

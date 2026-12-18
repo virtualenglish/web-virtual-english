@@ -1,0 +1,31 @@
+{
+ "intro": "Preguntas útiles para hacer <i>small talk</i> de estudiante en una fiesta:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "What are you studying?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Which year are you in?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Where are you from?",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si es una fiesta de traje: <b>Is it fancy dress?</b> (disfraces)."
+  }
+ ],
+ "h": "En la fiesta",
+ "orig": "Small talk de estudiante: <i>What are you studying?</i>, <i>Which year are you in?</i>, <i>Where are you from?</i> Si es una fiesta de traje: <i>Is it fancy dress?</i> (disfraces)."
+}

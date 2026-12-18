@@ -1,0 +1,36 @@
+{
+ "intro": "Lo que necesitas decir para registrarte sin complicaciones al llegar al hotel.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Hi, I have a reservation under the name...",
+     "ipa": "",
+     "note": "Empieza con esta frase"
+    },
+    {
+     "w": "What time is breakfast?",
+     "ipa": "",
+     "note": "¿A qué hora es el desayuno?"
+    },
+    {
+     "w": "What's the Wi-Fi password?",
+     "ipa": "",
+     "note": "¿Cuál es la contraseña del Wi-Fi?"
+    },
+    {
+     "w": "What time is check-out?",
+     "ipa": "",
+     "note": "¿A qué hora es la salida?"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Ten listos el pasaporte y una tarjeta bancaria: te los pedirán al hacer el registro."
+  }
+ ],
+ "h": "El check-in",
+ "orig": "Empieza con <i>Hi, I have a reservation under the name...</i> Te pedirán el pasaporte y una tarjeta. Pregunta lo útil: <i>What time is breakfast?</i>, <i>What's the Wi-Fi password?</i>, <i>What time is check-out?</i>"
+}

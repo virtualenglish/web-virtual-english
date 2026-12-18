@@ -1,0 +1,31 @@
+{
+ "intro": "Vocabulario esencial y cómo pedirlo al repostar en la gasolinera.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "gas",
+     "ipa": "",
+     "note": "Gasolina (no <i>petrol</i>)"
+    },
+    {
+     "w": "gas station",
+     "ipa": "",
+     "note": "Gasolinera"
+    },
+    {
+     "w": "Twenty on pump four, please.",
+     "ipa": "",
+     "note": "20 dólares en el surtidor 4 (muchas veces pagas antes)"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Ten en cuenta que en la carretera las distancias van en millas."
+  }
+ ],
+ "h": "La gasolina",
+ "orig": "Gasolina es <b>gas</b> (no petrol) y la gasolinera, <b>gas station</b>. Muchas veces pagas antes: <i>Twenty on pump four, please.</i> (20 dólares en el surtidor 4). Las distancias van en millas."
+}

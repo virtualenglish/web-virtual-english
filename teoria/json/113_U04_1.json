@@ -1,0 +1,37 @@
+{
+ "intro": "Expresiones que escucharás a diario en inglés americano:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "How's it going?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "What's up?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "You're welcome / Sure!",
+     "ipa": "",
+     "note": "Como respuesta a <i>Thanks</i>"
+    },
+    {
+     "w": "Awesome!",
+     "ipa": "",
+     "note": "Genial"
+    },
+    {
+     "w": "Have a good one!",
+     "ipa": "",
+     "note": "Que vaya bien"
+    }
+   ]
+  }
+ ],
+ "h": "Expresiones del día a día",
+ "orig": "<i>How's it going?</i>, <i>What's up?</i>, <i>You're welcome</i> o <i>Sure!</i> como respuesta a <i>Thanks</i>. <i>Awesome!</i> (genial). <i>Have a good one!</i> (que vaya bien)."
+}

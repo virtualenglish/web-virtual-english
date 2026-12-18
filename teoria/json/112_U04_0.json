@@ -1,0 +1,32 @@
+{
+ "intro": "Frases esenciales para atender a los clientes en el mostrador:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Hi there, what can I get you?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Eat in or take away?",
+     "ipa": "",
+     "note": "Para tomar aquí o llevar"
+    },
+    {
+     "w": "Anything else?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "So that's two lattes and a croissant.",
+     "ipa": "",
+     "note": "Para repetir el pedido"
+    }
+   ]
+  }
+ ],
+ "h": "Saludar y tomar nota",
+ "orig": "<i>Hi there, what can I get you?</i>, <i>Eat in or take away?</i> (para tomar aquí o llevar), <i>Anything else?</i> Para repetir el pedido: <i>So that's two lattes and a croissant.</i>"
+}

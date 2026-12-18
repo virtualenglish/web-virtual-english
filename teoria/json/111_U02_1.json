@@ -1,0 +1,26 @@
+{
+ "intro": "Fórmulas educadas para dirigirte al profesorado y hacer peticiones:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Could I ask you a question about the essay?",
+     "ipa": "",
+     "note": "Para pedir preguntar algo sobre el trabajo"
+    },
+    {
+     "w": "Would it be possible to have an extension?",
+     "ipa": "",
+     "note": "Para pedir más plazo"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Trata a los profesores por su título: <i>Dr Smith</i>, <i>Professor Jones</i>."
+  }
+ ],
+ "h": "Hablar con un profesor",
+ "orig": "Trata a los profesores por su título: <i>Dr Smith</i>, <i>Professor Jones</i>. Para pedir algo: <i>Could I ask you a question about the essay?</i>, <i>Would it be possible to have an extension?</i> (más plazo)."
+}

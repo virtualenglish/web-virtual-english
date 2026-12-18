@@ -1,0 +1,24 @@
+{
+ "intro": "Comparte tus experiencias de viaje y da tus impresiones con estas estructuras:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Uso",
+    "Ejemplos"
+   ],
+   "rows": [
+    [
+     "<b>Pasado y present perfect</b>",
+     "<i>Yesterday we went to Camden.</i><br><i>Have you been to Scotland?</i> – <i>No, I've never been there.</i>"
+    ],
+    [
+     "<b>Dar tu opinión</b>",
+     "<i>It's amazing!</i><br><i>The food is better than I expected.</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Hablar de tu viaje",
+ "orig": "Usa el pasado y el present perfect: <i>Yesterday we went to Camden.</i> / <i>Have you been to Scotland?</i> – <i>No, I've never been there.</i> Y da tu opinión: <i>It's amazing!</i>, <i>The food is better than I expected.</i>"
+}

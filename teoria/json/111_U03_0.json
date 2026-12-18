@@ -1,0 +1,36 @@
+{
+ "intro": "Vocabulario y preguntas clave para buscar piso compartido:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Flatmate (UK) / Roommate (US)",
+     "ipa": "",
+     "note": "Compañero de piso"
+    },
+    {
+     "w": "How much is the rent?",
+     "ipa": "",
+     "note": "Pregunta clave"
+    },
+    {
+     "w": "Are bills included?",
+     "ipa": "",
+     "note": "Gastos"
+    },
+    {
+     "w": "How much is the deposit?",
+     "ipa": "",
+     "note": "Fianza"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Nunca pagues sin ver el piso."
+  }
+ ],
+ "h": "Buscar piso",
+ "orig": "<b>Flatmate</b> (UK) o <b>roommate</b> (US) es tu compañero de piso. Preguntas clave: <i>How much is the rent?</i>, <i>Are bills included?</i> (gastos), <i>How much is the deposit?</i> (fianza). Nunca pagues sin ver el piso."
+}

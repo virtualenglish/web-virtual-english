@@ -1,0 +1,36 @@
+{
+ "intro": "Preguntas clave que te harán en una entrevista:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Tell me about yourself.",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Why do you want this job?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "What are your strengths?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Have you got any experience?",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Contesta con ejemplos: <i>In my last job I...</i>"
+  }
+ ],
+ "h": "Preguntas típicas",
+ "orig": "<i>Tell me about yourself.</i>, <i>Why do you want this job?</i>, <i>What are your strengths?</i>, <i>Have you got any experience?</i> Contesta con ejemplos: <i>In my last job I...</i>"
+}

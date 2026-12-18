@@ -1,0 +1,32 @@
+{
+ "intro": "Frases clave para pedir auxilio o comunicar un robo.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Cómo pedirlo"
+   ],
+   "rows": [
+    [
+     "Pedir ayuda",
+     "<i>Excuse me, can you help me?</i>"
+    ],
+    [
+     "Si es urgente",
+     "<i>Help!</i>"
+    ],
+    [
+     "Si te roban",
+     "<i>Someone has stolen my wallet.</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En la policía te pedirán un informe (<b>a police report</b>), que necesitas para el seguro."
+  }
+ ],
+ "h": "Pedir ayuda",
+ "orig": "<i>Excuse me, can you help me?</i> o, si es urgente, <i>Help!</i> Si te roban: <i>Someone has stolen my wallet.</i> En la policía te pedirán un informe (<b>a police report</b>), que necesitas para el seguro."
+}

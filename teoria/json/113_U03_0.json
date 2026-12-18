@@ -1,0 +1,36 @@
+{
+ "intro": "Frases y vocabulario imprescindible para gestionar el alquiler en el mostrador:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Inglés",
+    "Uso / Contexto"
+   ],
+   "rows": [
+    [
+     "<i>I have a reservation for a compact car.</i>",
+     "Para indicar tu reserva de coche compacto"
+    ],
+    [
+     "<b>insurance</b> / <b>upgrade</b>",
+     "Seguros y mejoras que te ofrecerán"
+    ],
+    [
+     "<i>Is the insurance included?</i>",
+     "Preguntar si el seguro está incluido"
+    ],
+    [
+     "<i>Is there a charge for an additional driver?</i>",
+     "Consultar si cobran por conductor adicional"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Asegúrate de llevar siempre el carné internacional."
+  }
+ ],
+ "h": "Alquilar",
+ "orig": "<i>I have a reservation for a compact car.</i> Te ofrecerán seguros (<b>insurance</b>) y mejoras (<b>upgrade</b>). Pregunta: <i>Is the insurance included?</i>, <i>Is there a charge for an additional driver?</i> Lleva el carné internacional."
+}

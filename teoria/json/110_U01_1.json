@@ -1,0 +1,32 @@
+{
+ "intro": "Así se dicen las fechas y las horas en inglés:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Formato / Hora",
+    "Cómo se dice"
+   ],
+   "rows": [
+    [
+     "15/07 (británico)",
+     "<i>the fifteenth of July</i>"
+    ],
+    [
+     "7:30",
+     "<i>half past seven</i>"
+    ],
+    [
+     "8:45",
+     "<i>quarter to nine</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En billetes y horarios oirás el formato de 24 horas: <i>nineteen thirty</i>."
+  }
+ ],
+ "h": "Fechas y horas",
+ "orig": "En británico se dice <i>the fifteenth of July</i> y se escribe 15/07. Las horas: <i>half past seven</i> (7:30), <i>quarter to nine</i> (8:45). En billetes y horarios oirás el formato de 24 horas: <i>nineteen thirty</i>."
+}

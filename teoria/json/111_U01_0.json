@@ -1,0 +1,31 @@
+{
+ "intro": "Tu primera parada es la <b>International Office</b>.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Hi, I'm an Erasmus student from Spain. I've come to register.",
+     "ipa": "",
+     "note": "Frase para identificarte y registrarte"
+    },
+    {
+     "w": "learning agreement",
+     "ipa": "",
+     "note": "acuerdo de estudios"
+    },
+    {
+     "w": "student card",
+     "ipa": "",
+     "note": "tarjeta de estudiante"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Te pedirán el <b>learning agreement</b>, el pasaporte o DNI y una foto para la <b>student card</b>."
+  }
+ ],
+ "h": "La oficina internacional",
+ "orig": "Tu primera parada es la <b>International Office</b>: <i>Hi, I'm an Erasmus student from Spain. I've come to register.</i> Te pedirán el <b>learning agreement</b>, el pasaporte o DNI y una foto para la <b>student card</b>."
+}

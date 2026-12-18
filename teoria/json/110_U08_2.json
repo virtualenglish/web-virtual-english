@@ -1,0 +1,47 @@
+{
+ "intro": "Pautas de medicación y números clave de asistencia:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Take two tablets three times a day",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "after meals",
+     "ipa": "",
+     "note": "después de comer"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "cols": [
+    "Número",
+    "Lugar",
+    "Uso"
+   ],
+   "rows": [
+    [
+     "<b>999</b>",
+     "Reino Unido",
+     "Emergencias si es grave"
+    ],
+    [
+     "<b>112</b>",
+     "Toda Europa",
+     "Emergencias"
+    ],
+    [
+     "<b>111</b>",
+     "Reino Unido (UK)",
+     "Urgencias no graves"
+    ]
+   ]
+  }
+ ],
+ "h": "Las indicaciones",
+ "orig": "<i>Take two tablets three times a day</i>, <i>after meals</i> (después de comer). Si es grave, el número de emergencias en Reino Unido es el <b>999</b> y en toda Europa el <b>112</b>. Para urgencias no graves en UK: el <b>111</b>."
+}

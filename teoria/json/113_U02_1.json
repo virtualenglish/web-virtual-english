@@ -1,0 +1,21 @@
+{
+ "intro": "Los precios NO llevan el impuesto incluido:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "sales tax",
+     "ipa": "",
+     "note": "impuesto que se suma al pagar"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "El <b>sales tax</b> cambia según el estado: algo que cuesta $10 puede salir por $10.88 al pagar."
+  }
+ ],
+ "h": "Los impuestos",
+ "orig": "Los precios NO llevan el impuesto (<b>sales tax</b>): se suma al pagar y cambia según el estado. Algo que cuesta $10 puede salir por $10.88."
+}

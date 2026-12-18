@@ -1,0 +1,28 @@
+{
+ "intro": "Pautas clave para preparar tu candidatura en Reino Unido:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Elemento",
+    "Pauta"
+   ],
+   "rows": [
+    [
+     "Verbos de acción",
+     "Usa verbos como <i>managed, organised, served, trained</i>"
+    ],
+    [
+     "<b>cover letter</b>",
+     "Carta breve que explica por qué quieres ese puesto"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En Reino Unido el CV no lleva foto ni fecha de nacimiento."
+  }
+ ],
+ "h": "El CV británico",
+ "orig": "En Reino Unido el CV no lleva foto ni fecha de nacimiento. Usa verbos de acción: <i>managed, organised, served, trained</i>. Una carta breve (<b>cover letter</b>) explica por qué quieres ese puesto."
+}

@@ -1,0 +1,48 @@
+{
+ "intro": "Frases clave y vocabulario británico para pedir sin problemas en el restaurante.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Frase en inglés"
+   ],
+   "rows": [
+    [
+     "El camarero dirá",
+     "<i>Are you ready to order?</i>"
+    ],
+    [
+     "Tú (para pedir)",
+     "<i>I'll have the fish, please</i> / <i>Could I have...?</i>"
+    ],
+    [
+     "Para preguntar",
+     "<i>What do you recommend?</i>"
+    ]
+   ]
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "starter",
+     "ipa": "",
+     "note": "el entrante (en Reino Unido)"
+    },
+    {
+     "w": "main course",
+     "ipa": "",
+     "note": "el principal (en Reino Unido)"
+    },
+    {
+     "w": "chips",
+     "ipa": "",
+     "note": "las patatas fritas (en Reino Unido)"
+    }
+   ]
+  }
+ ],
+ "h": "Pedir",
+ "orig": "El camarero dirá <i>Are you ready to order?</i> Tú: <i>I'll have the fish, please</i> o <i>Could I have...?</i> Para preguntar: <i>What do you recommend?</i> En Reino Unido <b>starter</b> es el entrante, <b>main course</b> el principal y <b>chips</b> las patatas fritas."
+}

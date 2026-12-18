@@ -1,0 +1,28 @@
+{
+ "intro": "Normas clave de circulación si conduces por carretera:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Norma"
+   ],
+   "rows": [
+    [
+     "<b>Speed limit</b>",
+     "En millas por hora."
+    ],
+    [
+     "Giro con semáforo en rojo",
+     "En muchos estados puedes girar a la derecha si no hay señal que lo prohíba."
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si te para la policía, quédate en el coche con las manos en el volante."
+  }
+ ],
+ "h": "En la carretera",
+ "orig": "Las normas: <b>speed limit</b> en millas por hora; en muchos estados puedes girar a la derecha en rojo si no hay señal que lo prohíba. Si te para la policía, quédate en el coche con las manos en el volante."
+}

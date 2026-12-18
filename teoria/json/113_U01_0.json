@@ -1,0 +1,24 @@
+{
+ "intro": "Documentación y gestiones antes de viajar a EE. UU.:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Trámite",
+    "Información clave"
+   ],
+   "rows": [
+    [
+     "<b>ESTA</b>",
+     "Autorización online que necesitan los españoles; se pide antes del viaje en la web oficial del gobierno de EE. UU."
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Lleva impresa la dirección donde te alojas: te la preguntarán."
+  }
+ ],
+ "h": "Antes de volar",
+ "orig": "Los españoles necesitan la <b>ESTA</b>, una autorización online que se pide antes del viaje en la web oficial del gobierno de EE. UU. Lleva impresa la dirección donde te alojas: te la preguntarán."
+}

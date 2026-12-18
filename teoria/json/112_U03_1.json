@@ -1,0 +1,39 @@
+{
+ "intro": "Vocabulario de horarios y frases clave si necesitas aclaraciones en el trabajo:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Término",
+    "Significado"
+   ],
+   "rows": [
+    [
+     "<b>Shift</b>",
+     "El turno: <i>early shift</i>, <i>late shift</i>"
+    ],
+    [
+     "<b>Rota</b>",
+     "El cuadrante"
+    ]
+   ]
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Sorry, could you show me how to do it?",
+     "ipa": "",
+     "note": "Si no entiendes"
+    },
+    {
+     "w": "Just to check: you want me to...?",
+     "ipa": "",
+     "note": "Si no entiendes"
+    }
+   ]
+  }
+ ],
+ "h": "Instrucciones y turnos",
+ "orig": "<b>Shift</b> es el turno: <i>early shift</i>, <i>late shift</i>. El cuadrante es el <b>rota</b>. Si no entiendes: <i>Sorry, could you show me how to do it?</i>, <i>Just to check: you want me to...?</i>"
+}

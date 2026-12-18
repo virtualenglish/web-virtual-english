@@ -1,0 +1,36 @@
+{
+ "intro": "Frases imprescindibles para moverte entre el probador y la caja:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Qué decir o escuchar"
+   ],
+   "rows": [
+    [
+     "En el probador",
+     "<i>Can I try it on?</i><br><i>Where are the changing rooms?</i> (probadores)"
+    ],
+    [
+     "Si te queda bien",
+     "<i>It fits</i>"
+    ],
+    [
+     "No te convence",
+     "<i>It doesn't suit me</i> (es la talla, pero no te gusta cómo queda)"
+    ],
+    [
+     "Al pagar",
+     "<i>Can I pay by card?</i><br><i>Do you need a bag?</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Usa <b>fit</b> para hablar de la talla y <b>suit</b> para decir si una prenda te favorece o no."
+  }
+ ],
+ "h": "Probar y pagar",
+ "orig": "<i>Can I try it on?</i> y <i>Where are the changing rooms?</i> (probadores). Si te queda bien: <i>It fits</i>; si es la talla pero no te gusta cómo queda: <i>It doesn't suit me</i>. Al pagar: <i>Can I pay by card?</i>, <i>Do you need a bag?</i>"
+}

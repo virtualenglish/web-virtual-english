@@ -1,0 +1,32 @@
+{
+ "intro": "Frases clave para desenvolverte al comprar medicamentos:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Inglés"
+   ],
+   "rows": [
+    [
+     "Pide",
+     "<i>Have you got something for a cough?</i>"
+    ],
+    [
+     "Te preguntarán",
+     "<i>How long have you had it?</i>"
+    ],
+    [
+     "Te preguntarán",
+     "<i>Are you taking any other medicine?</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En Reino Unido es <b>the chemist's</b> o <b>pharmacy</b>."
+  }
+ ],
+ "h": "En la farmacia",
+ "orig": "En Reino Unido es <b>the chemist's</b> o <b>pharmacy</b>. Pide: <i>Have you got something for a cough?</i> Te preguntarán: <i>How long have you had it?</i> y <i>Are you taking any other medicine?</i>"
+}

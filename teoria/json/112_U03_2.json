@@ -1,0 +1,32 @@
+{
+ "intro": "Frases útiles para pedir cambios o avisar a tus compañeros y superiores:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "Could I swap shifts with you?",
+     "ipa": "",
+     "note": "cambiar turno"
+    },
+    {
+     "w": "I'm running late.",
+     "ipa": "",
+     "note": "voy con retraso"
+    },
+    {
+     "w": "Can I take my break now?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "I'm sorry, I'm ill and can't come in today.",
+     "ipa": "",
+     "note": "si estás enfermo"
+    }
+   ]
+  }
+ ],
+ "h": "Pedir y avisar",
+ "orig": "<i>Could I swap shifts with you?</i> (cambiar turno), <i>I'm running late.</i> (voy con retraso), <i>Can I take my break now?</i> Y si estás enfermo: <i>I'm sorry, I'm ill and can't come in today.</i>"
+}

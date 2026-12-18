@@ -1,0 +1,28 @@
+{
+ "intro": "Frases clave para fijar normas y hacer propuestas en la convivencia diaria:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Expresión en inglés"
+   ],
+   "rows": [
+    [
+     "Normas de la casa (turnos de limpieza)",
+     "<i>Shall we make a cleaning rota?</i>"
+    ],
+    [
+     "Normas de la casa",
+     "<i>Could you keep the noise down?</i>"
+    ],
+    [
+     "Para proponer",
+     "<i>Why don't we share the cooking?</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Convivir",
+ "orig": "Las normas de la casa: <i>Shall we make a cleaning rota?</i> (turnos de limpieza), <i>Could you keep the noise down?</i> Y para proponer: <i>Why don't we share the cooking?</i>"
+}

@@ -1,0 +1,36 @@
+{
+ "intro": "Preguntas que te hará el agente (<b>CBP officer</b>):",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "What's the purpose of your trip?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "How long will you be staying?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Where are you staying?",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "What do you do for a living?",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Respuestas cortas y claras. Te tomarán las huellas (<b>fingerprints</b>)."
+  }
+ ],
+ "h": "Inmigración",
+ "orig": "El agente (<b>CBP officer</b>) pregunta: <i>What's the purpose of your trip?</i>, <i>How long will you be staying?</i>, <i>Where are you staying?</i>, <i>What do you do for a living?</i> Respuestas cortas y claras. Te tomarán las huellas (<b>fingerprints</b>)."
+}

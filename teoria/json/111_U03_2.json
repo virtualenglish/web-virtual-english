@@ -1,0 +1,28 @@
+{
+ "intro": "Trámites esenciales a tu llegada: abrir cuenta y contratar la línea móvil.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Ámbito",
+    "Qué decir / Opciones"
+   ],
+   "rows": [
+    [
+     "Banco",
+     "<i>I'd like to open a bank account.</i>"
+    ],
+    [
+     "Móvil",
+     "<i>I'd like a SIM card with data.</i> o <i>a pay-as-you-go plan</i> (prepago)."
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Te pedirán una <b>proof of address</b> (justificante de domicilio)."
+  }
+ ],
+ "h": "Banco y móvil",
+ "orig": "<i>I'd like to open a bank account.</i> Te pedirán una <b>proof of address</b> (justificante de domicilio). Para el móvil: <i>I'd like a SIM card with data.</i> o <i>a pay-as-you-go plan</i> (prepago)."
+}

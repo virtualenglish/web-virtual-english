@@ -1,0 +1,32 @@
+{
+ "intro": "Qué decir y qué reclamar si cancelan tu vuelo en el aeropuerto:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Qué pedir",
+    "En inglés"
+   ],
+   "rows": [
+    [
+     "Consultar opciones",
+     "<i>My flight has been cancelled. What are my options?</i>"
+    ],
+    [
+     "Siguiente vuelo",
+     "<i>The next available flight</i>"
+    ],
+    [
+     "Comida y estancia",
+     "<i>Meal vouchers</i> y hotel"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En Europa tienes derechos como pasajero: pídelo todo por escrito."
+  }
+ ],
+ "h": "Vuelo cancelado",
+ "orig": "<i>My flight has been cancelled. What are my options?</i> Pregunta por el siguiente vuelo (<i>the next available flight</i>), un hotel y comida (<i>meal vouchers</i>). En Europa tienes derechos como pasajero: pídelo por escrito."
+}

@@ -1,0 +1,26 @@
+{
+ "intro": "En inglés las quejas se suavizan para no sonar cortante:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "I'm sorry, but the air conditioning doesn't work.",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Would it be possible to change to a quieter room?",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Con <b>«would it be possible»</b> casi siempre consigues lo que pides."
+  }
+ ],
+ "h": "Quejarte con educación",
+ "orig": "En inglés las quejas se suavizan: <i>I'm sorry, but the air conditioning doesn't work.</i> o <i>Would it be possible to change to a quieter room?</i> Con «would it be possible» casi siempre consigues lo que pides."
+}
