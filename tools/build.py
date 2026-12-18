@@ -154,7 +154,7 @@ PAGES = []
 # Código promocional visible en precios (17/12/2026). Pon PROMO = None para quitarlo de toda la web.
 PROMO = ('PROPOSITO2027', 20)
 # Contador de visitas sin cookies (Cloudflare Web Analytics). None = sin contador.
-CF_BEACON = None
+CF_BEACON = "b9a83313e1fb45a2920754b56f18592e"
 
 def promo_price(n, big=False):
     """Precio con el código: <s>89 €</s> 69 € (o solo 89 € si no hay código)."""
@@ -168,7 +168,7 @@ def promo_note():
 def _beacon():
     if not CF_BEACON:
         return ''
-    return f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{CF_BEACON}"}}\'></script>'
+    return f'<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{CF_BEACON}"}}\'></script>'
 
 
 def page(path, title, desc, body, nav=None, ld=None, bare=False, scripts=(), noindex=False):
