@@ -244,7 +244,10 @@ function renderMap(cid,md,subs){CURMD=md;
     (cert?(cert.l||!cert.c.url?'<span class="vm-tool off" title="Al aprobar el examen final"><i>🎓</i>Certificado 🔒</span>':'<a class="vm-tool" href="'+esc(cert.c.url)+'"><i>🎓</i>Certificado</a>'):'')+
   '</div>';
   h+='<div class="vm-hd"><h4>Tu camino · '+(/^[ABC][12]$/.test(lv)?'General English '+esc(lv):esc(lv))+'</h4></div>';
+  var PATHM=window.VE_CAMINO&&(VE_CAMINO.path||[]).indexOf(+cid)>=0;
+  if(PATHM)h+='<div id="vt-slot"></div>';
   /* bloques */
+  if(!PATHM){
   var blocks=[],b=[];
   md.secs.forEach(function(s){if(s.type==='f')return;b.push(s);if(s.type==='r'){blocks.push(b);b=[];}});
   if(b.length)blocks.push(b);
@@ -264,10 +267,12 @@ function renderMap(cid,md,subs){CURMD=md;
     h+='<div class="vm-map" style="margin-top:22px"><a class="vm-fin" href="'+secUrl(cid,fin.s.number)+'"><span class="tr">🏆</span><div><b>Examen final '+esc(lv)+' + certificado</b><small>'+(fd?'¡Aprobado! Descarga tu certificado':(fin.testDone?'Ya has hecho el examen':'Cuando termines los 4 bloques: aprueba con 6/10 y descarga tu certificado'))+'</small></div><span class="sp"></span><span class="vm-btn'+(fl?'" style="opacity:.6':'')+'">'+(fl?'🔒 Bloqueado':(fd?'✓ Hecho':'Ver examen ▶'))+'</span></a></div>';
   }
   h+='<div class="vm-leg"><span><b style="background:#2f8a5f"></b>Aprende</span><span><b style="background:#3a6ea5"></b>Practica</span><span><b style="background:#e8833a"></b>Con Donky</span><span><b style="background:#c99a1e"></b>Test</span></div>';
+  }
   var box=document.createElement('div');box.className='vm';box.id='vm-root';box.innerHTML=h;
   var a=anchor();if(!a)return;a.parentNode.insertBefore(box,a);
   document.body.classList.add('vm-on');
   bind(box,cid,md);
+  if(PATHM){var tries=0,slot=box.querySelector('#vt-slot');(function go(){if(window.VE_CAMINO_PATH){window.VE_CAMINO_PATH(slot,+cid,window.__vmSt);}else if(tries++<40)setTimeout(go,150);})();}
   setTimeout(function(){var sk=streak(),el=document.getElementById('vm-sk');if(el&&sk!==null){el.textContent='🔥 '+sk+' '+(sk===1?'día':'días')+' · ';}},2500);
 }
 function card(cid,s,isCur,subs,md){
@@ -376,7 +381,6 @@ function celebrate(cid,md){
 function run(){
   if(window.__vmRan)return;var cid=enabled();if(!cid)return;window.__vmRan=1;
   var n=+(new URLSearchParams(location.search).get('section')||0);
-  if(!n&&window.VE_CAMINO&&(VE_CAMINO.courses||[]).indexOf(cid)>=0)return;
   if(!n&&ls('vm_lista_'+cid)==='1'){
     var a=anchor();if(a){var b=document.createElement('div');b.style.cssText='text-align:right;margin:0 0 10px';b.innerHTML='<button style="border:0;background:#1b263b;color:#fff;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer;font-family:League Spartan,system-ui,sans-serif">🗺️ Ver el curso como mapa</button>';b.firstChild.onclick=function(){ls('vm_lista_'+cid,'0');location.reload();};a.parentNode.insertBefore(b,a);}
     return;
@@ -384,7 +388,7 @@ function run(){
   injectCSS();
   if(!n)document.body.classList.add('vm-on');
   Promise.all([getState(cid),getSubs()]).then(function(r){
-    var md=model(r[0]),subs=r[1];
+    var md=model(r[0]),subs=r[1];window.__vmSt=r[0];
     if(n)renderUnit(cid,n,md,subs);else renderMap(cid,md,subs);
     celebrate(cid,md);
   }).catch(function(e){document.body.classList.remove('vm-on');if(window.console)console.warn('VE MAPA',e);});

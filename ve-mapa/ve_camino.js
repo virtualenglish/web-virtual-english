@@ -1,6 +1,7 @@
 /* VE CAMINO: camino con paradas (Donky 3D) en la portada del curso Tiempos verbales */
 (function(){
 var IMGB='https://cdn.jsdelivr.net/gh/virtualenglish/web-virtual-english@87380bdb85971cb2cb72bc96856f5789a6faa0b1/ve-mapa/img/';
+var IMGX=(window.VE_CAMINO&&window.VE_CAMINO.imgx)||'';
 var CFG=window.VE_CAMINO||{courses:[101]},CUR=0;
 var BASE=(function(){var s=document.currentScript&&document.currentScript.src;return s?s.replace(/[^\/]*$/,''):'';})();
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -11,7 +12,7 @@ function secNum(){var m=location.search.match(/[?&]section=(\d+)/);return m?+m[1
 function getState(c){return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='+M.cfg.sesskey+'&info=core_courseformat_get_state',{method:'POST',credentials:'same-origin',body:JSON.stringify([{index:0,methodname:'core_courseformat_get_state',args:{courseid:c}}])}).then(function(r){return r.json();}).then(function(r){if(!r[0]||r[0].error)throw new Error('state');return JSON.parse(r[0].data);});}
 function secUrl(c,n){return M.cfg.wwwroot+'/course/view.php?id='+c+'&section='+n;}
 function cap(s){s=s.toLowerCase();s=s.charAt(0).toUpperCase()+s.slice(1);s=s.replace(/([?!.]\s+)([a-z])/g,function(a,b,c){return b+c.toUpperCase();});return s.replace(/\bi('d)?\b/g,function(a){return a.toUpperCase().replace("'D","'d");}).replace(/\b(spain|espain|jess|english|l)\b/g,function(w){return w==='l'?'L':w.charAt(0).toUpperCase()+w.slice(1);});}
-function imgOf(c,num){return c===101?'tv_u'+('0'+num).slice(-2)+'.jpg':'pr'+c+'_u'+('0'+num).slice(-2)+'.jpg';}
+function imgOf(c,num){var n=('0'+num).slice(-2);return c===101?IMGB+'tv_u'+n+'.jpg':(c===108||c===109?IMGB+'pr'+c+'_u'+n+'.jpg':IMGX+'ge'+c+'_u'+n+'.jpg');}
 var IPA={108:[['/ɪ/ · /iː/','ship · sheep'],['/ə/','about'],['/eɪ/ /aʊ/','day · now'],['/θ/ · /ð/','think · this'],['/b/ /v/ /h/','berry · very'],['/s/ /z/ /ʃ/','Spain · zoo · she'],['-ed · -s','worked · dogs'],['o O o','phoTOgrapher'],['dum di DUM','a CUP of TEA'],['‿','turn‿it‿off'],['↗ ↘','Really?'],['✗ → ✓','Wednesday']],
 109:[['/ɫ/','feel · milk'],['/ʌ/ · /ɒ/','cup · cop'],['/ɜː/ /ɑː/','bird · heart'],['/str/ /ksθ/','street · sixth'],['/j/ · /dʒ/','yes · Jess'],['/tʰ/ · /ʔ/','ten · football'],['PHO → TO','photography'],["'d · 'll","I'd · we'll"],['dʒ‿','did‿you'],['¡TEA!','not coffee'],['↗ 〰 ↘','Really?'],['⚠','colonel']]};
 var HT={101:'Tu camino por los tiempos verbales',108:'Tu camino de pronunciación',109:'Tu camino de pronunciación avanzada'};
@@ -38,6 +39,7 @@ var CSS='\
 .vt-lb em{font-style:normal;background:#1b263b;color:#fff;border-radius:99px;padding:6px 15px;font-weight:800;font-size:14.5px;margin-top:6px;width:max-content}\
 body.vt-on .course-content ul.topics>li.section:not(#section-0){display:none!important}\
 body.vt-on .ve-pg{display:none!important}\
+.vt-ipa.nm{font:800 15px/1.3 "League Spartan",system-ui,sans-serif;padding:2px 12px}.vt-path.ex .vt-row{height:132px}.vt-path.ex .vt-row.big{height:164px}\
 .vt-ipa{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);background:#fff;color:#1b263b;border:2px solid #b4d4b9;border-radius:99px;padding:2px 11px;font:600 16px/1.3 "Noto Serif","Charis SIL","Doulos SIL",Georgia,"Times New Roman",serif;white-space:nowrap;box-shadow:0 2px 6px rgba(27,38,59,.12)}\
 .vt-row.big .vt-ipa{font-size:19px;padding:3px 14px}.vt-lb .ex{font-size:13.5px;color:#2f8a5f;font-weight:700}\
 body.vt-sec .ve-pg,body.vt-sec li#section-0,body.vt-sec #coursecontentcollapse0,body.vt-sec .course-content .collapsible-actions{display:none!important}\
@@ -52,69 +54,73 @@ body.vt-sec .course-content ul.topics>li.section>.course-section-header{display:
 ';
 var XS=[50,70,50,30],XM=[27,73,27,73];
 
-function parse(st){
+var EXV={u:['ex_uoe1','ex_uoe2','ex_uoe3'],r:['ex_rd1','ex_rd2','ex_rd3'],v:['ex_voc1','ex_voc2','ex_voc3']};
+var EXN={u:'Use of English',r:'Reading',v:'Vocabulary'};
+function parse(st,c){
   var cms={};st.cm.forEach(function(x){cms[x.id]=x;});var stops=[];
   st.section.forEach(function(s){
-    var n=+s.number;if(!n||s.visible===false)return;
-    var t=unesc(s.title||''),m,kind,num,img,name;
-    if((m=t.match(/^UNIT\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='u';num=+m[1];name=cap(m[2]);img=imgOf(CUR,num);}
-    else if((m=t.match(/^REVIEW\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='r';num=+m[1];name=cap(m[2]);}
-    else if(/FINAL/i.test(t)){kind='f';name='Examen final';img='tv_fin.jpg';}
+    var n=+s.number;if(s.visible===false)return;
+    var t=unesc(s.title||'').trim(),m,kind,num,img,name,sub;
+    if(!n&&!/INFORMACI/i.test(t))return;
+    if((m=t.match(/^UNIT\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='u';num=+m[1];name=cap(m[2]);img=imgOf(c,num);sub='Unit '+num;}
+    else if((m=t.match(/^REVIEW\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='r';num=+m[1];name=cap(m[2]);sub='Repaso '+num;}
+    else if(/^FINAL/i.test(t)){kind='f';name='Examen final';img=IMGB+'tv_fin.jpg';sub='Final';}
+    else if(/INFORMACI/i.test(t)){kind='x';name='Información del examen';img=IMGX+'ex_info.jpg';sub='Empieza aquí';}
+    else if((m=t.match(/^(USE OF ENGLISH|READING|VOCABULARY) TEST\s+(\d+)/i))){var k=/USE/i.test(m[1])?'u':(/READ/i.test(m[1])?'r':'v');kind='x';num=+m[2];name='Test '+num;sub=EXN[k];img=IMGX+EXV[k][(num-1)%3]+'.jpg';}
+    else if(/^GRAMMAR/i.test(t)){kind='x';name='Grammar test';sub='Grammar';img=IMGX+'ex_gram.jpg';}
+    else if(/^LISTENING/i.test(t)){kind='x';name='Listening';sub='Práctica';img=IMGX+'ex_lis.jpg';}
+    else if(/^WRITING/i.test(t)){kind='x';name='Writing';sub='Práctica con Donky';img=IMGX+'ex_wri.jpg';}
+    else if(/^SPEAKING PRACTICE/i.test(t)){kind='x';name='Speaking';sub='Práctica con Donky';img=IMGX+'ex_spk.jpg';}
     else return;
     var list=s.cmlist.map(function(id){return cms[id];}).filter(function(x){return x&&x.uservisible!==false;});
     var trk=list.filter(function(x){return ('completionstate' in x)&&x.istrackeduser;});
     var dn=trk.filter(function(x){return +x.completionstate===1||+x.completionstate===2;}).length;
     var nx=trk.filter(function(x){return !(+x.completionstate===1||+x.completionstate===2)&&x.url&&x.accessvisible!==false;})[0];
-    stops.push({n:n,kind:kind,num:num,name:name,img:img,tot:trk.length,dn:dn,nx:nx,acts:list.filter(function(x){return x.module!=='label';}).length});
+    stops.push({n:n,kind:kind,num:num,name:name,img:img,sub:sub,tot:trk.length,dn:dn,nx:nx,acts:list.filter(function(x){return x.module!=='label';}).length});
   });return stops;}
-function lbl(s){return s.kind==='u'?'Unit '+s.num:(s.kind==='r'?'Repaso '+s.num:'Final');}
+function lbl(s){return s.kind==='u'?'Unit '+s.num:(s.kind==='r'?'Repaso '+s.num:(s.kind==='x'?(s.sub+(s.num?' '+s.num:'')):'Final'));}
 function renderSec(c,st,n){
-  var stops=parse(st),ix=-1;stops.forEach(function(s,i){if(s.n===n)ix=i;});if(ix<0)return;
+  var stops=parse(st,c),ix=-1;stops.forEach(function(s,i){if(s.n===n)ix=i;});if(ix<0)return;
   var s=stops[ix],nt=stops[ix+1],li=document.getElementById('section-'+n);if(!li)return;
   var p=s.tot?Math.round(s.dn*100/s.tot):0;
-  var h=(s.img?'<img class="im" src="'+IMGB+s.img+'" alt="">':'<span class="md2">🏅</span>')+'<div class="c"><a class="bk" href="'+M.cfg.wwwroot+'/course/view.php?id='+c+'">← Volver al camino</a><small>'+esc(lbl(s).toUpperCase())+'</small><h3>'+esc(s.name)+'</h3>'+(s.tot?'<div class="pb"><i><b style="width:'+p+'%"></b></i>'+s.dn+' de '+s.tot+' hechas</div>':'')+'</div>'+(nt?'<a class="nx" href="'+secUrl(c,nt.n)+'">Siguiente: '+esc(lbl(nt))+' ▶</a>':'');
+  var h=(s.img?'<img class="im" src="'+s.img+'" alt="">':'<span class="md2">🏅</span>')+'<div class="c"><a class="bk" href="'+M.cfg.wwwroot+'/course/view.php?id='+c+'">← Volver al camino</a><small>'+esc(lbl(s).toUpperCase())+'</small><h3>'+esc(s.name)+'</h3>'+(s.tot?'<div class="pb"><i><b style="width:'+p+'%"></b></i>'+s.dn+' de '+s.tot+' hechas</div>':'')+'</div>'+(nt?'<a class="nx" href="'+secUrl(c,nt.n)+'">Siguiente: '+esc(lbl(nt))+' ▶</a>':'');
   var b=document.createElement('div');b.className='vt vt-ban';b.innerHTML=h;li.insertBefore(b,li.firstChild);
   if(nt){var e=document.createElement('div');e.className='vt vt-end';e.innerHTML='<a href="'+secUrl(c,nt.n)+'">Siguiente: '+esc(lbl(nt)+(nt.kind==='u'?' · '+nt.name:''))+' ▶</a>';li.appendChild(e);}
   document.body.classList.add('vt-sec');
 }
-function render(c,st){
-  var cms={};st.cm.forEach(function(x){cms[x.id]=x;});
-  var stops=[];
-  st.section.forEach(function(s){
-    var n=+s.number;if(!n||s.visible===false)return;
-    var t=unesc(s.title||''),m,kind,num,img,name;
-    if((m=t.match(/^UNIT\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='u';num=+m[1];name=cap(m[2]);img=imgOf(CUR,num);}
-    else if((m=t.match(/^REVIEW\s+(\d+)\s*[–-]\s*(.+)$/i))){kind='r';num=+m[1];name=cap(m[2]);}
-    else if(/FINAL/i.test(t)){kind='f';name='Examen final';img='tv_fin.jpg';}
-    else return;
-    var list=s.cmlist.map(function(id){return cms[id];}).filter(function(x){return x&&x.uservisible!==false;});
-    var trk=list.filter(function(x){return ('completionstate' in x)&&x.istrackeduser;});
-    var dn=trk.filter(function(x){return +x.completionstate===1||+x.completionstate===2;}).length;
-    var nx=trk.filter(function(x){return !(+x.completionstate===1||+x.completionstate===2)&&x.url&&x.accessvisible!==false;})[0];
-    stops.push({n:n,kind:kind,num:num,name:name,img:img,tot:trk.length,dn:dn,nx:nx,acts:list.filter(function(x){return x.module!=='label';}).length});
-  });
-  if(!stops.length)return;
-  var cur=stops.filter(function(s){return s.tot&&s.dn<s.tot;})[0]||null;
-  var tot=0,dn=0;stops.forEach(function(s){tot+=s.tot;dn+=s.dn;});var pc=tot?Math.round(dn*100/tot):0;
-  var h='<div class="vt-hero"><div class="rg" style="background:conic-gradient(#b4d4b9 0 '+pc+'%,rgba(255,255,255,.15) 0)"><b>'+pc+'%<small>del curso</small></b></div><div style="min-width:0;flex:1"><h3>'+esc(HT[c]||'Tu camino')+'</h3>'+
-    (cur?'<p>Estás en: <b>'+esc(cur.kind==='u'?'Unit '+cur.num+' · '+cur.name:(cur.kind==='r'?'Repaso '+cur.num:'Examen final'))+'</b></p>':(tot&&dn===tot?'<p><b>¡Has terminado el curso! 🎉</b></p>':'<p>'+stops.filter(function(s){return s.kind==='u';}).length+' unidades, 4 repasos y un examen final</p>'))+
-    '</div>'+(cur&&cur.nx?'<a class="go" href="'+esc(cur.nx.url)+'">Continuar ▶</a>':'')+'</div><div class="vt-path"><svg aria-hidden="true"></svg>';
+function curOf(stops){return stops.filter(function(s){return s.tot&&s.dn<s.tot;})[0]||null;}
+function pathHtml(c,stops,cur){
+  var h='<div class="vt-path'+(stops.some(function(s){return s.kind==='x';})?' ex':'')+'"><svg aria-hidden="true"></svg>';
   stops.forEach(function(s,i){
     var big=cur===s,done=s.tot&&s.dn===s.tot;
     var p=s.tot?Math.round(s.dn*100/s.tot):0;
+    var ip=s.kind==='u'&&IPA[c]&&IPA[c][s.num-1];
     var node;
     if(s.kind==='r')node='<div class="vt-md'+(done?' done':'')+'"><i>🏅</i>R'+s.num+'</div>';
-    else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+IMGB+s.img+'" alt=""></div>'+(done?'<span class="vt-ok">✓</span>':'')+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="vt-ipa">'+esc(IPA[c][s.num-1][0])+'</span>':'');
-    var sub=s.kind==='r'?'Repaso '+s.num:(s.kind==='f'?'Final':'Unit '+s.num);
-    var info=s.tot?(done?'✓ Completada':s.dn+' de '+s.tot+' hechas'):s.acts+' actividades';
-    h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+secUrl(c,s.n)+'">'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.kind==='r'?s.name:s.name)+'</b>'+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="ex">'+esc(IPA[c][s.num-1][1])+'</span>':'')+'<span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
+    else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+s.img+'" alt=""></div>'+(done?'<span class="vt-ok">✓</span>':'')+(ip?'<span class="vt-ipa">'+esc(ip[0])+'</span>':(s.kind==='x'&&s.num?'<span class="vt-ipa nm">'+s.num+'</span>':''));
+    var sub=s.kind==='x'?s.sub:(s.kind==='r'?'Repaso '+s.num:(s.kind==='f'?'Final':'Unit '+s.num));
+    var info=s.tot?(done?'✓ Completado':s.dn+' de '+s.tot+' hechas'):s.acts+' actividades';
+    h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+secUrl(c,s.n)+'">'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.name)+'</b>'+(ip?'<span class="ex">'+esc(ip[1])+'</span>':'')+'<span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
   });
-  h+='</div>';
+  return h+'</div>';
+}
+function css(){if(!document.getElementById('vt-css')){var s=document.createElement('style');s.id='vt-css';s.textContent=CSS;document.head.appendChild(s);}}
+function mount(box){layout(box);var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){layout(box);},120);});
+  [].forEach.call(box.querySelectorAll('img'),function(im){if(!im.complete)im.addEventListener('load',function(){layout(box);},{once:true});});}
+/* usado por ve_mapa / ve_examen: solo el camino, dentro de su portada */
+window.VE_CAMINO_PATH=function(slot,c,st){try{css();var stops=parse(st,c);if(!stops.length)return false;slot.classList.add('vt');slot.innerHTML=pathHtml(c,stops,curOf(stops));mount(slot);return true;}catch(e){if(window.console)console.warn('VE CAMINO',e);return false;}};
+function render(c,st){
+  var stops=parse(st,c);if(!stops.length)return;
+  var cur=curOf(stops);
+  var tot=0,dn=0;stops.forEach(function(s){tot+=s.tot;dn+=s.dn;});var pc=tot?Math.round(dn*100/tot):0;
+  var h='<div class="vt-hero"><div class="rg" style="background:conic-gradient(#b4d4b9 0 '+pc+'%,rgba(255,255,255,.15) 0)"><b>'+pc+'%<small>del curso</small></b></div><div style="min-width:0;flex:1"><h3>'+esc(HT[c]||'Tu camino')+'</h3>'+
+    (cur?'<p>Estás en: <b>'+esc(cur.kind==='u'?'Unit '+cur.num+' · '+cur.name:(cur.kind==='r'?'Repaso '+cur.num:'Examen final'))+'</b></p>':(tot&&dn===tot?'<p><b>¡Has terminado el curso! 🎉</b></p>':'<p>'+stops.filter(function(s){return s.kind==='u';}).length+' unidades, 4 repasos y un examen final</p>'))+
+    '</div>'+(cur&&cur.nx?'<a class="go" href="'+esc(cur.nx.url)+'">Continuar ▶</a>':'')+'</div>'+pathHtml(c,stops,cur);
   var box=document.createElement('div');box.className='vt';box.id='vt-root';box.innerHTML=h;
   var s0=document.getElementById('section-0'),ul=s0&&s0.parentNode;
   if(ul&&ul.parentNode)ul.parentNode.insertBefore(box,ul.nextSibling);else{var cc=document.querySelector('.course-content');if(!cc)return;cc.appendChild(box);}
   document.body.classList.add('vt-on');
-  layout(box);var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){layout(box);},120);});
+  mount(box);
 }
 function layout(box){
   var mob=window.matchMedia('(max-width:640px)').matches,X=mob?XM:XS;
@@ -127,8 +133,8 @@ function layout(box){
   svg.innerHTML='<path d="'+d+'" fill="none" stroke="#c6d8cb" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>';
 }
 function run(){
-  if(window.__vtRan)return;var c=enabled();if(!c)return;CUR=c;if(secNum()&&(CFG.home||[]).indexOf(c)>=0)return;window.__vtRan=1;
-  if(!document.getElementById('vt-css')){var s=document.createElement('style');s.id='vt-css';s.textContent=CSS;document.head.appendChild(s);}
+  if(window.__vtRan)return;var c=enabled();if(c&&(CFG.courses||[]).indexOf(c)<0)return;if(!c)return;CUR=c;if(secNum()&&(CFG.home||[]).indexOf(c)>=0)return;window.__vtRan=1;
+  css();
   var sn=secNum();if(sn)document.body.classList.add('vt-sec');getState(c).then(function(st){if(sn)renderSec(c,st,sn);else render(c,st);}).catch(function(e){if(window.console)console.warn('VE CAMINO',e);});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();

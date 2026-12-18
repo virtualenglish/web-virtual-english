@@ -193,6 +193,9 @@ function renderMap(cid,md){
     '<a class="vx-tool" href="'+M.cfg.wwwroot+'/blocks/xp/index.php/ladder/'+cid+'"><i>🏆</i>Ranking</a>'+
     (cert?(cert.l||!cert.c.url?'<span class="vx-tool off"><i>🎓</i>Certificado 🔒</span>':'<a class="vx-tool" href="'+esc(cert.c.url)+'"><i>🎓</i>Certificado</a>'):'')+'</div>';
   /* destrezas */
+  var PATHM=window.VE_CAMINO&&(VE_CAMINO.path||[]).indexOf(+cid)>=0;
+  if(PATHM)h+='<div class="vx-hd"><h4>Tu camino</h4></div><div id="vt-slot"></div>';
+  if(!PATHM){
   var groups=ex.t==='c'?[['u',['u']],['r',['r']],['l',['l']],['w',['w']],['s',['s']]]:[['g',['gr','v']],['r',['r']],['l',['l']],['w',['w']],['s',['s']]];
   h+='<div class="vx-hd"><h4>Las 5 partes del examen</h4></div><div class="vx-sk">';
   groups.forEach(function(g){
@@ -242,6 +245,7 @@ function renderMap(cid,md){
     });
     h+='</table><div class="vx-leg"><span><b style="background:#2f8a5f"></b>Hecha</span><span><b style="background:#9fcfa8"></b>A medias</span><span><b style="background:#1b263b"></b>La siguiente</span><span><b style="background:#eef0f2"></b>Pendiente</span></div>'+(hid?'<button class="vx-all" data-vx="all">Ver los '+rows.length+' tests</button>':'')+'</div></details>';
   }
+  }
   /* simulacros */
   var simSec=md.secs.filter(function(s){return s.kind==='sim';})[0];
   if(simSec){
@@ -267,6 +271,7 @@ function renderMap(cid,md){
   }
   var box=document.createElement('div');box.className='vx';box.id='vx-root';box.innerHTML=h;
   var a=anchor();if(!a)return;a.parentNode.insertBefore(box,a);
+  if(PATHM){var tries=0,slot=box.querySelector('#vt-slot');(function go(){if(window.VE_CAMINO_PATH){window.VE_CAMINO_PATH(slot,+cid,window.__vxSt);}else if(tries++<40)setTimeout(go,150);})();}
   document.body.classList.add('vx-on');
   if(window.innerWidth<=600)[].forEach.call(box.querySelectorAll('details.vx-fold'),function(d){d.open=false;});
   box.addEventListener('click',function(e){
@@ -312,7 +317,7 @@ function run(){
   if(window.__vxRan)return;var cid=enabled();if(!cid)return;window.__vxRan=1;
   var n=+(new URLSearchParams(location.search).get('section')||0);
   injectCSS();if(!n)document.body.classList.add('vx-on');
-  getState(cid).then(function(st){var md=model(cid,st);if(n)renderSection(cid,n,md);else renderMap(cid,md);})
+  getState(cid).then(function(st){window.__vxSt=st;var md=model(cid,st);if(n)renderSection(cid,n,md);else renderMap(cid,md);})
   .catch(function(e){document.body.classList.remove('vx-on');if(window.console)console.warn('VE EXAMEN',e);});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
