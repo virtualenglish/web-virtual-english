@@ -11,6 +11,8 @@ function getState(c){return fetch(M.cfg.wwwroot+'/lib/ajax/service.php?sesskey='
 function secUrl(c,n){return M.cfg.wwwroot+'/course/view.php?id='+c+'&section='+n;}
 function cap(s){s=s.toLowerCase();s=s.charAt(0).toUpperCase()+s.slice(1);s=s.replace(/([?!.]\s+)([a-z])/g,function(a,b,c){return b+c.toUpperCase();});return s.replace(/\bi('d)?\b/g,function(a){return a.toUpperCase().replace("'D","'d");}).replace(/\b(spain|espain|jess|english|l)\b/g,function(w){return w==='l'?'L':w.charAt(0).toUpperCase()+w.slice(1);});}
 function imgOf(c,num){return c===101?'tv_u'+('0'+num).slice(-2)+'.jpg':'pr'+c+'_u'+('0'+num).slice(-2)+'.jpg';}
+var IPA={108:[['/ɪ/ · /iː/','ship · sheep'],['/ə/','about'],['/eɪ/ /aʊ/','day · now'],['/θ/ · /ð/','think · this'],['/b/ /v/ /h/','berry · very'],['/s/ /z/ /ʃ/','Spain · zoo · she'],['-ed · -s','worked · dogs'],['o O o','phoTOgrapher'],['dum di DUM','a CUP of TEA'],['‿','turn‿it‿off'],['↗ ↘','Really?'],['✗ → ✓','Wednesday']],
+109:[['/ɫ/','feel · milk'],['/ʌ/ · /ɒ/','cup · cop'],['/ɜː/ /ɑː/','bird · heart'],['/str/ /ksθ/','street · sixth'],['/j/ · /dʒ/','yes · Jess'],['/tʰ/ · /ʔ/','ten · football'],['PHO → TO','photography'],["'d · 'll","I'd · we'll"],['dʒ‿','did‿you'],['¡TEA!','not coffee'],['↗ 〰 ↘','Really?'],['⚠','colonel']]};
 var HT={101:'Tu camino por los tiempos verbales',108:'Tu camino de pronunciación',109:'Tu camino de pronunciación avanzada'};
 var CSS='\
 .vt{font-family:"League Spartan",system-ui,sans-serif;color:#1b263b;margin:6px 0 24px}.vt *{box-sizing:border-box}.vt a{text-decoration:none!important}\
@@ -35,6 +37,8 @@ var CSS='\
 .vt-lb em{font-style:normal;background:#1b263b;color:#fff;border-radius:99px;padding:6px 15px;font-weight:800;font-size:14.5px;margin-top:6px;width:max-content}\
 body.vt-on .course-content ul.topics>li.section:not(#section-0){display:none!important}\
 body.vt-on .ve-pg{display:none!important}\
+.vt-ipa{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);background:#fff;color:#1b263b;border:2px solid #b4d4b9;border-radius:99px;padding:2px 11px;font:600 16px/1.3 "Noto Serif","Charis SIL","Doulos SIL",Georgia,"Times New Roman",serif;white-space:nowrap;box-shadow:0 2px 6px rgba(27,38,59,.12)}\
+.vt-row.big .vt-ipa{font-size:19px;padding:3px 14px}.vt-lb .ex{font-size:13.5px;color:#2f8a5f;font-weight:700}\
 body.vt-sec .ve-pg,body.vt-sec li#section-0,body.vt-sec #coursecontentcollapse0,body.vt-sec .course-content .collapsible-actions{display:none!important}\
 body.vt-sec .course-content ul.topics>li.section>.course-section-header{display:none!important}body.vt-sec .course-content ul.topics>li.section .collapse{display:block!important}\
 .vt-ban{display:flex;align-items:center;gap:18px;background:linear-gradient(120deg,#1b263b,#2c3e5c);color:#fff;border-radius:18px;padding:16px 20px;margin:0 0 14px;flex-wrap:wrap}\
@@ -99,7 +103,7 @@ function render(c,st){
     var p=s.tot?Math.round(s.dn*100/s.tot):0;
     var node;
     if(s.kind==='r')node='<div class="vt-md'+(done?' done':'')+'"><i>🏅</i>R'+s.num+'</div>';
-    else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+BASE+'img/'+s.img+'" alt="" loading="lazy"></div>'+(done?'<span class="vt-ok">✓</span>':'');
+    else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+BASE+'img/'+s.img+'" alt="" loading="lazy"></div>'+(done?'<span class="vt-ok">✓</span>':'')+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="vt-ipa">'+esc(IPA[c][s.num-1][0])+'</span>':'');
     var sub=s.kind==='r'?'Repaso '+s.num:(s.kind==='f'?'Final':'Unit '+s.num);
     var info=s.tot?(done?'✓ Completada':s.dn+' de '+s.tot+' hechas'):s.acts+' actividades';
     h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+secUrl(c,s.n)+'">'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.kind==='r'?s.name:s.name)+'</b><span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
