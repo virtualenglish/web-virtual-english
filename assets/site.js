@@ -97,7 +97,14 @@ setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;cons
 /* Donky: micrófono. Google no deja usar el micro dentro de su marco: grabamos aquí y se lo pasamos al chat (igual que en el aula virtual) */
 (function(){
   if(!document.getElementById('dkpanel')||window.__veDkMic)return;window.__veDkMic=1;
-  var mr=null,ch=[],tmo=null;
+  var mr=null,ch=[],tmo=null,vt=null,ac=null;
+  /* VAD: corta solo al callarse (1,2 s de silencio tras hablar; 12 s si no se dice nada) y manda el nivel del micro al chat */
+  function vad(st,reply){try{ac=new (window.AudioContext||window.webkitAudioContext)();var an=ac.createAnalyser();an.fftSize=1024;ac.createMediaStreamSource(st).connect(an);var buf=new Float32Array(an.fftSize),t0=Date.now(),spoke=false,last=Date.now(),floor=0.008;
+    vt=setInterval(function(){an.getFloatTimeDomainData(buf);var s=0;for(var i=0;i<buf.length;i++)s+=buf[i]*buf[i];var r=Math.sqrt(s/buf.length);reply({dkm:'lvl',v:Math.min(1,r*10)});
+      var el=Date.now()-t0;if(el<350){floor=Math.min(0.04,Math.max(floor,r));return}
+      if(r>Math.max(0.018,floor*2.2)){spoke=true;last=Date.now()}
+      if(mr&&mr.state==='recording'&&((spoke&&Date.now()-last>1200)||(!spoke&&el>12000)))mr.stop();
+    },100)}catch(e){}}
   window.addEventListener('message',function(e){
     var d=e.data;if(d&&d.dk&&d.dkst){var hh='';try{hh=new URL(e.origin).hostname}catch(x){}if(/\.googleusercontent\.com$/.test(hh)&&window.__veDkCam)window.__veDkCam(String(d.dkst));return}
     if(!d||!d.dk||!d.dkq)return;
@@ -112,10 +119,10 @@ setInterval(()=>{if(p||document.hidden)return;const a=s[i];i=(i+1)%s.length;cons
         var mt=MediaRecorder.isTypeSupported('audio/webm')?'audio/webm':(MediaRecorder.isTypeSupported('audio/mp4')?'audio/mp4':'');
         ch=[];mr=mt?new MediaRecorder(st,{mimeType:mt}):new MediaRecorder(st);
         mr.ondataavailable=function(ev){if(ev.data&&ev.data.size)ch.push(ev.data)};
-        mr.onstop=function(){clearTimeout(tmo);st.getTracks().forEach(function(t){t.stop()});
+        mr.onstop=function(){clearTimeout(tmo);clearInterval(vt);try{if(ac)ac.close()}catch(x){}ac=null;st.getTracks().forEach(function(t){t.stop()});
           var b=new Blob(ch,{type:mr.mimeType||mt||'audio/webm'});var fr=new FileReader();
           fr.onload=function(){reply({dkm:'audio',b64:String(fr.result).split(',')[1]||'',mime:b.type})};fr.readAsDataURL(b)};
-        mr.start();reply({dkm:'rec'});tmo=setTimeout(function(){if(mr&&mr.state==='recording')mr.stop()},60000);
+        mr.start();reply({dkm:'rec'});if(d.vad)vad(st,reply);tmo=setTimeout(function(){if(mr&&mr.state==='recording')mr.stop()},60000);
       }).catch(function(){reply({dkm:'err',msg:'No puedo usar tu micrófono 🎙️. Dale permiso en el candado de la barra de direcciones y vuelve a probar.'})});
       return;
     }
