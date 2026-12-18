@@ -1,0 +1,56 @@
+{
+ "intro": "En inglés hay letras que se escriben pero no se pronuncian jamás:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "[w]rite",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "[k]now",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "lis[t]en",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "i[s]land",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "ca[l]m",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "Wed[n]esday",
+     "ipa": "ˈwenzdeɪ",
+     "note": ""
+    },
+    {
+     "w": "dou[b]t",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "hou[r]",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Ten en cuenta que <i>clothes</i> suena casi como «close»."
+  }
+ ],
+ "h": "Letras mudas",
+ "orig": "No se pronuncian: <i>w</i>rite, <i>k</i>now, lis<i>t</i>en, i<i>s</i>land, ca<i>l</i>m, Wed<i>n</i>esday (/ˈwenzdeɪ/), dou<i>b</i>t, hou<i>r</i>. Y <i>clothes</i> suena casi como «close»."
+}

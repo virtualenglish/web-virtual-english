@@ -1,0 +1,31 @@
+{
+ "intro": "",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    "Pon la punta de la lengua entre los dientes (o detrás de los de arriba).",
+    "Sopla."
+   ]
+  },
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "sink",
+     "ok": "think"
+    },
+    {
+     "no": "dis",
+     "ok": "this"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Cuidado: si cambias la posición de la lengua, cambias la palabra."
+  }
+ ],
+ "h": "Cómo se colocan",
+ "orig": "Pon la punta de la lengua entre los dientes (o detrás de los de arriba) y sopla. Si dices <i>sink</i> en lugar de <i>think</i>, o <i>dis</i> en lugar de <i>this</i>, cambias la palabra."
+}

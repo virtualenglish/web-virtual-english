@@ -1,0 +1,39 @@
+{
+ "intro": "Atención a estas palabras: su acentuación no funciona igual que en español.",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Español vs. inglés",
+     "title": "Parecidas al español",
+     "desc": "Tienen un acento diferente al que usamos en español.",
+     "ex": [
+      "<b>CHO</b>colate",
+      "<b>VE</b>getable",
+      "<b>COM</b>fortable",
+      "<b>IN</b>teresting",
+      "ho<b>TEL</b>",
+      "e<b>VENT</b>",
+      "<b>CA</b>tegory"
+     ]
+    },
+    {
+     "tag": "Nombre vs. verbo",
+     "title": "Pares verbo / nombre",
+     "desc": "La sílaba tónica cambia según sea sustantivo o verbo.",
+     "ex": [
+      "a <b>RE</b>cord",
+      "to re<b>CORD</b>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "No te fíes de los parecidos con el español: comprueba siempre dónde recae el golpe de voz."
+  }
+ ],
+ "h": "Trampas para hispanohablantes",
+ "orig": "Palabras parecidas al español pero con otro acento: <i><b>CHO</b>colate, <b>VE</b>getable, <b>COM</b>fortable, <b>IN</b>teresting, ho<b>TEL</b>, e<b>VENT</b>, <b>CA</b>tegory</i>. Y los pares verbo/nombre: <i>a <b>RE</b>cord / to re<b>CORD</b></i>."
+}

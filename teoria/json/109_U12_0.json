@@ -1,0 +1,76 @@
+{
+ "intro": "Estas palabras no se leen como se escriben: memoriza su pronunciación.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "colonel",
+     "ipa": "ˈkɜːnl",
+     "note": ""
+    },
+    {
+     "w": "Leicester",
+     "ipa": "ˈlestə",
+     "note": ""
+    },
+    {
+     "w": "Worcester",
+     "ipa": "ˈwʊstə",
+     "note": ""
+    },
+    {
+     "w": "recipe",
+     "ipa": "ˈresəpi",
+     "note": ""
+    },
+    {
+     "w": "queue",
+     "ipa": "kjuː",
+     "note": ""
+    },
+    {
+     "w": "su[b]tle",
+     "ipa": "ˈsʌtl",
+     "note": ""
+    },
+    {
+     "w": "recei[p]t",
+     "ipa": "rɪˈsiːt",
+     "note": ""
+    },
+    {
+     "w": "de[b]t",
+     "ipa": "det",
+     "note": ""
+    },
+    {
+     "w": "mus[c]le",
+     "ipa": "ˈmʌsl",
+     "note": ""
+    },
+    {
+     "w": "suite",
+     "ipa": "swiːt",
+     "note": ""
+    },
+    {
+     "w": "thorough",
+     "ipa": "ˈθʌrə",
+     "note": ""
+    },
+    {
+     "w": "choir",
+     "ipa": "ˈkwaɪə",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "No intentes aplicar reglas fonéticas tradicionales con ellas: apréndelas directamente de memoria."
+  }
+ ],
+ "h": "Palabras que engañan",
+ "orig": "<i>colonel</i> /ˈkɜːnl/, <i>Leicester</i> /ˈlestə/, <i>Worcester</i> /ˈwʊstə/, <i>recipe</i> /ˈresəpi/, <i>queue</i> /kjuː/, <i>subtle</i> /ˈsʌtl/, <i>receipt</i> /rɪˈsiːt/, <i>debt</i> /det/, <i>muscle</i> /ˈmʌsl/, <i>suite</i> /swiːt/, <i>thorough</i> /ˈθʌrə/, <i>choir</i> /ˈkwaɪə/. No se leen como se escriben: apréndelas de memoria."
+}

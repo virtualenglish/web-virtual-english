@@ -1,0 +1,37 @@
+{
+ "intro": "En inglés británico estándar, la <b>r</b> no siempre se pronuncia:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Suena",
+     "title": "Antes de vocal",
+     "desc": "La <b>r</b> solo suena si va justo delante de una vocal.",
+     "ex": [
+      "red",
+      "very"
+     ]
+    },
+    {
+     "tag": "Muda",
+     "title": "En otros casos",
+     "desc": "No se pronuncia: alarga o cambia la vocal anterior.",
+     "ex": [
+      "bird",
+      "heart",
+      "hair",
+      "car",
+      "here"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si marcas la <b>r</b> como en español, sonarás muy extranjero."
+  }
+ ],
+ "h": "La r que no suena",
+ "orig": "En inglés británico estándar la <b>r</b> solo suena antes de vocal (<i>red, very</i>). En <i>bird, heart, hair, car, here</i> no se pronuncia: alarga o cambia la vocal anterior. Si la marcas como en español, suenas muy extranjero."
+}

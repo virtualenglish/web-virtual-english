@@ -1,0 +1,34 @@
+{
+ "intro": "La combinación <b>th</b> se pronuncia de dos formas distintas:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/θ/",
+     "title": "Sorda",
+     "desc": "Como la «z» de España.",
+     "ex": [
+      "think",
+      "three",
+      "Thursday",
+      "bath"
+     ]
+    },
+    {
+     "tag": "/ð/",
+     "title": "Sonora",
+     "desc": "La misma posición pero vibrando la garganta.",
+     "ex": [
+      "this",
+      "the",
+      "mother",
+      "with"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Dos th distintas",
+ "orig": "<b>/θ/</b> sorda, como la «z» de España: <i>think, three, Thursday, bath</i>. <b>/ð/</b> sonora, la misma posición pero vibrando la garganta: <i>this, the, mother, with</i>."
+}

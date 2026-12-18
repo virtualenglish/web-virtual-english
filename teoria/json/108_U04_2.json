@@ -1,0 +1,34 @@
+{
+ "intro": "¡Partes con ventaja! En tu acento ya utilizas estos dos sonidos a diario:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/θ/",
+     "title": "Sonido directo",
+     "desc": "Ya tienes este sonido completamente dominado en tu español.",
+     "ex": [
+      "zapato",
+      "cielo"
+     ]
+    },
+    {
+     "tag": "/ð/",
+     "title": "«d» suave",
+     "desc": "Es la «d» suave de estas palabras, pero con la lengua un poco más adelante.",
+     "ex": [
+      "nada",
+      "dedo"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "¡Úsalas! No tengas miedo de sacar la lengua: ya haces estos movimientos todos los días."
+  }
+ ],
+ "h": "La ventaja del español de España",
+ "orig": "Ya tienes /θ/ en «zapato» y «cielo». La /ð/ es la «d» suave de «nada» o «dedo», pero un poco más adelante. ¡Úsalas!"
+}

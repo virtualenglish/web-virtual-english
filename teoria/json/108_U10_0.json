@@ -1,0 +1,28 @@
+{
+ "intro": "Cuando una palabra acaba en consonante y la siguiente empieza por vocal, se enlazan de forma natural:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Se escribe",
+    "Se pronuncia"
+   ],
+   "rows": [
+    [
+     "<i>an apple</i>",
+     "«a-napple»"
+    ],
+    [
+     "<i>turn it off</i>",
+     "«tur-ni-toff»"
+    ],
+    [
+     "<i>pick it up</i>",
+     "«pi-ki-tup»"
+    ]
+   ]
+  }
+ ],
+ "h": "Las palabras se unen",
+ "orig": "Consonante + vocal se enlazan: <i>an apple</i> suena «a-napple», <i>turn it off</i> suena «tur-ni-toff», <i>pick it up</i> «pi-ki-tup»."
+}

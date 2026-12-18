@@ -1,0 +1,28 @@
+{
+ "intro": "El auxiliar acentuado muestra convicción al hablar:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Ejemplo",
+    "Efecto"
+   ],
+   "rows": [
+    [
+     "<i>I <b>do</b> like it!</i>",
+     "Muestra convicción"
+    ],
+    [
+     "<i>It <b>was</b> good!</i>",
+     "Muestra convicción"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Es muy útil en el speaking: «<i>I <b>do</b> think tourism helps</i>»."
+  }
+ ],
+ "h": "Énfasis para sonar convencido",
+ "orig": "<i>I <b>do</b> like it!</i> <i>It <b>was</b> good!</i> El auxiliar acentuado muestra convicción. Es muy útil en el speaking: «I <b>do</b> think tourism helps»."
+}

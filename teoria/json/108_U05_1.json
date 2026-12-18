@@ -1,0 +1,36 @@
+{
+ "intro": "<b>/w/</b> es una «u» rápida con los labios redondos.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "wine",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "would",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "west",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "guain / buain",
+     "ok": "wine"
+    }
+   ]
+  }
+ ],
+ "h": "La w no es «gu»",
+ "orig": "<b>/w/</b> es una «u» rápida con los labios redondos: <i>wine, would, west</i>. No digas «guain» ni «buain»."
+}

@@ -1,0 +1,35 @@
+{
+ "intro": "Aprende a diferenciar el sonido /ʒ/ de /dʒ/:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/ʒ/",
+     "title": "«ll» suave",
+     "desc": "Como la «ll» argentina suave (no es /s/ ni /dʒ/).",
+     "ex": [
+      "vision",
+      "usually",
+      "measure",
+      "pleasure",
+      "television",
+      "garage"
+     ]
+    },
+    {
+     "tag": "/dʒ/",
+     "title": "«ch» con voz",
+     "desc": "Como una «ch» con voz.",
+     "ex": [
+      "job",
+      "gym",
+      "age"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "/ʒ/, el sonido de vision",
+ "orig": "Es la «ll» argentina suave: <i>vision, usually, measure, pleasure, television, garage</i>. No es /s/ ni /dʒ/. Y <b>/dʒ/</b> (job, gym, age) es como una «ch» con voz."
+}

@@ -1,0 +1,36 @@
+{
+ "intro": "En una frase en inglés no todas las palabras pesan lo mismo al hablar:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Fuertes",
+     "title": "Con significado",
+     "desc": "Se acentúan: nombres, verbos, adjetivos, adverbios y negativas.",
+     "ex": [
+      "WANT",
+      "GO",
+      "BEACH"
+     ]
+    },
+    {
+     "tag": "Débiles",
+     "title": "Palabras pequeñas",
+     "desc": "Se pronuncian rápido y flojas, sin marcar golpe.",
+     "ex": [
+      "I",
+      "to",
+      "the"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Marca solo el golpe en las palabras con fuerza: <i>I <b>WANT</b> to <b>GO</b> to the <b>BEACH</b></i>."
+  }
+ ],
+ "h": "El inglés va a golpes",
+ "orig": "En una frase solo se acentúan las palabras con significado (nombres, verbos, adjetivos, adverbios, negativas). Las pequeñas se dicen rápido y flojas: <i>I <b>WANT</b> to <b>GO</b> to the <b>BEACH</b></i>."
+}

@@ -1,0 +1,31 @@
+{
+ "intro": "El inglés tiene muchos grupos de consonantes al final que solemos borrar:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "asked",
+     "ipa": "ɑːskt",
+     "note": ""
+    },
+    {
+     "w": "months",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "texts",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Dilo despacio y luego acelera."
+  }
+ ],
+ "h": "No te comas el final",
+ "orig": "El inglés tiene muchos grupos de consonantes al final: <i>asked</i> /ɑːskt/, <i>months</i>, <i>texts</i>. El español tiende a borrarlos. Dilo despacio y luego acelera."
+}

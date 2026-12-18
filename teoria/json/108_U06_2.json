@@ -1,0 +1,53 @@
+{
+ "intro": "Cuatro sonidos que solemos mezclar pero que marcan la diferencia:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/ʃ/",
+     "title": "sh",
+     "desc": "El «shh» de pedir silencio.",
+     "ex": [
+      "she",
+      "shop"
+     ]
+    },
+    {
+     "tag": "/tʃ/",
+     "title": "ch",
+     "desc": "Nuestra «ch» de siempre.",
+     "ex": [
+      "cheap",
+      "watch"
+     ]
+    },
+    {
+     "tag": "/dʒ/",
+     "title": "j",
+     "desc": "Una «ch» sonora que vibra.",
+     "ex": [
+      "job",
+      "Jane",
+      "age"
+     ]
+    },
+    {
+     "tag": "/j/",
+     "title": "y",
+     "desc": "Una «i» rápida, nunca «llo».",
+     "ex": [
+      "yes",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Cuidado con la /j/: pronúnciala como una «i» rápida para no confundir palabras como <i>yes</i> ≠ <i>Jess</i>."
+  }
+ ],
+ "h": "sh, ch, j, y",
+ "orig": "<b>/ʃ/</b> (she, shop) es el «shh» de silencio. <b>/tʃ/</b> (cheap, watch) es nuestra «ch». <b>/dʒ/</b> (job, Jane, age) es una «ch» que vibra. <b>/j/</b> (yes, you) es una «i» rápida, no «llo»: <i>yes</i> ≠ <i>Jess</i>."
+}

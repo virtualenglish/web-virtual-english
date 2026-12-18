@@ -1,0 +1,32 @@
+{
+ "intro": "Identifica la vocal correcta fijándote en estas combinaciones con 'r':",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Grafías",
+    "Sonido",
+    "Ejemplos"
+   ],
+   "rows": [
+    [
+     "<i>ir, ur, er, ear</i>+consonante, <i>wor</i>",
+     "normalmente /ɜː/",
+     "first, turn, term, learn, world"
+    ],
+    [
+     "<i>ar</i>",
+     "/ɑː/",
+     "park"
+    ],
+    [
+     "<i>air, are, ear, ere</i>",
+     "a menudo /eə/",
+     "chair, share, bear, there"
+    ]
+   ]
+  }
+ ],
+ "h": "Pistas de escritura",
+ "orig": "<i>ir, ur, er, ear+consonante, wor</i> → normalmente /ɜː/ (first, turn, term, learn, world). <i>ar</i> → /ɑː/ (park). <i>air, are, ear, ere</i> → a menudo /eə/ (chair, share, bear, there)."
+}

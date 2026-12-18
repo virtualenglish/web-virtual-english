@@ -1,0 +1,32 @@
+{
+ "intro": "El sonido de la <b>-s</b> final cambia según el sonido que va justo antes:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Sonido",
+    "Cuándo se usa",
+    "Ejemplos"
+   ],
+   "rows": [
+    [
+     "<b>/s/</b>",
+     "Después de sordos",
+     "<i>cats</i>, <i>works</i>"
+    ],
+    [
+     "<b>/z/</b>",
+     "Después de sonoros",
+     "<i>dogs</i>, <i>plays</i>"
+    ],
+    [
+     "<b>/ɪz/</b>",
+     "Después de s, z, sh, ch, j",
+     "<i>buses</i>, <i>watches</i>, <i>pages</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Tres sonidos para -s",
+ "orig": "<b>/s/</b> después de sordos: <i>cats, works</i>. <b>/z/</b> después de sonoros: <i>dogs, plays</i>. <b>/ɪz/</b> después de s, z, sh, ch, j: <i>buses, watches, pages</i>."
+}

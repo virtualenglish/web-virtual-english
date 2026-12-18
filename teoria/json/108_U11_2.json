@@ -1,0 +1,31 @@
+{
+ "intro": "El español es más plano; en inglés, una entonación plana suena aburrida o borde.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Entonación",
+    "Efecto / Intención",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "Más subidas y bajadas",
+     "Más simpatía",
+     "<i>Thank you ↘↗</i>"
+    ],
+    [
+     "Subida final (↗)",
+     "Para pedir que repitan",
+     "<i>Sorry? ↗</i>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Más subidas y bajadas = más simpatía."
+  }
+ ],
+ "h": "Sonar amable",
+ "orig": "El español es más plano; en inglés, una entonación plana suena aburrida o borde. Más subidas y bajadas = más simpatía: <i>Thank you ↘↗</i>, <i>Sorry? ↗</i> para pedir que repitan."
+}

@@ -1,0 +1,50 @@
+{
+ "intro": "La terminación <b>-ed</b> tiene tres pronunciaciones según el sonido anterior:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/t/",
+     "title": "Sonidos sordos",
+     "desc": "Después de p, k, f, s, sh, ch",
+     "ex": [
+      "worked",
+      "stopped",
+      "washed"
+     ]
+    },
+    {
+     "tag": "/d/",
+     "title": "Sonoros y vocales",
+     "desc": "Después de sonidos sonoros y vocales",
+     "ex": [
+      "played",
+      "lived",
+      "cleaned"
+     ]
+    },
+    {
+     "tag": "/ɪd/",
+     "title": "Sílaba extra",
+     "desc": "Solo después de t o d",
+     "ex": [
+      "wanted",
+      "needed"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "«work-ed» (con sílaba de más)",
+     "ok": "worked"
+    }
+   ]
+  }
+ ],
+ "h": "Tres sonidos para -ed",
+ "orig": "<b>/t/</b> después de sonidos sordos (p, k, f, s, sh, ch): <i>worked, stopped, washed</i>. <b>/d/</b> después de sonidos sonoros y vocales: <i>played, lived, cleaned</i>. <b>/ɪd/</b> (sílaba extra) solo después de t o d: <i>wanted, needed</i>. Error típico: decir «work-ed» con sílaba de más."
+}

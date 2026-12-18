@@ -1,0 +1,34 @@
+{
+ "intro": "",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Tras /s/",
+     "title": "Sin aire",
+     "desc": "La <b>p</b>, <b>t</b> y <b>k</b> no llevan aire.",
+     "ex": [
+      "spin",
+      "stop",
+      "sky"
+     ]
+    },
+    {
+     "tag": "Inicial",
+     "title": "Con aire",
+     "desc": "La <b>p</b> inicial sí expulsa aire.",
+     "ex": [
+      "pin"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Por eso <i>spin</i> y <i>pin</i> suenan distintas."
+  }
+ ],
+ "h": "Después de s, sin aire",
+ "orig": "En <i>spin, stop, sky</i> la p, t, k no llevan aire. Por eso <i>spin</i> y <i>pin</i> suenan distintas."
+}

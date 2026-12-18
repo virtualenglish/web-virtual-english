@@ -1,0 +1,32 @@
+{
+ "intro": "Cómo cambia la entonación según lo que quieras transmitir:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Actitud",
+    "Cómo suena"
+   ],
+   "rows": [
+    [
+     "<b>Sorpresa</b>",
+     "Subida grande y voz alta (<i>Really?!</i>)"
+    ],
+    [
+     "<b>Enfado</b>",
+     "Bajadas fuertes y cortas en cada palabra importante"
+    ],
+    [
+     "<b>Ironía</b>",
+     "Melodía exagerada o demasiado plana en algo «positivo» (<i>Oh, great.</i>)"
+    ],
+    [
+     "<b>Duda</b>",
+     "Sube y baja (〰), voz más lenta (<i>Well… maybe.</i>)"
+    ]
+   ]
+  }
+ ],
+ "h": "Cuatro actitudes",
+ "orig": "<b>Sorpresa</b>: subida grande y voz alta (<i>Really?!</i>). <b>Enfado</b>: bajadas fuertes y cortas en cada palabra importante. <b>Ironía</b>: melodía exagerada o demasiado plana en algo «positivo» (<i>Oh, great.</i>). <b>Duda</b>: sube y baja (〰), voz más lenta (<i>Well… maybe.</i>)."
+}

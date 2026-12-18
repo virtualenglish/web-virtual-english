@@ -1,0 +1,31 @@
+{
+ "intro": "La <b>h</b> inglesa no es una jota ni es muda: se pronuncia como un suave suspiro.",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/h/",
+     "title": "Solo aire",
+     "desc": "Como al empañar un cristal. No es la jota española (demasiado fuerte) ni muda.",
+     "ex": [
+      "house",
+      "hello",
+      "hot"
+     ]
+    },
+    {
+     "tag": "Muda",
+     "title": "No suena",
+     "desc": "Ojo: en estas palabras no se pronuncia.",
+     "ex": [
+      "hour",
+      "honest"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "La h es un suspiro",
+ "orig": "<b>/h/</b> es solo aire, como cuando empañas un cristal: <i>house, hello, hot</i>. No es la jota española (demasiado fuerte) ni muda. Ojo: en <i>hour, honest</i> no suena."
+}

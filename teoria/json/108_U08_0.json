@@ -1,0 +1,37 @@
+{
+ "intro": "En inglés, colocar bien el acento es fundamental para que te entiendan.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Sílaba",
+    "Cómo suena"
+   ],
+   "rows": [
+    [
+     "Acentuada",
+     "Más larga, más fuerte y más aguda."
+    ],
+    [
+     "Las demás",
+     "Se reducen (muchas veces a schwa)."
+    ]
+   ]
+  },
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "<i>HOtel</i>",
+     "ok": "<i>hoTEL</i>"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si el acento va en el sitio equivocado, la palabra no se reconoce."
+  }
+ ],
+ "h": "El acento cambia todo",
+ "orig": "En inglés la sílaba acentuada es más larga, más fuerte y más aguda; las demás se reducen (muchas veces a schwa). Si el acento va en el sitio equivocado, la palabra no se reconoce: <i>HOtel</i> no, <i>hoTEL</i> sí."
+}

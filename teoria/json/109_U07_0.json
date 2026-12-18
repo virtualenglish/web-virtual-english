@@ -1,0 +1,28 @@
+{
+ "intro": "El acento se mueve al añadir terminaciones:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Familia",
+    "Cambio de acento"
+   ],
+   "rows": [
+    [
+     "photograph",
+     "<b>PHO</b>tograph, pho<b>TO</b>graphy, photo<b>GRA</b>phic"
+    ],
+    [
+     "economy",
+     "<b>E</b>conomy → e<b>CO</b>nomy, eco<b>NO</b>mic"
+    ],
+    [
+     "politics",
+     "<b>PO</b>litics, po<b>LI</b>tical, poli<b>TI</b>cian"
+    ]
+   ]
+  }
+ ],
+ "h": "Familias de palabras",
+ "orig": "El acento se mueve al añadir terminaciones: <b>PHO</b>tograph, pho<b>TO</b>graphy, photo<b>GRA</b>phic. Igual: <b>E</b>conomy → e<b>CO</b>nomy, eco<b>NO</b>mic; <b>PO</b>litics, po<b>LI</b>tical, poli<b>TI</b>cian."
+}

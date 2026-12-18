@@ -1,0 +1,32 @@
+{
+ "intro": "Una <b>t</b> o <b>d</b> entre consonantes casi no se oye:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Se escribe",
+    "Se dice"
+   ],
+   "rows": [
+    [
+     "<i>next day</i>",
+     "«nex day»"
+    ],
+    [
+     "<i>last night</i>",
+     "«las night»"
+    ],
+    [
+     "<i>sandwich</i>",
+     "«sanwich»"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "No es pereza: es como hablan los nativos."
+  }
+ ],
+ "h": "Sonidos que desaparecen",
+ "orig": "Una t o d entre consonantes casi no se oye: <i>next day</i> «nex day», <i>last night</i> «las night», <i>sandwich</i> «sanwich». No es pereza: es como hablan los nativos."
+}

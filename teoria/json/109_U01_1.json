@@ -1,0 +1,24 @@
+{
+ "intro": "Los hispanohablantes suelen decir una <b>l</b> clara y corta, o comérsela:",
+ "blocks": [
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "«word»",
+     "ok": "<i>world</i>"
+    },
+    {
+     "no": "«code»",
+     "ok": "<i>cold</i>"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "La <b>l oscura</b> dura un poco y se nota."
+  }
+ ],
+ "h": "El error típico",
+ "orig": "Los hispanohablantes dicen una l clara y corta, o se la comen: <i>world</i> suena «word» y <i>cold</i> suena «code». La l oscura dura un poco y se nota."
+}

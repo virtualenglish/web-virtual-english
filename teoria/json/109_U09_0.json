@@ -1,0 +1,49 @@
+{
+ "intro": "Si una palabra acaba en <b>d</b> o <b>t</b> y la siguiente empieza por <i>you</i>, los sonidos se funden:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Expresión",
+    "Se funde en..."
+   ],
+   "rows": [
+    [
+     "<i>did you</i>",
+     "/ˈdɪdʒə/"
+    ],
+    [
+     "<i>don't you</i>",
+     "/ˈdəʊntʃə/"
+    ],
+    [
+     "<i>would you</i>",
+     "/ˈwʊdʒə/"
+    ],
+    [
+     "<i>what do you</i>",
+     "«whaddya»"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "cols": [
+    "Otros casos",
+    "Cómo suena"
+   ],
+   "rows": [
+    [
+     "<i>handbag</i>",
+     "/ˈhæmbæg/"
+    ],
+    [
+     "<i>ten boys</i>",
+     "/tem bɔɪz/"
+    ]
+   ]
+  }
+ ],
+ "h": "Sonidos que se funden (asimilación)",
+ "orig": "Cuando una palabra acaba en d o t y la siguiente empieza por you, se funden: <i>did you</i> → /ˈdɪdʒə/, <i>don't you</i> → /ˈdəʊntʃə/, <i>would you</i> → /ˈwʊdʒə/, <i>what do you</i> → «whaddya». También <i>handbag</i> suena /ˈhæmbæg/ y <i>ten boys</i> /tem bɔɪz/."
+}

@@ -1,0 +1,32 @@
+{
+ "intro": "Diferencia estos dos sonidos fijándote en la posición de la boca:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/ʌ/",
+     "title": "/ʌ/",
+     "desc": "Boca medio abierta, labios sin redondear, como una «a» rápida de sorpresa: «¡ah!».",
+     "ex": [
+      "wonder"
+     ]
+    },
+    {
+     "tag": "/ɒ/",
+     "title": "/ɒ/",
+     "desc": "Boca más abierta y labios un poco redondos.",
+     "ex": [
+      "wander"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si dices <i>wonder</i> con /ɒ/, dices <i>wander</i> (pasear)."
+  }
+ ],
+ "h": "Cómo se dicen",
+ "orig": "<b>/ʌ/</b>: boca medio abierta, labios sin redondear, como una «a» rápida de sorpresa: «¡ah!». <b>/ɒ/</b>: boca más abierta y labios un poco redondos. Si dices <i>wonder</i> con /ɒ/, dices <i>wander</i> (pasear)."
+}

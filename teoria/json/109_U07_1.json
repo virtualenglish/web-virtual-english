@@ -1,0 +1,32 @@
+{
+ "intro": "Con estas terminaciones, el golpe de voz recae justo en la sílaba anterior:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Terminación",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "<i>-ic</i>, <i>-ical</i>",
+     "eco<b>NO</b>mic"
+    ],
+    [
+     "<i>-ity</i>",
+     "elec<b>TRI</b>city"
+    ],
+    [
+     "<i>-tion</i>",
+     "infor<b>MA</b>tion"
+    ],
+    [
+     "<i>-ian</i>",
+     "musi<b>CIA</b>n"
+    ]
+   ]
+  }
+ ],
+ "h": "Terminaciones que mandan",
+ "orig": "Con <i>-ic, -ical, -ity, -tion, -ian</i> el acento cae justo antes: eco<b>NO</b>mic, elec<b>TRI</b>city, infor<b>MA</b>tion, musi<b>CIA</b>n."
+}

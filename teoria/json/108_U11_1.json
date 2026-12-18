@@ -1,0 +1,33 @@
+{
+ "intro": "En una lista todo sube menos el último:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "↗ Sube",
+     "title": "Todos los elementos",
+     "desc": "La entonación sube en cada parte de la lista",
+     "ex": [
+      "apples ↗",
+      "bananas ↗"
+     ]
+    },
+    {
+     "tag": "↘ Baja",
+     "title": "Menos el último",
+     "desc": "La entonación baja al cerrar la enumeración",
+     "ex": [
+      "and oranges ↘"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Bajar la voz en el último elemento es fundamental: así el otro sabe que has terminado."
+  }
+ ],
+ "h": "Listas",
+ "orig": "En una lista todo sube menos el último: <i>apples ↗, bananas ↗ and oranges ↘</i>. Así el otro sabe que has terminado."
+}

@@ -1,0 +1,28 @@
+{
+ "intro": "Controla el tono final de la frase según el tipo de mensaje:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "↘",
+     "title": "Baja",
+     "desc": "Al final en afirmaciones y en preguntas con wh-",
+     "ex": [
+      "Where do you live? ↘"
+     ]
+    },
+    {
+     "tag": "↗",
+     "title": "Sube",
+     "desc": "En preguntas de sí/no y cuando no has terminado",
+     "ex": [
+      "Do you live here? ↗"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Bajar y subir",
+ "orig": "<b>↘ Baja</b> al final en afirmaciones y en preguntas con wh- (<i>Where do you live? ↘</i>). <b>↗ Sube</b> en preguntas de sí/no (<i>Do you live here? ↗</i>) y cuando no has terminado."
+}

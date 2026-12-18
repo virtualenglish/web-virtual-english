@@ -1,0 +1,28 @@
+{
+ "intro": "Cuando corriges algo, la palabra nueva lleva siempre el golpe de voz.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Ejemplo",
+    "Palabra con el golpe"
+   ],
+   "rows": [
+    [
+     "<i>I asked for <b>tea</b>, not <b>coffee</b>.</i>",
+     "<b>tea</b> / <b>coffee</b>"
+    ],
+    [
+     "<i>It's on <b>Tuesday</b>, not Thursday.</i>",
+     "<b>Tuesday</b>"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Para marcar la palabra nueva: súbela, alárgala y dila un poco más fuerte."
+  }
+ ],
+ "h": "Corregir y contrastar",
+ "orig": "Cuando corriges algo, la palabra nueva lleva el golpe: <i>I asked for <b>tea</b>, not <b>coffee</b>.</i> <i>It's on <b>Tuesday</b>, not Thursday.</i> Súbela, alárgala y dila un poco más fuerte."
+}

@@ -1,0 +1,28 @@
+{
+ "intro": "La entonación final cambia la intención de la coletilla:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "↘ Baja",
+     "title": "Buscar acuerdo",
+     "desc": "Buscas que el otro esté de acuerdo.",
+     "ex": [
+      "It's cold, isn't it?"
+     ]
+    },
+    {
+     "tag": "↗ Sube",
+     "title": "Pregunta real",
+     "desc": "Es una pregunta de verdad porque no estás seguro.",
+     "ex": [
+      "It's cold, isn't it?"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Question tags",
+ "orig": "<i>It's cold, isn't it?</i> Si la coletilla <b>baja</b> ↘, buscas que el otro esté de acuerdo. Si <b>sube</b> ↗, es una pregunta de verdad porque no estás seguro."
+}

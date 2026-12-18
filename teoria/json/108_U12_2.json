@@ -1,0 +1,20 @@
+{
+ "intro": "<b>/ŋ/</b> es una «n» que se queda en la garganta, sin «g» al final:",
+ "blocks": [
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "«sin-g»",
+     "ok": "<i>sing</i> /sɪŋ/"
+    },
+    {
+     "no": "«singuin»",
+     "ok": "<i>thinking</i> /ˈθɪŋkɪŋ/"
+    }
+   ]
+  }
+ ],
+ "h": "El final -ing",
+ "orig": "<b>/ŋ/</b> es una n que se queda en la garganta, sin g al final: <i>sing</i> /sɪŋ/, <i>thinking</i> /ˈθɪŋkɪŋ/. No digas «sin-g» ni «singuin»."
+}

@@ -1,0 +1,44 @@
+{
+ "intro": "Distingue las diferentes aperturas y matices de la familia de la «a»:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/æ/",
+     "title": "Cat",
+     "desc": "Boca muy abierta y estirada, entre «a» y «e».",
+     "ex": [
+      "cat"
+     ]
+    },
+    {
+     "tag": "/ʌ/",
+     "title": "Cut",
+     "desc": "«a» corta y relajada, boca a medio abrir.",
+     "ex": [
+      "cut"
+     ]
+    },
+    {
+     "tag": "/ɑː/",
+     "title": "Cart",
+     "desc": "«a» larga, profunda, con la boca muy abierta.",
+     "ex": [
+      "cart"
+     ]
+    },
+    {
+     "tag": "/e/",
+     "title": "Bed",
+     "desc": "Parecida a la «e» española.",
+     "ex": [
+      "bed"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "La familia de la a",
+ "orig": "<b>/æ/</b> (cat): boca muy abierta y estirada, entre «a» y «e». <b>/ʌ/</b> (cut): «a» corta y relajada, boca a medio abrir. <b>/ɑː/</b> (cart): «a» larga, profunda, con la boca muy abierta. Y <b>/e/</b> (bed): parecida a la «e» española."
+}

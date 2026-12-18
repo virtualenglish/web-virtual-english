@@ -1,0 +1,32 @@
+{
+ "intro": "Cambia los titubeos por recursos que usan los nativos para pensar:",
+ "blocks": [
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "«eeeh»",
+     "ok": "<i>Well…</i>"
+    },
+    {
+     "no": "«eeeh»",
+     "ok": "<i>Let me think…</i>"
+    },
+    {
+     "no": "«eeeh»",
+     "ok": "<i>The thing is…</i>"
+    },
+    {
+     "no": "«eeeh»",
+     "ok": "<i>What I mean is…</i>"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Estas muletillas suenan completamente nativas y te hacen ganar tiempo."
+  }
+ ],
+ "h": "Muletillas naturales",
+ "orig": "En vez de «eeeh», usa <i>Well…, Let me think…, The thing is…, What I mean is…</i>. Suenan nativas y ganan tiempo."
+}

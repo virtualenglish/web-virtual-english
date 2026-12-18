@@ -1,0 +1,31 @@
+{
+ "intro": "En el habla británica, la <b>t</b> entre vocales o al final se cambia por un corte en la garganta /ʔ/:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "football",
+     "ipa": "ˈfʊʔbɔːl",
+     "note": "corte /ʔ/"
+    },
+    {
+     "w": "not now",
+     "ipa": "",
+     "note": "t al final"
+    },
+    {
+     "w": "get it",
+     "ipa": "",
+     "note": "t entre vocales"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "No hace falta que lo imites, solo que lo entiendas: al hablar, pronunciar una <b>t</b> clara siempre es correcto."
+  }
+ ],
+ "h": "La t que se traga (glotal)",
+ "orig": "En el habla británica natural, la t entre vocales o al final se cambia a menudo por un pequeño corte en la garganta /ʔ/: <i>football</i> /ˈfʊʔbɔːl/, <i>not now</i>, <i>get it</i>. No hace falta que lo imites, pero sí que lo entiendas. Al hablar, una t clara siempre es correcta."
+}

@@ -1,0 +1,42 @@
+{
+ "intro": "Al hablar de forma fluida, ciertos sonidos contiguos cambian y se fusionan:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Contexto",
+    "Original",
+    "Cambio"
+   ],
+   "rows": [
+    [
+     "t/d + you",
+     "<i>did you</i>",
+     "«didja»"
+    ],
+    [
+     "t/d + you",
+     "<i>would you</i>",
+     "«wouldja»"
+    ],
+    [
+     "t/d + you",
+     "<i>don't you</i>",
+     "«doncha»"
+    ],
+    [
+     "En informal",
+     "<i>going to</i>",
+     "«gonna»"
+    ],
+    [
+     "En informal",
+     "<i>want to</i>",
+     "«wanna»"
+    ]
+   ]
+  }
+ ],
+ "h": "Sonidos que cambian",
+ "orig": "t/d + you: <i>did you</i> → «didja», <i>would you</i> → «wouldja», <i>don't you</i> → «doncha». En informal: <i>going to</i> → «gonna», <i>want to</i> → «wanna»."
+}

@@ -1,0 +1,27 @@
+{
+ "intro": "Para saber qué significa <b>'d</b>, fíjate en la forma del verbo que viene justo detrás:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Lo que va detrás",
+    "'d significa",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "Participio",
+     "<b>had</b>",
+     "<i>I'd gone</i> = I had gone"
+    ],
+    [
+     "Infinitivo",
+     "<b>would</b>",
+     "<i>I'd go</i> = I would go"
+    ]
+   ]
+  }
+ ],
+ "h": "'d puede ser had o would",
+ "orig": "<i>I'd gone</i> = I had gone. <i>I'd go</i> = I would go. Lo sabes por lo que viene detrás: participio → had; infinitivo → would."
+}

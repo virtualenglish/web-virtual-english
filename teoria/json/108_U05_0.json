@@ -1,0 +1,34 @@
+{
+ "intro": "En español suenan igual; en inglés no.",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/b/",
+     "title": "B",
+     "desc": "Los dos labios se juntan",
+     "ex": [
+      "berry",
+      "best"
+     ]
+    },
+    {
+     "tag": "/v/",
+     "title": "V",
+     "desc": "Los dientes de arriba tocan el labio de abajo y vibra",
+     "ex": [
+      "very",
+      "vest"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Exagera la <b>/v/</b> al principio: los dientes se tienen que ver."
+  }
+ ],
+ "h": "B y v son distintas",
+ "orig": "En español suenan igual; en inglés no. <b>/b/</b>: los dos labios se juntan (<i>berry, best</i>). <b>/v/</b>: los dientes de arriba tocan el labio de abajo y vibra (<i>very, vest</i>). Exagera la /v/ al principio: los dientes se tienen que ver."
+}

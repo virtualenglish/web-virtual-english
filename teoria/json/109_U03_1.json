@@ -1,0 +1,45 @@
+{
+ "intro": "Distingue bien estas tres vocales para no confundirlas al hablar:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/ɜː/",
+     "title": "Sonido BIRD",
+     "desc": "Labios relajados, lengua en el centro, larga.",
+     "ex": [
+      "bird",
+      "work",
+      "learn",
+      "her"
+     ]
+    },
+    {
+     "tag": "/ɑː/",
+     "title": "Sonido HEART",
+     "desc": "«a» larga y profunda.",
+     "ex": [
+      "heart",
+      "hard",
+      "far",
+      "car"
+     ]
+    },
+    {
+     "tag": "/eə/",
+     "title": "Sonido HAIR",
+     "desc": "Diptongo que va de «e» a schwa.",
+     "ex": [
+      "hair",
+      "where",
+      "care",
+      "fair"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Tres vocales que se confunden",
+ "orig": "<b>/ɜː/</b> (bird, work, learn, her): labios relajados, lengua en el centro, larga. <b>/ɑː/</b> (heart, hard, far, car): «a» larga y profunda. <b>/eə/</b> (hair, where, care, fair): diptongo que va de «e» a schwa."
+}

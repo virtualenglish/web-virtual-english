@@ -1,0 +1,36 @@
+{
+ "intro": "En estas palabras, la <i>s/z</i> suena como una abeja: <b>/z/</b>.",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/z/",
+     "title": "Vibrante (abeja)",
+     "desc": "Haz vibrar las cuerdas vocales",
+     "ex": [
+      "zoo",
+      "is",
+      "easy",
+      "music",
+      "rise"
+     ]
+    },
+    {
+     "tag": "/s/",
+     "title": "Sorda (sin vibrar)",
+     "desc": "Solo aire, sin vibración",
+     "ex": [
+      "rice"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "<i>Rice</i> /s/ y <i>rise</i> /z/ son palabras distintas: hacer vibrar o no la consonante cambia el significado."
+  }
+ ],
+ "h": "La /z/ vibra",
+ "orig": "En <i>zoo, is, easy, music</i> la s/z suena como una abeja: <b>/z/</b>. <i>Rice</i> /s/ y <i>rise</i> /z/ son palabras distintas."
+}

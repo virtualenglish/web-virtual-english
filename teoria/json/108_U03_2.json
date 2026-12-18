@@ -1,0 +1,32 @@
+{
+ "intro": "Estos diptongos acaban en schwa:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Diptongo",
+    "Ejemplos"
+   ],
+   "rows": [
+    [
+     "<b>/ɪə/</b>",
+     "here, beer"
+    ],
+    [
+     "<b>/eə/</b>",
+     "hair, where"
+    ],
+    [
+     "<b>/ʊə/</b>",
+     "tour, pure"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En británico la <b>r</b> final NO suena: <i>here</i> = /hɪə/."
+  }
+ ],
+ "h": "Diptongos con schwa",
+ "orig": "<b>/ɪə/</b> (here, beer), <b>/eə/</b> (hair, where) y <b>/ʊə/</b> (tour, pure): acaban en schwa. En británico la r final NO suena: <i>here</i> = /hɪə/."
+}

@@ -1,0 +1,32 @@
+{
+ "intro": "En muchas palabras de dos sílabas, el acento distingue si se trata de un nombre o de un verbo:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Nombre (acento delante)",
+    "Verbo (acento detrás)"
+   ],
+   "rows": [
+    [
+     "a <b>RE</b>cord",
+     "to re<b>CORD</b>"
+    ],
+    [
+     "a <b>PRE</b>sent",
+     "to pre<b>SENT</b>"
+    ],
+    [
+     "an <b>EX</b>port",
+     "to ex<b>PORT</b>"
+    ],
+    [
+     "an <b>OB</b>ject",
+     "to ob<b>JECT</b>"
+    ]
+   ]
+  }
+ ],
+ "h": "Nombre o verbo",
+ "orig": "En muchas palabras de dos sílabas, el nombre lleva el acento delante y el verbo detrás: a <b>RE</b>cord / to re<b>CORD</b>, a <b>PRE</b>sent / to pre<b>SENT</b>, an <b>EX</b>port / to ex<b>PORT</b>, an <b>OB</b>ject / to ob<b>JECT</b>."
+}

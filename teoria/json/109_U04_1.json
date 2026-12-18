@@ -1,0 +1,36 @@
+{
+ "intro": "En inglés hay finales de hasta 4 consonantes seguidas:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "texts",
+     "ipa": "teksts",
+     "note": ""
+    },
+    {
+     "w": "sixths",
+     "ipa": "sɪksθs",
+     "note": ""
+    },
+    {
+     "w": "months",
+     "ipa": "mʌnθs",
+     "note": ""
+    },
+    {
+     "w": "twelfth",
+     "ipa": "twelfθ",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "No las sueltes: si dices «tex» en vez de <i>texts</i>, cambias el significado."
+  }
+ ],
+ "h": "Finales largos",
+ "orig": "En inglés hay finales de hasta 4 consonantes: <i>texts</i> /teksts/, <i>sixths</i> /sɪksθs/, <i>months</i> /mʌnθs/, <i>twelfth</i> /twelfθ/. No las sueltes: si dices «tex» en vez de <i>texts</i>, cambias el significado."
+}

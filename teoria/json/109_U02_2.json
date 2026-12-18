@@ -1,0 +1,47 @@
+{
+ "intro": "Memoriza estas palabras clave y cómo se distribuyen entre ambos sonidos:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/ʌ/",
+     "title": "Con /ʌ/",
+     "desc": "Palabras para recordar con este sonido",
+     "ex": [
+      "one",
+      "won",
+      "done",
+      "nothing",
+      "Monday",
+      "month",
+      "love",
+      "glove",
+      "above",
+      "cover",
+      "oven",
+      "colour"
+     ]
+    },
+    {
+     "tag": "/ɒ/",
+     "title": "Con /ɒ/",
+     "desc": "Palabras para recordar con este sonido",
+     "ex": [
+      "want",
+      "watch",
+      "what",
+      "wash",
+      "quality"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "¡Fíjate bien! La <b>a</b> tras <b>w</b> suena <b>/ɒ/</b>."
+  }
+ ],
+ "h": "Palabras para memorizar",
+ "orig": "Con /ʌ/: <i>one, won, done, nothing, Monday, month, love, glove, above, cover, oven, colour</i>. Con /ɒ/: <i>want, watch, what, wash, quality</i> (¡la a tras w suena /ɒ/!)."
+}

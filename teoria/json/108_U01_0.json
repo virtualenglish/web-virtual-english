@@ -1,0 +1,34 @@
+{
+ "intro": "En español tenemos 5 vocales y miden lo mismo; en inglés hay parejas que cambian el significado:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Palabra",
+    "Significado",
+    "Pareja",
+    "Significado"
+   ],
+   "rows": [
+    [
+     "<b>ship</b>",
+     "barco",
+     "<b>sheep</b>",
+     "oveja"
+    ],
+    [
+     "<b>full</b>",
+     "lleno",
+     "<b>fool</b>",
+     "tonto"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si dices las dos igual, no te entienden."
+  }
+ ],
+ "h": "El problema",
+ "orig": "En español solo tenemos 5 vocales y todas miden lo mismo. En inglés hay parejas de vocales que cambian el significado: <b>ship</b> (barco) y <b>sheep</b> (oveja), <b>full</b> (lleno) y <b>fool</b> (tonto). Si dices las dos igual, no te entienden."
+}

@@ -1,0 +1,32 @@
+{
+ "intro": "Diferencia <i>can</i> de <i>can't</i> por el ritmo y la vocal, no solo por la <i>t</i>:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/kən/",
+     "title": "can (débil)",
+     "desc": "Forma débil sin acento; se enfatiza la acción",
+     "ex": [
+      "I can SWIM"
+     ]
+    },
+    {
+     "tag": "/kɑːnt/",
+     "title": "can't (fuerte)",
+     "desc": "Forma fuerte acentuada en la frase",
+     "ex": [
+      "I CAN'T SWIM"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "La diferencia está en la vocal y en el acento, no solo en la <b>t</b>."
+  }
+ ],
+ "h": "Can o can't",
+ "orig": "Como <i>can</i> es débil /kən/ y <i>can't</i> es fuerte /kɑːnt/, la diferencia está en la vocal y el acento, no solo en la t: <i>I can SWIM</i> / <i>I CAN'T SWIM</i>."
+}

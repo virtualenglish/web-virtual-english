@@ -1,0 +1,33 @@
+{
+ "intro": "En inglés hay dos pronunciaciones para la «l» según su posición:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "L clara",
+     "title": "Antes de vocal",
+     "desc": "Como la española.",
+     "ex": [
+      "light",
+      "love",
+      "alive"
+     ]
+    },
+    {
+     "tag": "L oscura /ɫ/",
+     "title": "Final o ante consonante",
+     "desc": "Punta tras los dientes y la parte de atrás hacia el paladar (como una «u» a la vez).",
+     "ex": [
+      "feel",
+      "milk",
+      "people",
+      "world"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Dos eles distintas",
+ "orig": "Antes de vocal, la l inglesa es «clara», como la española: <i>light, love, alive</i>. Pero al final de palabra o antes de consonante es una <b>l oscura /ɫ/</b>: la punta de la lengua toca detrás de los dientes y la parte de atrás se levanta hacia el paladar, como si dijeras una «u» a la vez: <i>feel, milk, people, world</i>."
+}

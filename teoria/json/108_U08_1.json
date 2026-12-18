@@ -1,0 +1,52 @@
+{
+ "intro": "El acento se desplaza dentro de una misma familia de palabras según los sufijos que añadamos:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "PHOtograph",
+     "ipa": "",
+     "note": "acento en PHO-"
+    },
+    {
+     "w": "phoTOgrapher",
+     "ipa": "",
+     "note": "acento en -TO-"
+    },
+    {
+     "w": "photoGRAPHic",
+     "ipa": "",
+     "note": "acento en -GRAPH-"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "cols": [
+    "Terminación",
+    "Regla",
+    "Ejemplo"
+   ],
+   "rows": [
+    [
+     "<b>-tion</b>",
+     "Suele llevar el acento justo antes",
+     "<i>infor<b>MA</b>tion</i>"
+    ],
+    [
+     "<b>-ic</b>",
+     "Suele llevar el acento justo antes",
+     "<i>e<b>CO</b>nomic</i>"
+    ],
+    [
+     "<b>-ity</b>",
+     "Suele llevar el acento justo antes",
+     "<i>u<b>NI</b>versity</i>"
+    ]
+   ]
+  }
+ ],
+ "h": "Familias de palabras",
+ "orig": "El acento se mueve: <i>PHOtograph, phoTOgrapher, photoGRAPHic</i>. Las terminaciones <b>-tion, -ic, -ity</b> suelen llevar el acento justo antes: <i>infor<b>MA</b>tion, e<b>CO</b>nomic, u<b>NI</b>versity</i>."
+}

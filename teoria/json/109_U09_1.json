@@ -1,0 +1,57 @@
+{
+ "intro": "Una <b>t</b> o <b>d</b> entre dos consonantes casi no suena:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "nex[t] week",
+     "ipa": "neks wiːk",
+     "note": ""
+    },
+    {
+     "w": "las[t] night",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "I can'[t] go",
+     "ipa": "kɑːn gəʊ",
+     "note": ""
+    },
+    {
+     "w": "aske[d]",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/kən/",
+     "title": "can",
+     "desc": "Vocal débil",
+     "ex": [
+      "can"
+     ]
+    },
+    {
+     "tag": "/kɑːnt/",
+     "title": "can't",
+     "desc": "Vocal larga",
+     "ex": [
+      "can't"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Por eso <i>can</i> y <i>can't</i> se distinguen sobre todo por la vocal y no por la <b>t</b> final."
+  }
+ ],
+ "h": "Sonidos que desaparecen (elisión)",
+ "orig": "Una t o d entre dos consonantes casi no suena: <i>next week</i> /neks wiːk/, <i>last night</i>, <i>I can't go</i> /kɑːn gəʊ/, <i>asked</i>. Por eso <i>can</i> y <i>can't</i> se distinguen sobre todo por la vocal: can /kən/ débil, can't /kɑːnt/ larga."
+}

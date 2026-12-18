@@ -1,0 +1,24 @@
+{
+ "intro": "Una vocal que se desliza hacia otra dentro de la misma sílaba.",
+ "blocks": [
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "«let»",
+     "ok": "<i>late</i>"
+    },
+    {
+     "no": "«got»",
+     "ok": "<i>goat</i>"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En inglés el deslizamiento es obligatorio."
+  }
+ ],
+ "h": "Qué es un diptongo",
+ "orig": "Una vocal que se desliza hacia otra dentro de la misma sílaba. En inglés el deslizamiento es obligatorio: <i>late</i> no es «let», <i>goat</i> no es «got»."
+}

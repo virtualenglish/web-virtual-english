@@ -1,0 +1,18 @@
+{
+ "intro": "Al presentar en inglés, organiza tus frases en pequeñas unidades:",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    "Habla en <b>bloques de sentido</b> de 3 a 7 palabras.",
+    "Para un instante entre ellos: <i>In my opinion | the main problem | is the lack of public transport.</i>"
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Las pausas dan tiempo a pensar y hacen que te entiendan mejor."
+  }
+ ],
+ "h": "Pausas en bloques",
+ "orig": "Al presentar, habla en bloques de sentido de 3 a 7 palabras y para un instante entre ellos: <i>In my opinion | the main problem | is the lack of public transport.</i> Las pausas dan tiempo a pensar y hacen que te entiendan mejor."
+}

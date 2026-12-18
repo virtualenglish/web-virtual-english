@@ -1,0 +1,32 @@
+{
+ "intro": "Presta atención a la duración y a la forma de tus labios:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/uː/",
+     "title": "Larga",
+     "desc": "Una «u» larga con labios redondos.",
+     "ex": [
+      "fool",
+      "food",
+      "blue"
+     ]
+    },
+    {
+     "tag": "/ʊ/",
+     "title": "Corta",
+     "desc": "Corta y floja, sin apretar los labios.",
+     "ex": [
+      "full",
+      "good",
+      "book"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "/ʊ/ corta y /uː/ larga",
+ "orig": "<b>/uː/</b> es una «u» larga con labios redondos: <i>fool, food, blue</i>. <b>/ʊ/</b> es corta y floja, sin apretar los labios: <i>full, good, book</i>."
+}

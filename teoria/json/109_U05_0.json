@@ -1,0 +1,41 @@
+{
+ "intro": "La <b>y</b> inglesa es una «i» muy rápida, sin fricción:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "yes",
+     "ipa": "jes",
+     "note": ""
+    },
+    {
+     "w": "year",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "you",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "yellow",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "Decirla como «ll» o «ch» fuerte: <i>Jess</i> /dʒes/ (un nombre)",
+     "ok": "Pronunciarla como «i» rápida sin fricción: <i>yes</i> /jes/"
+    }
+   ]
+  }
+ ],
+ "h": "/j/ suave",
+ "orig": "La <b>y</b> de <i>yes, year, you, yellow</i> es una «i» muy rápida, sin fricción: /jes/. Muchos hispanohablantes la dicen como «ll» o «ch» fuerte y suena <i>Jess</i> /dʒes/ (un nombre)."
+}

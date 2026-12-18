@@ -1,0 +1,49 @@
+{
+ "intro": "En estas palabras la vocal es <b>/ɜː/</b>:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "bird",
+     "ipa": "ɜː",
+     "note": ""
+    },
+    {
+     "w": "work",
+     "ipa": "ɜː",
+     "note": ""
+    },
+    {
+     "w": "learn",
+     "ipa": "ɜː",
+     "note": ""
+    },
+    {
+     "w": "first",
+     "ipa": "ɜː",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "wrongright",
+   "items": [
+    {
+     "no": "berd",
+     "ok": "bird"
+    },
+    {
+     "no": "buord",
+     "ok": "work"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Cómo articular <b>/ɜː/</b>: labios relajados, lengua en medio y sonido largo."
+  }
+ ],
+ "h": "/ɜː/, el sonido de bird",
+ "orig": "En <i>bird, work, learn, first</i> la vocal es <b>/ɜː/</b>: labios relajados, lengua en medio, larga. No digas «berd» ni «buord»."
+}

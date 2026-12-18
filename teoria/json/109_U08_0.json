@@ -1,0 +1,55 @@
+{
+ "intro": "En el habla normal casi nadie usa formas completas: se contraen tanto que cuesta percibirlas.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Casi nadie dice...",
+    "En habla normal se dice..."
+   ],
+   "rows": [
+    [
+     "<i>I would</i>",
+     "<b>I'd</b>"
+    ],
+    [
+     "<i>we will</i>",
+     "<b>we'll</b>"
+    ],
+    [
+     "—",
+     "<b>they've</b>"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "I'd",
+     "title": "I'd agree",
+     "desc": "Se confunde fácilmente con <i>I agree</i>",
+     "ex": [
+      "I agree",
+      "I'd agree"
+     ]
+    },
+    {
+     "tag": "we'll",
+     "title": "we'll win",
+     "desc": "Se confunde fácilmente con <i>we win</i>",
+     "ex": [
+      "we win",
+      "we'll win"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Son tan cortas que el oído español no las oye y las confunde a menudo con el verbo en presente."
+  }
+ ],
+ "h": "Contracciones que se pierden",
+ "orig": "En el habla normal casi nadie dice <i>I would</i> o <i>we will</i>: dice <b>I'd</b>, <b>we'll</b>, <b>they've</b>. Son tan cortas que el oído español no las oye y se confunde <i>I agree</i> con <i>I'd agree</i>, o <i>we win</i> con <i>we'll win</i>."
+}

@@ -1,0 +1,28 @@
+{
+ "intro": "En inglés, el énfasis cambia el mensaje sin cambiar las palabras:",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Frase",
+    "Significado"
+   ],
+   "rows": [
+    [
+     "<i>I didn't say <b>she</b> took it</i>",
+     "Lo hizo otra persona"
+    ],
+    [
+     "<i>I didn't <b>say</b> she took it</i>",
+     "Lo pensé, pero no lo dije"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En español usamos el orden de las palabras; en inglés, manda la voz."
+  }
+ ],
+ "h": "Una palabra manda",
+ "orig": "En inglés, el énfasis cambia el mensaje sin cambiar las palabras. <i>I didn't say <b>she</b> took it</i> (lo hizo otra persona); <i>I didn't <b>say</b> she took it</i> (lo pensé, pero no lo dije). En español usamos el orden de las palabras; en inglés, la voz."
+}

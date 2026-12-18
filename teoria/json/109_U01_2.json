@@ -1,0 +1,38 @@
+{
+ "intro": "Truco para pronunciar la <b>l oscura</b>:",
+ "blocks": [
+  {
+   "type": "steps",
+   "items": [
+    "Di <b>«u»</b>.",
+    "Sin dejar de decirla, sube la punta de la lengua detrás de los dientes."
+   ]
+  },
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "people",
+     "ipa": "ˈpiːpɫ",
+     "note": ""
+    },
+    {
+     "w": "little",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "table",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Practica con estas palabras: la última sílaba es casi solo una l oscura /ˈpiːpɫ/."
+  }
+ ],
+ "h": "Truco",
+ "orig": "Di «u» y, sin dejar de decirla, sube la punta de la lengua detrás de los dientes. Practica con <i>people, little, table</i>: la última sílaba es casi solo una l oscura /ˈpiːpɫ/."
+}

@@ -1,0 +1,50 @@
+{
+ "intro": "Presta atención a estos cuatro diptongos para evitar los fallos más habituales:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/eɪ/",
+     "title": "day",
+     "desc": "«e» que acaba en «i»",
+     "ex": [
+      "day",
+      "late",
+      "rain"
+     ]
+    },
+    {
+     "tag": "/əʊ/",
+     "title": "go",
+     "desc": "Empieza en schwa y acaba en «u» suave; no digas «o» española",
+     "ex": [
+      "go",
+      "no",
+      "phone"
+     ]
+    },
+    {
+     "tag": "/aɪ/",
+     "title": "my",
+     "desc": "Se parece a «ai»",
+     "ex": [
+      "my",
+      "time"
+     ]
+    },
+    {
+     "tag": "/aʊ/",
+     "title": "now",
+     "desc": "Se parece a «au»",
+     "ex": [
+      "now",
+      "house"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Los que más fallan",
+ "orig": "<b>/eɪ/</b> (day, late, rain): «e» que acaba en «i». <b>/əʊ/</b> (go, no, phone): empieza en schwa y acaba en «u» suave; no digas «o» española. <b>/aɪ/</b> (my, time) y <b>/aʊ/</b> (now, house) se parecen a «ai» y «au»."
+}

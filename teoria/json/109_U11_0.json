@@ -1,0 +1,24 @@
+{
+ "intro": "En inglés, la melodía determina la actitud con la que se recibe tu mensaje.",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Entonación",
+    "Efecto en inglés"
+   ],
+   "rows": [
+    [
+     "<b>Con melodía</b>",
+     "Una misma frase puede sonar <b>amable</b>, <b>irónica</b> o <b>enfadada</b>."
+    ],
+    [
+     "<b>Plana</b> (típica del español)",
+     "Suena <b>aburrida</b> o incluso <b>maleducada</b>."
+    ]
+   ]
+  }
+ ],
+ "h": "La melodía dice lo que sientes",
+ "orig": "En inglés la misma frase puede ser amable, irónica o enfadada solo por la melodía. Una entonación plana, muy típica del español, suena aburrida o incluso maleducada en inglés."
+}

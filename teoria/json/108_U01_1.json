@@ -1,0 +1,36 @@
+{
+ "intro": "Distingue la «i» larga de la corta para no confundir palabras:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/iː/",
+     "title": "«i» larga",
+     "desc": "Una «i» española estirada y con sonrisa",
+     "ex": [
+      "sheep",
+      "leave",
+      "tea"
+     ]
+    },
+    {
+     "tag": "/ɪ/",
+     "title": "«i» corta",
+     "desc": "Más corta y relajada, a medio camino entre «i» y «e»",
+     "ex": [
+      "ship",
+      "live",
+      "it"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Truco: en /ɪ/ la boca casi no se mueve."
+  }
+ ],
+ "h": "/ɪ/ corta y /iː/ larga",
+ "orig": "<b>/iː/</b> es una «i» española estirada y con sonrisa: <i>sheep, leave, tea</i>. <b>/ɪ/</b> es más corta y relajada, a medio camino entre «i» y «e»: <i>ship, live, it</i>. Truco: en /ɪ/ la boca casi no se mueve."
+}

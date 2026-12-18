@@ -1,0 +1,36 @@
+{
+ "intro": "Distingue entre la «o» corta y abierta y la «o» larga y redonda:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/ɒ/",
+     "title": "«O» corta",
+     "desc": "Una «o» corta con la boca abierta.",
+     "ex": [
+      "pot",
+      "hot",
+      "dog"
+     ]
+    },
+    {
+     "tag": "/ɔː/",
+     "title": "«O» larga",
+     "desc": "Una «o» larga y redonda.",
+     "ex": [
+      "port",
+      "door",
+      "walk"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Ten en cuenta que en británico la «r» no suena."
+  }
+ ],
+ "h": "/ɒ/ corta y /ɔː/ larga",
+ "orig": "<b>/ɒ/</b> es una «o» corta con la boca abierta: <i>pot, hot, dog</i>. <b>/ɔː/</b> es una «o» larga y redonda, como en <i>port, door, walk</i> (en británico la r no suena)."
+}

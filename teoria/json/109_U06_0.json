@@ -1,0 +1,35 @@
+{
+ "intro": "Al principio de sílaba acentuada, <b>p, t, k</b> inglesas salen con un golpe de aire.",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Inglés",
+     "title": "Con golpe de aire",
+     "desc": "Salen con una explosión de aire al empezar la sílaba.",
+     "ex": [
+      "pin /pʰɪn/",
+      "ten /tʰen/",
+      "coat /kʰəʊt/"
+     ]
+    },
+    {
+     "tag": "Español",
+     "title": "Sin aire",
+     "desc": "No llevan aire: a un oído inglés <i>pin</i> suena <i>bin</i> y <i>ten</i>, <i>den</i>.",
+     "ex": [
+      "pin",
+      "ten"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Prueba: pon la mano delante de la boca y nota el aire."
+  }
+ ],
+ "h": "Aspiración",
+ "orig": "Al principio de sílaba acentuada, <b>p, t, k</b> inglesas salen con un golpe de aire: <i>pin</i> /pʰɪn/, <i>ten</i> /tʰen/, <i>coat</i> /kʰəʊt/. La p, t, k españolas no llevan aire, y a un oído inglés <i>pin</i> le suena <i>bin</i>, y <i>ten</i>, <i>den</i>. Prueba: pon la mano delante de la boca y nota el aire."
+}

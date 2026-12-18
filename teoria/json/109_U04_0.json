@@ -1,0 +1,36 @@
+{
+ "intro": "En inglés no existe ninguna «e» antes de una s inicial seguida de consonante.",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Español",
+     "title": "Añade una «e»",
+     "desc": "No permite <i>s+consonante</i> al inicio y añade una «e» de apoyo.",
+     "ex": [
+      "«estreet»",
+      "«espray»"
+     ]
+    },
+    {
+     "tag": "Inglés",
+     "title": "Directo a la s",
+     "desc": "La palabra empieza directamente con el sonido /s/.",
+     "ex": [
+      "street",
+      "school",
+      "spring",
+      "scream"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Truco: alarga la s como una serpiente, «ssstreet»."
+  }
+ ],
+ "h": "Sin vocales de ayuda",
+ "orig": "El español no permite <i>s+consonante</i> al principio, por eso añadimos una «e»: «estreet», «espray». En inglés la palabra empieza directamente con la s: <b>street, school, spring, scream</b>. Truco: alarga la s como una serpiente, «ssstreet»."
+}

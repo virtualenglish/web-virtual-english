@@ -1,0 +1,41 @@
+{
+ "intro": "A veces la /j/ no se escribe, pero hay que pronunciarla:",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "use",
+     "ipa": "juːz",
+     "note": ""
+    },
+    {
+     "w": "music",
+     "ipa": "ˈmjuːzɪk",
+     "note": ""
+    },
+    {
+     "w": "new",
+     "ipa": "njuː",
+     "note": ""
+    },
+    {
+     "w": "Europe",
+     "ipa": "ˈjʊərəp",
+     "note": ""
+    },
+    {
+     "w": "university",
+     "ipa": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Si no la dices, cambias la palabra: <i>ear</i> /ɪə/ no es <i>year</i> /jɪə/."
+  }
+ ],
+ "h": "/j/ escondida",
+ "orig": "A veces la /j/ no se escribe: <i>use</i> /juːz/, <i>music</i> /ˈmjuːzɪk/, <i>new</i> /njuː/, <i>Europe</i> /ˈjʊərəp/, <i>university</i>. Y si no la dices, cambias la palabra: <i>ear</i> /ɪə/ no es <i>year</i> /jɪə/."
+}

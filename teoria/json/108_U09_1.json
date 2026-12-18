@@ -1,0 +1,33 @@
+{
+ "intro": "Muchas palabras pequeñas tienen dos pronunciaciones:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Débil",
+     "title": "Lo normal",
+     "desc": "Pronunciación habitual en la frase",
+     "ex": [
+      "to /tə/",
+      "for /fə/",
+      "of /əv/",
+      "can /kən/",
+      "was /wəz/",
+      "and /ən/"
+     ]
+    },
+    {
+     "tag": "Fuerte",
+     "title": "Especial",
+     "desc": "Solo al final o con énfasis",
+     "ex": [
+      "Yes, I <b>can</b> /kæn/"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "Formas débiles",
+ "orig": "Muchas palabras pequeñas tienen dos pronunciaciones. Débil (lo normal): <i>to</i> /tə/, <i>for</i> /fə/, <i>of</i> /əv/, <i>can</i> /kən/, <i>was</i> /wəz/, <i>and</i> /ən/. Fuerte solo al final o con énfasis: <i>Yes, I <b>can</b> /kæn/.</i>"
+}

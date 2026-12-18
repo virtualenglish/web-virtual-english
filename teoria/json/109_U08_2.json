@@ -1,0 +1,36 @@
+{
+ "intro": "El <i>have</i> se queda en /əv/ (por eso se oye «should of»):",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Modal + have",
+    "Pronunciación"
+   ],
+   "rows": [
+    [
+     "<i>should have</i>",
+     "/ʃʊdəv/"
+    ],
+    [
+     "<i>could have</i>",
+     "/kʊdəv/"
+    ],
+    [
+     "<i>would have</i>",
+     "/wʊdəv/"
+    ],
+    [
+     "<i>must have</i>",
+     "/mʌstəv/"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "En el examen oral, suena mucho más natural."
+  }
+ ],
+ "h": "Modal + have",
+ "orig": "<i>should have, could have, would have, must have</i> se dicen /ʃʊdəv/, /kʊdəv/, /wʊdəv/, /mʌstəv/: el have se queda en /əv/. Por eso se oye «should of». En el examen oral, suena mucho más natural."
+}

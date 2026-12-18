@@ -1,0 +1,35 @@
+{
+ "intro": "En español no existen palabras con <b>s + consonante</b>; en inglés empiezan directamente con un siseo.",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "Español",
+     "title": "Con «e» de apoyo",
+     "desc": "Solemos añadir una «e» delante de forma inconsciente",
+     "ex": [
+      "Espain",
+      "estudent"
+     ]
+    },
+    {
+     "tag": "Inglés",
+     "title": "Siseo directo",
+     "desc": "Empieza directamente con el sonido /s/, sin vocal",
+     "ex": [
+      "Spain",
+      "student",
+      "school"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Truco: alarga la <b>s</b> al inicio («sssspain») para evitar que se te escape la «e»."
+  }
+ ],
+ "h": "Sin «e» delante",
+ "orig": "En español no hay palabras que empiecen por s + consonante, así que añadimos una «e»: «Espain, estudent». En inglés empieza directamente con un siseo: <i>Spain, student, school</i>. Truco: alarga la s «sssspain»."
+}

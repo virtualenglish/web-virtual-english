@@ -1,0 +1,31 @@
+{
+ "intro": "Es el sonido más frecuente del inglés: una vocal floja, corta y sin forma, como un «eh» de duda.",
+ "blocks": [
+  {
+   "type": "words",
+   "items": [
+    {
+     "w": "a<b>bout</b>",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "<b>doc</b>tor",
+     "ipa": "",
+     "note": ""
+    },
+    {
+     "w": "ba<b>na</b>na",
+     "ipa": "bəˈnɑːnə",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Aparece en casi todas las sílabas sin acento. Los hispanohablantes leen todas las letras claras y por eso suenan «a español»."
+  }
+ ],
+ "h": "La schwa /ə/",
+ "orig": "Es el sonido más frecuente del inglés: una vocal floja, corta y sin forma, como un «eh» de duda. Aparece en casi todas las sílabas sin acento: <i>a<b>bout</b>, <b>doc</b>tor, ba<b>na</b>na</i> (/bəˈnɑːnə/). Los hispanohablantes leen todas las letras claras y por eso suenan «a español»."
+}

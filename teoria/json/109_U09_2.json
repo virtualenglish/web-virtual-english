@@ -1,0 +1,28 @@
+{
+ "intro": "¿Por qué es importante conocer estas reducciones y fusiones?",
+ "blocks": [
+  {
+   "type": "table",
+   "cols": [
+    "Situación",
+    "Objetivo"
+   ],
+   "rows": [
+    [
+     "Al hablar",
+     "Tú no tienes que hablar así."
+    ],
+    [
+     "Al escuchar",
+     "Si no lo conoces, no entiendes a los nativos."
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Escucha y elige: la diferencia suele estar en una sola consonante."
+  }
+ ],
+ "h": "Para qué sirve",
+ "orig": "Tú no tienes que hablar así, pero si no lo conoces, no entiendes a los nativos. Escucha y elige: la diferencia suele estar en una sola consonante."
+}

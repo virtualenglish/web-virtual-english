@@ -1,0 +1,37 @@
+{
+ "intro": "Muchas palabras escritas con <b>o</b> no suenan como una «o» española:",
+ "blocks": [
+  {
+   "type": "compare",
+   "cards": [
+    {
+     "tag": "/ʌ/",
+     "title": "Sonido «a»",
+     "desc": "Una «a» corta y relajada.",
+     "ex": [
+      "love",
+      "money",
+      "come",
+      "son",
+      "mother",
+      "London",
+      "wonder"
+     ]
+    },
+    {
+     "tag": "/ɒ/",
+     "title": "Sonido «o»",
+     "desc": "Una «o» corta con la boca abierta.",
+     "ex": [
+      "lock",
+      "dog",
+      "shot",
+      "gone"
+     ]
+    }
+   ]
+  }
+ ],
+ "h": "La trampa de la letra o",
+ "orig": "Muchas palabras con <b>o</b> no suenan «o»: <i>love, money, come, son, mother, London, wonder</i> llevan <b>/ʌ/</b>, una «a» corta y relajada. En cambio <i>lock, dog, shot, gone</i> llevan <b>/ɒ/</b>, una «o» corta con la boca abierta."
+}
