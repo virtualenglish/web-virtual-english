@@ -1,5 +1,6 @@
 /* VE CAMINO: camino con paradas (Donky 3D) en la portada del curso Tiempos verbales */
 (function(){
+var IMGB='https://cdn.jsdelivr.net/gh/virtualenglish/web-virtual-english@87380bdb85971cb2cb72bc96856f5789a6faa0b1/ve-mapa/img/';
 var CFG=window.VE_CAMINO||{courses:[101]},CUR=0;
 var BASE=(function(){var s=document.currentScript&&document.currentScript.src;return s?s.replace(/[^\/]*$/,''):'';})();
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -71,7 +72,7 @@ function renderSec(c,st,n){
   var stops=parse(st),ix=-1;stops.forEach(function(s,i){if(s.n===n)ix=i;});if(ix<0)return;
   var s=stops[ix],nt=stops[ix+1],li=document.getElementById('section-'+n);if(!li)return;
   var p=s.tot?Math.round(s.dn*100/s.tot):0;
-  var h=(s.img?'<img class="im" src="'+BASE+'img/'+s.img+'" alt="">':'<span class="md2">🏅</span>')+'<div class="c"><a class="bk" href="'+M.cfg.wwwroot+'/course/view.php?id='+c+'">← Volver al camino</a><small>'+esc(lbl(s).toUpperCase())+'</small><h3>'+esc(s.name)+'</h3>'+(s.tot?'<div class="pb"><i><b style="width:'+p+'%"></b></i>'+s.dn+' de '+s.tot+' hechas</div>':'')+'</div>'+(nt?'<a class="nx" href="'+secUrl(c,nt.n)+'">Siguiente: '+esc(lbl(nt))+' ▶</a>':'');
+  var h=(s.img?'<img class="im" src="'+IMGB+s.img+'" alt="">':'<span class="md2">🏅</span>')+'<div class="c"><a class="bk" href="'+M.cfg.wwwroot+'/course/view.php?id='+c+'">← Volver al camino</a><small>'+esc(lbl(s).toUpperCase())+'</small><h3>'+esc(s.name)+'</h3>'+(s.tot?'<div class="pb"><i><b style="width:'+p+'%"></b></i>'+s.dn+' de '+s.tot+' hechas</div>':'')+'</div>'+(nt?'<a class="nx" href="'+secUrl(c,nt.n)+'">Siguiente: '+esc(lbl(nt))+' ▶</a>':'');
   var b=document.createElement('div');b.className='vt vt-ban';b.innerHTML=h;li.insertBefore(b,li.firstChild);
   if(nt){var e=document.createElement('div');e.className='vt vt-end';e.innerHTML='<a href="'+secUrl(c,nt.n)+'">Siguiente: '+esc(lbl(nt)+(nt.kind==='u'?' · '+nt.name:''))+' ▶</a>';li.appendChild(e);}
   document.body.classList.add('vt-sec');
@@ -103,7 +104,7 @@ function render(c,st){
     var p=s.tot?Math.round(s.dn*100/s.tot):0;
     var node;
     if(s.kind==='r')node='<div class="vt-md'+(done?' done':'')+'"><i>🏅</i>R'+s.num+'</div>';
-    else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+BASE+'img/'+s.img+'" alt=""></div>'+(done?'<span class="vt-ok">✓</span>':'')+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="vt-ipa">'+esc(IPA[c][s.num-1][0])+'</span>':'');
+    else node='<div class="vt-ring" style="background:conic-gradient(#2f8a5f 0 '+p+'%,#e3e9e5 0)"><img src="'+IMGB+s.img+'" alt=""></div>'+(done?'<span class="vt-ok">✓</span>':'')+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="vt-ipa">'+esc(IPA[c][s.num-1][0])+'</span>':'');
     var sub=s.kind==='r'?'Repaso '+s.num:(s.kind==='f'?'Final':'Unit '+s.num);
     var info=s.tot?(done?'✓ Completada':s.dn+' de '+s.tot+' hechas'):s.acts+' actividades';
     h+='<div class="vt-row'+(big?' big':'')+'" data-i="'+i+'"><a class="vt-nd" href="'+secUrl(c,s.n)+'">'+node+'<div class="vt-lb"><small>'+esc(sub.toUpperCase())+'</small><b>'+esc(s.kind==='r'?s.name:s.name)+'</b>'+(s.kind==='u'&&IPA[c]&&IPA[c][s.num-1]?'<span class="ex">'+esc(IPA[c][s.num-1][1])+'</span>':'')+'<span>'+esc(info)+'</span>'+(big?'<em>▶ Seguir aquí</em>':'')+'</div></a></div>';
