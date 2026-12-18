@@ -313,8 +313,8 @@ var RT_CSS='.rt2{font-family:"League Spartan",system-ui,sans-serif;color:#1b263b
 function rutaHtml(cid,md,el){
   var txt=(el.textContent||'').replace(/\s+/g,' ');
   var tm=txt.match(/TU RUTA\s*[·:-]\s*([^✅📅]+?semanas)/i);var ttl=tm?tm[1].trim():'';
-  var rm=txt.match(/1 unidad por semana[^.·]*?(?=Cada semana|$)/i);
-  var days=[];var re=/D[ií]a\s*(\d)\s*[:·]?\s*([^·]+?)(?=D[ií]a\s*\d|📅|Ver el plan|✅|$)/gi,m;
+  var rm=txt.match(/1 unidad por semana[^.·]*/i);
+  var days=[];var re=/D[ií]a\s*(\d)\s*([^·.📅✅]+)/gi,m;
   while((m=re.exec(txt)))days.push({n:m[1],t:m[2]});
   var EM=[[/VOC/i,'🧩','Vocabulario'],[/GRAM/i,'📘','Gramática'],[/READ/i,'📖','Reading'],[/LISTEN/i,'🎧','Listening'],[/WRIT/i,'✍️','Writing'],[/SPEAK/i,'🎙️','Speaking'],[/TEST/i,'📝','Test']];
   var BG=['#e6f1e8','#e3ecf7','#fdeedd'];
