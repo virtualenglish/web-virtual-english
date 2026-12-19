@@ -3078,11 +3078,295 @@
   "duration": 85
  },
  {
-  "slug": "",
+  "slug": "check-in-hotel-ingles",
   "level": "A2",
   "cat": "Viajes",
   "title": "Check-in en el hotel",
-  "hook": "Llegas al hotel: esto es lo que tienes que decir"
+  "short": "Check-in en el hotel",
+  "hook": "Llegas al hotel: esto es lo que tienes que decir",
+  "date": "2026-12-19",
+  "voice": "Charon",
+  "seo_title": "Check-in en un hotel en inglés: frases para la recepción (A2)",
+  "desc": "Qué decir en la recepción de un hotel en inglés: tu reserva, cómo pedir lo que necesitas y las preguntas clave, sin el típico «I have a reserve». Con ejercicio. Nivel A2.",
+  "intro": "Tu reserva, una petición educada y dos preguntas: con eso haces el check-in en inglés sin quedarte en blanco.",
+  "rules": [
+   {
+    "h": "Tu reserva",
+    "t": "I have a reservation (o I've got a booking) under the name + apellido. Under the name = a nombre de. Nunca «a reserve».",
+    "ex": "I have a reservation under the name García."
+   },
+   {
+    "h": "Pide con Could I…?",
+    "t": "Para pedir algo en recepción, Could I have…, please? suena educado y natural.",
+    "ex": "Could I have a quiet room, please?"
+   },
+   {
+    "h": "Las preguntas clave",
+    "t": "Pregunta por el desayuno, la hora de salida y el wifi.",
+    "ex": "Is breakfast included? · What time is check-out? · What's the Wi-Fi password?"
+   },
+   {
+    "h": "Lo que te dirán",
+    "t": "En recepción es normal oír Can I see your passport, please? y Here's your key card.",
+    "ex": "Can I see your passport, please?"
+   }
+  ],
+  "quiz": [
+   {
+    "p": "I have a ___ for two nights.",
+    "o": [
+     "reserve",
+     "reservation"
+    ],
+    "a": 1,
+    "w": "Una reserva de hotel es a reservation (o a booking). Reserve es un verbo."
+   },
+   {
+    "p": "It's ___ the name of Ruiz.",
+    "o": [
+     "on",
+     "under"
+    ],
+    "a": 1,
+    "w": "A nombre de = under the name of."
+   },
+   {
+    "p": "___ I have a room with a view, please?",
+    "o": [
+     "Could",
+     "Do"
+    ],
+    "a": 0,
+    "w": "Para pedir algo con educación: Could I have…?"
+   },
+   {
+    "p": "Is breakfast ___?",
+    "o": [
+     "included",
+     "inclusive"
+    ],
+    "a": 0,
+    "w": "¿Está incluido el desayuno? = Is breakfast included?"
+   },
+   {
+    "p": "¿A qué hora hay que dejar la habitación? → What time is ___?",
+    "o": [
+     "check-out",
+     "the exit"
+    ],
+    "a": 0,
+    "w": "La hora de salida del hotel es check-out."
+   }
+  ],
+  "cta": {
+   "h": "¿Te vas de viaje?",
+   "t": "Curso General English A2 a tu ritmo: viajes, hoteles, restaurantes y tu día a día, con ejercicios interactivos.",
+   "btn": "Curso A2 · 89 €",
+   "href": "@/cursos-online/#a2",
+   "btn2": "Haz el test de nivel",
+   "href2": "@/test-de-nivel/"
+  },
+  "video": {
+   "cta": "Domina el A2",
+   "scenes": [
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "Check-in en el *hotel*"
+      },
+      {
+       "k": "wrong",
+       "v": "I have a reserve",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Llegas a un hotel en Londres. ¿Qué dices en recepción?",
+      "Y por favor, nada de decir I have a reserve: es un error muy típico."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "1",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Tu reserva: *reservation*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "I have a *reservation* under the name García.",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "Tengo una reserva a nombre de García.",
+       "at": 1
+      },
+      {
+       "k": "note",
+       "v": "under the name = a nombre de",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Uno: empieza diciendo que tienes reserva, con reservation.",
+      {
+       "t": "I have a reservation under the name García.",
+       "en": true
+      },
+      "Es decir: tengo una reserva a nombre de García."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "2",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Pide con *Could I…?*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "*Could I* have a quiet room, please?",
+       "at": 1
+      },
+      {
+       "k": "tr",
+       "v": "¿Me podría dar una habitación tranquila?",
+       "at": 1
+      }
+     ],
+     "say": [
+      "Dos: para pedir algo con educación, empieza con Could I have.",
+      {
+       "t": "Could I have a quiet room, please?",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "num",
+       "v": "3",
+       "at": 0
+      },
+      {
+       "k": "h",
+       "v": "Las preguntas *clave*",
+       "at": 0
+      },
+      {
+       "k": "ex",
+       "v": "Is breakfast *included*?",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "What time is *check-out*?",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Tres: haz las dos preguntas clave.",
+      {
+       "t": "Is breakfast included?",
+       "en": true
+      },
+      {
+       "t": "What time is check-out?",
+       "en": true
+      }
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "card",
+       "kicker": "EL TRUCO",
+       "v": "Reserva, petición y pregunta",
+       "at": 0
+      },
+      {
+       "k": "chip",
+       "v": "a *reservation*",
+       "at": 1
+      },
+      {
+       "k": "chip",
+       "v": "*Could I* have…?",
+       "at": 1
+      },
+      {
+       "k": "chip",
+       "v": "What time is *check-out*?",
+       "at": 1
+      }
+     ],
+     "say": [
+      "El truco: reserva, petición y pregunta.",
+      "Con estas tres frases haces el check-in sin quedarte en blanco."
+     ]
+    },
+    {
+     "els": [
+      {
+       "k": "h",
+       "v": "*Pruébate*",
+       "at": 0
+      },
+      {
+       "k": "sub",
+       "v": "¿Cómo lo dirías?",
+       "at": 0
+      },
+      {
+       "k": "box",
+       "v": "Tengo una reserva a nombre de Ruiz",
+       "at": 0
+      },
+      {
+       "k": "count",
+       "at": 1
+      },
+      {
+       "k": "ex",
+       "v": "I have a *reservation* under the name Ruiz.",
+       "at": 2
+      }
+     ],
+     "say": [
+      "Pruébate. ¿Cómo dirías: tengo una reserva a nombre de Ruiz?",
+      {
+       "pause": 3
+      },
+      {
+       "t": "I have a reservation under the name Ruiz.",
+       "en": true
+      },
+      "Si lo has dicho así, ¡enhorabuena!"
+     ]
+    },
+    {
+     "type": "cta",
+     "say": [
+      "Aprende inglés para viajar y mucho más con tu curso de autoaprendizaje.",
+      "Haz la prueba de nivel gratis. Enlace en el perfil."
+     ]
+    }
+   ]
+  },
+  "duration": 68
  },
  {
   "slug": "",
